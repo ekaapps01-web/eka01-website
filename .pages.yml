@@ -53,9 +53,18 @@ content:
         label: Screenshots
         type: image
         list: true
-      - name: playStoreUrl
+        - name: playStoreUrl
         label: Google Play URL
         type: string
+
+      - name: marketingVideoUrl
+        label: Marketing Video URL (YouTube)
+        type: string
+
+      - name: instructionalVideoUrl
+        label: Instructional Video URL (YouTube)
+        type: string
+
       - name: status
         label: Availability
         type: select
@@ -71,7 +80,6 @@ content:
       - name: name
         label: App name
         type: string
-        localized: true
         required: true
       - name: tagline
         label: Short description
