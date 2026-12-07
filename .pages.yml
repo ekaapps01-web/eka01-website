@@ -34,6 +34,8 @@ content:
     type: collection
     path: src/content/apps
     format: json
+    i18n:
+      scheme: fields
     filename: "{primary}"
     view:
       primary: slug
@@ -90,6 +92,8 @@ content:
     type: file
     path: src/content/site.json
     format: json
+    i18n:
+      scheme: fields
     fields:
       - name: brand
         type: string
