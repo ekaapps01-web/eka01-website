@@ -1,3 +1,4 @@
+
 i18n:
   default: en
   locales:
@@ -46,14 +47,17 @@ content:
         label: URL slug (English letters, numbers and hyphens)
         type: string
         required: true
+
       - name: icon
         label: App icon
         type: image
+
       - name: screenshots
         label: Screenshots
         type: image
         list: true
-        - name: playStoreUrl
+
+      - name: playStoreUrl
         label: Google Play URL
         type: string
 
@@ -74,21 +78,26 @@ content:
               value: available
             - label: Coming soon
               value: coming-soon
+
       - name: featured
         label: Feature on homepage
         type: boolean
+
       - name: name
         label: App name
         type: string
         required: true
+
       - name: tagline
         label: Short description
         type: text
         localized: true
+
       - name: description
         label: Full description
         type: rich-text
         localized: true
+
       - name: features
         label: Key features
         type: string
@@ -105,16 +114,20 @@ content:
     fields:
       - name: brand
         type: string
+
       - name: tagline
         type: string
         localized: true
+
       - name: contactEmail
         type: string
+
       - name: socialLinks
         type: object
         fields:
           - name: instagram
             type: string
+
           - name: facebook
             type: string
 
