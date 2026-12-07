@@ -1,0 +1,14 @@
+---
+import Base from "../../layouts/Base.astro";
+import i18n from "../../i18n.json";
+const langs = Object.keys(i18n).filter(x=>x!=="en");
+export function getStaticPaths(){ return langs.map(lang=>({params:{lang}})); }
+const lang = Astro.params.lang;
+const t = i18n[lang] || i18n.en;
+const apps = Object.values(import.meta.glob("../../content/apps/*.json", { eager: true, import: "default" }));
+---
+<Base title={t.home} lang={lang}>
+  <section class="hero"><div class="hero-inner"><div class="eyebrow">EKA01 · Android applications</div><h1>{t.headline}</h1><p>{t.intro}</p><a class="button" href={`/${lang}/#apps`}>{t.explore} ↓</a></div></section>
+  <section class="section" id="apps"><h2>{t.ourApps}</h2>{apps.length ? <div class="app-grid">{apps.map((app:any)=><a class="app-card" href={`/${lang}/apps/${app.slug}/`}><img class="app-icon" src={app.icon || "/images/app-placeholder.svg"} alt="" /><h3>{app.name?.[lang] || app.name?.en || app.slug}</h3><p>{app.tagline?.[lang] || app.tagline?.en || ""}</p><span class:list={["status",app.status==="coming-soon"?"soon":""]}>{app.status==="coming-soon"?t.soon:t.available}</span></a>)}</div> : <p class="muted">{t.empty}</p>}</section>
+  <section class="section" id="about"><h2>{t.about} EKA01</h2><p class="muted">{t.intro}</p></section>
+</Base>

@@ -1,0 +1,111 @@
+i18n:
+  default: en
+  locales:
+    - code: en
+      label: English
+    - code: es
+      label: Español
+    - code: fr
+      label: Français
+    - code: de
+      label: Deutsch
+    - code: pt
+      label: Português
+    - code: it
+      label: Italiano
+    - code: ru
+      label: Русский
+    - code: he
+      label: עברית
+    - code: ko
+      label: 한국어
+    - code: ja
+      label: 日本語
+    - code: zh
+      label: 简体中文
+
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: apps
+    label: Applications
+    type: collection
+    path: src/content/apps
+    format: json
+    filename: "{primary}"
+    view:
+      primary: slug
+      fields: [slug, status, playStoreUrl]
+      search: [slug, status]
+    fields:
+      - name: slug
+        label: URL slug (English letters, numbers and hyphens)
+        type: string
+        required: true
+      - name: icon
+        label: App icon
+        type: image
+      - name: screenshots
+        label: Screenshots
+        type: image
+        list: true
+      - name: playStoreUrl
+        label: Google Play URL
+        type: string
+      - name: status
+        label: Availability
+        type: select
+        options:
+          values:
+            - label: Available
+              value: available
+            - label: Coming soon
+              value: coming-soon
+      - name: featured
+        label: Feature on homepage
+        type: boolean
+      - name: name
+        label: App name
+        type: string
+        localized: true
+        required: true
+      - name: tagline
+        label: Short description
+        type: text
+        localized: true
+      - name: description
+        label: Full description
+        type: rich-text
+        localized: true
+      - name: features
+        label: Key features
+        type: string
+        list: true
+        localized: true
+
+  - name: site
+    label: Website settings
+    type: file
+    path: src/content/site.json
+    format: json
+    fields:
+      - name: brand
+        type: string
+      - name: tagline
+        type: string
+        localized: true
+      - name: contactEmail
+        type: string
+      - name: socialLinks
+        type: object
+        fields:
+          - name: instagram
+            type: string
+          - name: facebook
+            type: string
+
+settings:
+  content:
+    merge: true

@@ -1,0 +1,16 @@
+---
+import Base from "../../../../layouts/Base.astro";
+import i18n from "../../../../i18n.json";
+const modules = import.meta.glob("../../../../content/apps/*.json", { eager: true, import: "default" });
+const apps = Object.values(modules);
+const langs = Object.keys(i18n).filter(x=>x!=="en");
+export function getStaticPaths() { return langs.flatMap(lang=>apps.map((app:any)=>({params:{lang,slug:app.slug},props:{app}}))); }
+const {app} = Astro.props;
+const lang = Astro.params.lang;
+const t = i18n[lang] || i18n.en;
+const name = app.name?.[lang] || app.name?.en || app.slug;
+---
+<Base title={name} lang={lang}>
+  <section class="detail-hero"><img src={app.icon || "/images/app-placeholder.svg"} alt="" /><div><a class="muted" href={`/${lang}/`}>{t.back}</a><h1>{name}</h1><p>{app.tagline?.[lang] || app.tagline?.en || ""}</p>{app.status==="available" && app.playStoreUrl ? <a class="button" href={app.playStoreUrl} target="_blank" rel="noopener">{t.download}</a> : <span class="status soon">{t.soon}</span>}</div></section>
+  <section class="section"><h2>{t.features}</h2><p>{app.description?.[lang] || app.description?.en || ""}</p><div class="features">{(app.features?.[lang] || app.features?.en || []).map((f:string)=><div class="feature">{f}</div>)}</div>{app.screenshots?.length ? <><h2>Screenshots</h2><div class="screens">{app.screenshots.map((s:string)=><img src={s} alt="" loading="lazy"/>)}</div></> : null}</section>
+</Base>
