@@ -1,0 +1,12 @@
+{
+  "tagline": {
+    "en": "Make better decisions."
+  },
+  "description": {
+    "en": "A transparent weighted decision calculator that compares options according to your priorities."
+  },
+  "visible": true,
+  "slug": "decidr",
+  "name": "Decidr",
+  "order": 1
+}
