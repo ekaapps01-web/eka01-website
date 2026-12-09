@@ -1,0 +1,12 @@
+{
+  "tagline": {
+    "en": "Your important documents. Always within reach."
+  },
+  "description": {
+    "en": "A secure personal document organizer with folders, favorites and Quick Present."
+  },
+  "visible": true,
+  "slug": "docs2go",
+  "name": "Docs2Go",
+  "order": 4
+}
