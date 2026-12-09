@@ -110,6 +110,51 @@ content:
         list: true
         localized: true
 
+  - name: moreToCome
+    label: More to Come
+    type: collection
+    path: src/content/more-to-come
+    format: json
+    i18n:
+      scheme: fields
+    filename: "{primary}"
+    view:
+      primary: slug
+      fields: [slug, name, visible, order]
+      search: [slug, name]
+    fields:
+      - name: slug
+        label: URL slug (English letters, numbers and hyphens)
+        type: string
+        required: true
+
+      - name: name
+        label: App name (English)
+        type: string
+        required: true
+
+      - name: icon
+        label: Concept icon
+        type: image
+
+      - name: tagline
+        label: Tagline
+        type: text
+        localized: true
+
+      - name: description
+        label: Short description
+        type: text
+        localized: true
+
+      - name: order
+        label: Display order
+        type: number
+
+      - name: visible
+        label: Show on homepage
+        type: boolean
+
   - name: site
     label: Website settings
     type: file
@@ -140,4 +185,4 @@ content:
 settings:
   content:
     merge: true
-# Refresh Pages CMS configuration
+
