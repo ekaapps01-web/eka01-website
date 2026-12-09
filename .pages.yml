@@ -70,13 +70,19 @@ content:
         type: string
 
       - name: status
-        label: Availability
+        label: Development Status
         type: select
         options:
           values:
             - label: Available
               value: available
-            - label: Coming soon
+            - label: Closed Testing
+              value: closed-testing
+            - label: Internal Testing
+              value: internal-testing
+            - label: In Development
+              value: in-development
+            - label: Coming Soon
               value: coming-soon
 
       - name: featured
