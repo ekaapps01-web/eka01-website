@@ -1,11 +1,21 @@
 ---
 import Base from "../../layouts/Base.astro";
 import i18n from "../../i18n.json";
-const langs = Object.keys(i18n).filter(x=>x!=="en");
-export function getStaticPaths(){ return langs.map(lang=>({params:{lang}})); }
+
+export function getStaticPaths() {
+  return Object.keys(i18n)
+    .filter(lang => lang !== "en")
+    .map(lang => ({ params: { lang } }));
+}
+
 const lang = Astro.params.lang;
 const t = i18n[lang] || i18n.en;
-const apps = Object.values(import.meta.glob("../../content/apps/*.json", { eager: true, import: "default" }));
+const apps = Object.values(
+  import.meta.glob("../../content/apps/*.json", {
+    eager: true,
+    import: "default"
+  })
+);
 ---
 <Base title={t.home} lang={lang}>
   <section class="hero"><div class="hero-inner"><div class="eyebrow">EKA01 · Android applications</div><h1>{t.headline}</h1><p>{t.intro}</p><a class="button" href={`/${lang}/#apps`}>{t.explore} ↓</a></div></section>
