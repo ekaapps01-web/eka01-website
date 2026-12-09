@@ -1,0 +1,12 @@
+{
+  "tagline": {
+    "en": "A better day starts with you."
+  },
+  "description": {
+    "en": "A positive daily reminder designed to help you start your morning with a smile."
+  },
+  "visible": true,
+  "slug": "imwell",
+  "name": "IMWell",
+  "order": 3
+}
