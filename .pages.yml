@@ -1,4 +1,3 @@
-
 i18n:
   default: en
   locales:
@@ -37,73 +36,63 @@ content:
     format: json
     i18n:
       scheme: fields
-    filename: "{primary}"
+    filename: "{primary}.json"
     view:
-      primary: slug
-      fields: [slug, status, playStoreUrl]
-      search: [slug, status]
+      primary: name
+      fields: [name, status, order, playStoreUrl]
+      search: [name, slug, status]
     fields:
       - name: slug
         label: URL slug (English letters, numbers and hyphens)
         type: string
         required: true
-
+      - name: name
+        label: Full App Name (e.g. SpeedWarn - Speed Guardian)
+        type: string
+        required: true
+      - name: status
+        label: Development Status Window
+        type: select
+        options:
+          values:
+            - label: "01. Available on Google Play (up to 40 apps)"
+              value: available
+            - label: "02. Closed Testing (up to 5 apps)"
+              value: closed-testing
+            - label: "03. Internal Testing (up to 5 apps)"
+              value: internal-testing
+            - label: "04. In Development (up to 5 apps)"
+              value: in-development
+      - name: order
+        label: Display order inside status window (1 = top of list; max 40 for Available, max 5 for others)
+        type: number
       - name: icon
         label: App icon
         type: image
-
       - name: screenshots
         label: Screenshots
         type: image
         list: true
-
       - name: playStoreUrl
         label: Google Play URL
         type: string
-
       - name: marketingVideoUrl
         label: Marketing Video URL (YouTube)
         type: string
-
       - name: instructionalVideoUrl
         label: Instructional Video URL (YouTube)
         type: string
-
-      - name: status
-        label: Development Status
-        type: select
-        options:
-          values:
-            - label: Available
-              value: available
-            - label: Closed Testing
-              value: closed-testing
-            - label: Internal Testing
-              value: internal-testing
-            - label: In Development
-              value: in-development
-            - label: Coming Soon
-              value: coming-soon
-
       - name: featured
         label: Feature on homepage
         type: boolean
-
-      - name: name
-        label: App name
-        type: string
-        required: true
-
       - name: tagline
         label: Short description
         type: text
         localized: true
-
       - name: description
         label: Full description
         type: rich-text
         localized: true
-
       - name: features
         label: Key features
         type: string
@@ -111,13 +100,13 @@ content:
         localized: true
 
   - name: moreToCome
-    label: More to Come
+    label: More to Come (up to 20 concepts)
     type: collection
     path: src/content/more-to-come
     format: json
     i18n:
       scheme: fields
-    filename: "{primary}"
+    filename: "{primary}.json"
     view:
       primary: slug
       fields: [slug, name, visible, order]
@@ -127,30 +116,24 @@ content:
         label: URL slug (English letters, numbers and hyphens)
         type: string
         required: true
-
       - name: name
-        label: App name (English)
+        label: Full App / Concept Name (English)
         type: string
         required: true
-
       - name: icon
         label: Concept icon
         type: image
-
       - name: tagline
         label: Tagline
         type: text
         localized: true
-
       - name: description
         label: Short description
         type: text
         localized: true
-
       - name: order
-        label: Display order
+        label: Display order inside More to Come window (1–20, 1 = top of list)
         type: number
-
       - name: visible
         label: Show on homepage
         type: boolean
@@ -165,24 +148,23 @@ content:
     fields:
       - name: brand
         type: string
-
       - name: tagline
         type: string
         localized: true
-
       - name: contactEmail
+        label: Contact email
         type: string
-
+      - name: privacyPolicyDriveUrl
+        label: Master Privacy Policy Google Drive URL (auto-embedded on /privacy/)
+        type: string
       - name: socialLinks
         type: object
         fields:
           - name: instagram
             type: string
-
           - name: facebook
             type: string
 
 settings:
   content:
     merge: true
-
