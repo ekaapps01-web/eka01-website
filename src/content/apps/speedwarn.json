@@ -1,0 +1,75 @@
+{
+  "slug": "speedwarn",
+  "name": "SpeedWarn - Speed Guardian",
+  "status": "available",
+  "order": 1,
+  "icon": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.aistudio.speedwarn.app",
+  "marketingVideoUrl": "https://youtu.be/V6gDKui6Ih0",
+  "instructionalVideoUrl": "https://www.youtube.com/watch?v=AYAOcwrZfRM",
+  "featured": true,
+  "tagline": {
+    "en": "Hands-free GPS speed alerts, harsh-driving coach, and automatic trip safety guardian."
+  },
+  "description": {
+    "en": "SpeedWarn - Speed Guardian is a hands-free Android driving companion built for everyday drivers, parents of teen drivers, and small fleet managers. Using on-device GPS, it acts as a calm voice coach that alerts you the moment you exceed your chosen speed ceiling and detects harsh braking or sudden acceleration.\n\nEverything runs automatically—SpeedWarn detects when trips start and end (or follows your scheduled monitoring windows) and enters low-power Standby Sleep with GPS turned off when parked. Critical settings can be protected with a 4-digit supervisor PIN, and all trip safety reports stay privately on your device with zero cloud tracking, no accounts, and no monthly subscriptions."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Drifting above the speed limit without noticing on open highways or downhill roads.",
+        "solution": "A calm hands-free Voice Coach alerts you immediately when your GPS speed exceeds your pre-set ceiling—helping you slow down smoothly while keeping your eyes on the road."
+      },
+      {
+        "problem": "Unnoticed harsh braking or sudden acceleration that increases accident risk and vehicle wear.",
+        "solution": "Built-in Harsh Driving Detection monitors abrupt braking and sudden acceleration in real time, encouraging steadier, safer driving habits."
+      },
+      {
+        "problem": "Forgetting to start a safety app before driving—or having GPS apps drain your battery while parked.",
+        "solution": "Fully Automatic Operation detects when a trip begins and ends (or activates on your scheduled monitoring windows), then enters low-power Standby Sleep with GPS hardware switched off when parked."
+      },
+      {
+        "problem": "Teen drivers or fleet drivers changing speed thresholds or disabling safety alerts.",
+        "solution": "Supervisor & Family Controls let a parent or fleet manager lock critical speed and alert settings behind a 4-digit PIN, with local trip safety reports you can export manually via Email or WhatsApp."
+      },
+      {
+        "problem": "Subscription-heavy tracking apps that upload your private driving history to remote servers.",
+        "solution": "100% on-device privacy—zero cloud tracking, no account signup, and no monthly subscriptions. Reports remain local and are only shared when you explicitly tap Email or WhatsApp."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Hands-Free Voice Coach with calm spoken alerts whenever you cross your speed ceiling",
+      "Harsh Driving Detection with customizable limits for abrupt braking and sudden acceleration",
+      "Fully automatic trip detection and user-scheduled monitoring windows with low-power Standby Sleep",
+      "Built-in 4-digit Supervisor PIN to protect Monitoring Parameters and Drive Reports from unauthorized changes or deletion",
+      "Local trip safety reports and sample logs with manual sharing via Email or WhatsApp and 1-tap deletion after sending",
+      "100% on-device privacy—no cloud tracking, no accounts, and no monthly subscriptions"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Grant Location (GPS) Permission",
+        "details": "Download SpeedWarn - Speed Guardian from Google Play and open the app. Grant Location permission (Allow all the time) and all other permissions required during the app's setup so the app can run its foreground driving service and measure real-time GPS speed accurately while on the road."
+      },
+      {
+        "title": "Set Your Speed Ceiling & Alert Preferences",
+        "details": "Choose your preferred speed unit (km/h or mph), set your maximum speed threshold, and customize your Hands-Free Voice Coach and Harsh Driving Detection limits (abrupt braking and sudden acceleration)."
+      },
+      {
+        "title": "Configure Automatic Trip Detection or Scheduled Windows",
+        "details": "Enable automatic trip start/stop—or set specific daily monitoring windows. Outside active driving windows or when parked, SpeedWarn automatically enters Standby Sleep and turns GPS hardware off to preserve battery."
+      },
+      {
+        "title": "Lock Settings with a 4-Digit Supervisor PIN",
+        "details": "If you are setting up SpeedWarn for a teen driver or a small fleet vehicle, set a 4-digit PIN so the Monitoring Parameters and Drive Reports cannot be altered or deleted without authorization."
+      },
+      {
+        "title": "Review & Export Local Trip Safety Reports",
+        "details": "After any trip, open your locally stored trip safety reports and sample logs inside the app. All data stays privately on your phone—and whenever you want to share a summary, tap Email or WhatsApp to send it. Every driving report can be deleted after it is sent."
+      }
+    ]
+  }
+}
