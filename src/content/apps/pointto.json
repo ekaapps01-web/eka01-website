@@ -1,0 +1,71 @@
+{
+  "slug": "pointto",
+  "name": "PointTo: GPS Distance & Maps",
+  "status": "closed-testing",
+  "order": 1,
+  "icon": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=app.pointto.georange",
+  "marketingVideoUrl": "",
+  "instructionalVideoUrl": "https://youtu.be/TGGWK6unKeo",
+  "featured": false,
+  "tagline": {
+    "en": "Smart photo landmark identifier, straight-line GPS air distance calculator, compass bearing finder, and 3-point map tool."
+  },
+  "description": {
+    "en": "PointTo (GeoRange Lens) is a smart landmark identifier, GPS distance calculator, and compass bearing finder. It helps you identify buildings, monuments, mountains, and outdoor objects from photos, pinpoint their exact GPS coordinates on a map, and measure real-world straight-line air distance and view the route on map in seconds.\n\nBuilt around 3 simple points—Where am I?, Where is it?, and What is it?—PointTo is 100% ad-free, requires no account, and keeps your photos, custom wallpaper, and recent history locally on your device. Location is accessed strictly in the foreground only when you tap \"Where am I?\" and is never tracked in the background."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Spotting an intriguing building, monument, tower, or mountain peak while traveling or hiking and wondering \"What is that?\" and \"How far away is it?\"",
+        "solution": "Sends any captured photo directly to Google Lens or Google Visual Search in one tap, then calculates exact great-circle straight-line air distance (\"as the crow flies\" in km/m or mi/ft) and cardinal compass bearing (N, NE, E, SE, etc.)."
+      },
+      {
+        "problem": "Needing to compare multiple distant landmarks or properties at once for trekking, architecture, real estate, or urban scouting.",
+        "solution": "Lets you view 2 or 3 points simultaneously on one interactive Google Maps or OpenStreetMap view and launch turn-by-turn walking or driving directions in seconds."
+      },
+      {
+        "problem": "Cluttering your phone gallery with temporary lookup photos or struggling to share exact landmark details with friends or clients.",
+        "solution": "Uses a temporary private cache so your gallery never fills with duplicate photos, and exports clean annotated location cards (labeled photo thumbnail, GPS coordinates, and direct map link) via WhatsApp, Email, SMS, or Messenger."
+      },
+      {
+        "problem": "Ad-heavy GPS utilities that continuously track your location in the background or force account sign-ups.",
+        "solution": "100% ad-free with zero account required—your photos, custom wallpaper, and last 5 measured targets stay locally on your device, and GPS is accessed only in the foreground when you explicitly tap \"Where am I?\"."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Instant Visual Landmark Lookup via Google Lens or Google Visual Search using temporary private cache (zero gallery clutter)",
+      "Exact great-circle air distance (\"as the crow flies\" in km/m or mi/ft) and cardinal compass bearing calculator",
+      "Interactive 3-Point Map View in Google Maps or OpenStreetMap with turn-by-turn walking and driving directions",
+      "Annotated Photo & GPS Location Sharing via WhatsApp, Email, SMS, or Messenger (labeled photo thumbnail, coordinates, and map link)",
+      "Multi-language guidance across 8 languages, built-in 4-Step Quick Start Guide, custom background wallpaper, and local 5-target history",
+      "100% ad-free & privacy-first—no sign-up required, local storage only, and foreground-only GPS strictly when you tap \"Where am I?\""
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Launch & Follow the Built-In 4-Step Quick Start Guide",
+        "details": "Download PointTo: GPS Distance & Maps from Google Play and open the app. The built-in 4-Step Quick Start Guide opens automatically on first launch in your choice of 8 supported languages so you can start measuring immediately."
+      },
+      {
+        "title": "POINT 1 — Where am I? (Lock Your GPS Position)",
+        "details": "Tap once to lock your current standing GPS coordinates (latitude & longitude) and street address on demand—or paste and edit coordinates manually. Location is accessed only in the foreground when you tap."
+      },
+      {
+        "title": "POINT 2 — Where is it? (Identify & Pinpoint Your Target)",
+        "details": "Take a picture, upload from your gallery, or paste an address or coordinates to identify and locate any building, monument, mountain, or landmark in sight using 1-tap Google Lens or Google Visual Search."
+      },
+      {
+        "title": "POINT 3 — What is it? (Compare Two Targets on One Map)",
+        "details": "Optionally capture or paste a second target object or landmark to compare both remote locations simultaneously alongside your standing position on a single interactive 3-Point Map."
+      },
+      {
+        "title": "View Distance, Compass Bearing, Routes & Share Cards",
+        "details": "Review exact straight-line air distance (km/m or mi/ft) and cardinal compass bearing, open Google Maps or OpenStreetMap for walking/driving directions, restore any of your last 5 measured targets from local history, or share an annotated photo & GPS location card via WhatsApp, Email, SMS, or Messenger."
+      }
+    ]
+  }
+}
