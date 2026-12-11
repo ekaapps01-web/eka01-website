@@ -1,3 +1,1553 @@
+/* EKA01 Website — Finalized Production Stylesheet */
+:root {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "DM Sans", "Noto Sans Hebrew", "Noto Sans JP", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  --navy-deep: #061326;
+  --navy-hero: #071832;
+  --blue-primary: #0878ef;
+  --blue-bright: #199bff;
+  --ink-dark: #101b31;
+  --ink-muted: #4a5a72;
+  --border-soft: #dce6f4;
+}
 
-:root{font-family:Inter,"Noto Sans Hebrew","Noto Sans JP","Noto Sans KR",Arial,sans-serif;color:#101b31;background:#f5f7fb;font-synthesis:none}
-*{box-sizing:border-box}body{margin:0}.topbar{height:78px;background:#07172f;color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 max(5vw,24px);gap:24px}.brand,.footer-brand{font-size:30px;font-weight:800;letter-spacing:-1.5px;color:#fff;text-decoration:none}.brand span,.footer-brand span{color:#1d9bf0}.topbar nav{display:flex;gap:30px}.topbar nav a{color:#e7eefb;text-decoration:none;font-size:14px}.language select{border:1px solid #40516a;border-radius:10px;background:#122641;color:#fff;padding:10px 12px}.hero{background:radial-gradient(circle at 80% 20%,#1d4f89 0,#0b2343 42%,#07172f 78%);color:white;padding:90px max(7vw,28px);min-height:420px}.hero-inner{max-width:1120px;margin:auto}.eyebrow{color:#7cc5ff;text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.05;max-width:750px;margin:18px 0}.hero p{font-size:19px;line-height:1.6;color:#d5e2f4;max-width:620px}.button{display:inline-block;background:#0878ef;color:#fff;padding:15px 22px;border-radius:13px;text-decoration:none;font-weight:700;margin-top:14px}.section{max-width:1160px;margin:0 auto;padding:64px 26px}.section h2{font-size:32px;margin:0 0 26px}.app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(245px,1fr));gap:20px}.app-card{background:white;border:1px solid #e3e9f2;border-radius:20px;padding:22px;box-shadow:0 8px 28px #10284a0b;color:inherit;text-decoration:none;transition:transform .2s}.app-card:hover{transform:translateY(-4px)}.app-icon{width:84px;height:84px;border-radius:20px;object-fit:cover;background:#e9f1fb}.app-card h3{margin:16px 0 6px;font-size:21px}.app-card p{color:#53627a;line-height:1.5}.status{display:inline-block;background:#e6f7eb;color:#13763a;padding:6px 10px;border-radius:30px;font-size:12px;font-weight:700}.status.soon{background:#fff2d8;color:#9a5900}footer{background:#07172f;color:white;padding:42px max(5vw,24px);text-align:center}footer p{color:#c7d5e8}footer small{color:#9eacc1}.detail-hero{background:white;padding:55px max(5vw,24px);display:flex;gap:30px;align-items:center}.detail-hero img{width:130px;height:130px;border-radius:28px;object-fit:cover}.detail-hero h1{font-size:42px;margin:0 0 10px}.detail-hero p{color:#53627a;font-size:18px}.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.feature{background:white;border:1px solid #e3e9f2;padding:18px;border-radius:14px}.screens{display:flex;gap:16px;overflow:auto}.screens img{height:300px;width:auto;border-radius:18px;border:1px solid #dce4ef}.muted{color:#66748a}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}html[dir=rtl] body{text-align:right}html[dir=rtl] .topbar{flex-direction:row-reverse}html[dir=rtl] .topbar nav{flex-direction:row-reverse}html[dir=rtl] .detail-hero{flex-direction:row-reverse}@media(max-width:700px){.topbar{height:auto;min-height:70px;flex-wrap:wrap;padding:16px 20px}.topbar nav{order:3;width:100%;justify-content:space-between;gap:10px}.topbar nav a{font-size:12px}.hero{padding-top:65px;padding-bottom:65px}.detail-hero{flex-direction:column;align-items:flex-start}.detail-hero h1{font-size:34px}html[dir=rtl] .detail-hero{align-items:flex-end}}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.eka-body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-body);
+  color: var(--ink-dark);
+  background: #f6f9fd;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.eka-main {
+  flex: 1 0 auto;
+}
+
+.eka-container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+/* STICKY TOP HEADER BAR (64px) */
+.eka-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  height: 64px;
+  padding: 0 24px;
+  background: rgba(6, 19, 38, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eka-brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.eka-brand-logo {
+  height: 30px;
+  width: auto;
+}
+
+.eka-topnav {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #e7eefb;
+}
+
+.eka-topnav a {
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.eka-topnav a:hover,
+.eka-topnav a.is-active {
+  color: #38a8ff;
+}
+
+.eka-lang-select {
+  appearance: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  padding: 6px 12px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.eka-lang-select option {
+  background: #071832;
+  color: #ffffff;
+}
+
+/* HERO SECTION */
+.eka-hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--navy-hero);
+  color: #ffffff;
+  padding: 32px 0 56px;
+}
+
+.eka-hero-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 66%;
+}
+
+.eka-hero-scrim-x {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 16, 36, 0.91) 0%,
+    rgba(6, 22, 51, 0.68) 46%,
+    rgba(7, 23, 47, 0.12) 74%,
+    rgba(7, 23, 47, 0.25) 100%
+  );
+}
+
+[dir="rtl"] .eka-hero-scrim-x {
+  background: linear-gradient(
+    270deg,
+    rgba(5, 16, 36, 0.91) 0%,
+    rgba(6, 22, 51, 0.68) 46%,
+    rgba(7, 23, 47, 0.12) 74%,
+    rgba(7, 23, 47, 0.25) 100%
+  );
+}
+
+.eka-hero-scrim-y {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(6, 19, 38, 0.3) 0%,
+    rgba(6, 19, 38, 0) 45%,
+    rgba(7, 24, 50, 0.72) 84%,
+    #071832 100%
+  );
+}
+
+.eka-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+}
+
+.eka-eyebrow {
+  color: #6bc1ff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.eka-hero-title {
+  margin: 0 0 12px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(30px, 4.6vw, 52px);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+  white-space: nowrap;
+}
+
+.eka-highlight {
+  color: var(--blue-bright);
+}
+
+.eka-hero-intro {
+  margin: 0 0 18px;
+  color: #dbe7f8;
+  font-size: 16px;
+  line-height: 1.45;
+  max-width: 540px;
+}
+
+.eka-cta-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--blue-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(8, 120, 239, 0.5);
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.eka-cta-pill:hover {
+  background: #1b8aff;
+  transform: translateY(-2px);
+}
+
+/* COMPACT 3D ANDROID SMARTPHONE IN UPPER-RIGHT SKY */
+.eka-hero-phone-col {
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  margin-top: -8px;
+}
+
+.eka-phone-stage {
+  position: relative;
+  perspective: 1100px;
+}
+
+.eka-phone-glow {
+  position: absolute;
+  inset: -12px;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(14, 148, 255, 0.45) 0%, rgba(7, 23, 47, 0) 72%);
+  filter: blur(22px);
+  opacity: 0.6;
+}
+
+.eka-phone-shell {
+  position: relative;
+  width: 132px;
+  height: 256px;
+  padding: 2px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #647b99 0%, #25354b 38%, #0f1928 75%, #465d7c 100%);
+  transform: rotateY(-18deg) rotateX(6deg) rotateZ(7deg);
+  box-shadow:
+    7px 9px 0px -2px #2c3e58,
+    9px 11px 0px -1px #111c2d,
+    14px 20px 34px rgba(0, 5, 15, 0.72),
+    -3px -3px 14px rgba(45, 156, 255, 0.2);
+}
+
+.eka-phone-screen {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(180deg, #061326 0%, #071936 55%, #040d1e 100%);
+  border: 2px solid #091321;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.eka-phone-cam {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #02060d;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  margin: 8px auto 0;
+}
+
+.eka-phone-brand {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  padding: 18px 14px 0;
+}
+
+.eka-phone-logo {
+  width: 78px;
+  height: auto;
+}
+
+.eka-phone-waves {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 150px;
+}
+
+.eka-phone-bar {
+  position: relative;
+  z-index: 2;
+  width: 40px;
+  height: 4px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.35);
+  margin: 0 auto 7px;
+}
+
+/* CONTINUOUS GRADIENT CANVAS */
+.eka-gradient-canvas {
+  background: linear-gradient(
+    180deg,
+    #071832 0%,
+    #0e2850 18%,
+    #1c4478 36%,
+    #4a74a8 54%,
+    #9bb7d9 70%,
+    #dce7f5 84%,
+    #f6f9fd 100%
+  );
+}
+
+.eka-section {
+  scroll-margin-top: 64px;
+  padding-top: 32px;
+  padding-bottom: 24px;
+}
+
+.eka-section-head {
+  margin-bottom: 20px;
+}
+
+.eka-play-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #38a8ff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.eka-play-eyebrow:hover {
+  color: #7cc5ff;
+}
+
+.eka-section-title {
+  margin: 4px 0 2px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 32px;
+  color: #ffffff;
+}
+
+.eka-section-sub {
+  margin: 0;
+  color: #c8daf2;
+  font-size: 14px;
+}
+
+/* 4 VERTICALLY STACKED DARK-GLASS STATUS WINDOWS */
+.eka-windows-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.eka-status-window {
+  background: rgba(11, 31, 61, 0.82);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(4, 13, 28, 0.28);
+  color: #ffffff;
+}
+
+.eka-window-header {
+  padding: 14px 20px;
+  background: rgba(8, 23, 46, 0.72);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.eka-window-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.eka-rank {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #7fa3cc;
+}
+
+.eka-window-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.accent-emerald { color: #34d399; }
+.accent-sky { color: #60a5fa; }
+.accent-ice { color: #93c5fd; }
+.accent-amber { color: #fbbf24; }
+
+.eka-window-count {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #9eb9dc;
+}
+
+.eka-window-sub {
+  font-size: 12px;
+  color: #b5cae6;
+}
+
+.eka-window-empty {
+  padding: 18px 20px;
+  font-size: 13px;
+  color: #a9c2e3;
+}
+
+.eka-app-rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.eka-app-row {
+  padding: 12px 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: background 0.15s ease;
+}
+
+.eka-app-row:first-child {
+  border-top: none;
+}
+
+.eka-app-row:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.is-extra-row {
+  display: none;
+}
+
+.is-expanded .is-extra-row {
+  display: flex;
+}
+
+.eka-app-row-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.eka-row-num {
+  width: 24px;
+  flex-shrink: 0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #7fa3cc;
+}
+
+.eka-app-icon-img,
+.eka-app-icon-fallback {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.eka-app-icon-img {
+  object-fit: cover;
+}
+
+.eka-app-icon-fallback {
+  background: linear-gradient(135deg, #0b3c78 0%, #199bff 100%);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eka-app-row-text {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.eka-app-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eka-app-row-main:hover .eka-app-name {
+  color: #6bc1ff;
+}
+
+.eka-app-tagline {
+  font-size: 12px;
+  color: #c2d5ee;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eka-app-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.eka-btn-play-sm {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  background: var(--blue-primary);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background 0.15s ease;
+}
+
+.eka-btn-play-sm:hover {
+  background: #1b8aff;
+}
+
+.eka-btn-details {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2eefc;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.eka-btn-details:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.eka-window-footer {
+  padding: 10px 20px;
+  background: rgba(7, 21, 43, 0.8);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  text-align: center;
+}
+
+.eka-expand-btn {
+  background: none;
+  border: none;
+  color: #6bc1ff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.eka-expand-btn:hover {
+  color: #ffffff;
+}
+
+/* 05. MORE TO COME WINDOW */
+.eka-concepts-window {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 24px rgba(16, 27, 49, 0.08);
+  color: var(--ink-dark);
+}
+
+.eka-concepts-header {
+  padding: 14px 20px;
+  background: #eef4fc;
+  border-bottom: 1px solid var(--border-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.eka-rank-light,
+.eka-concepts-count,
+.eka-row-num-light {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #53627a;
+}
+
+.eka-concepts-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 24px;
+  color: #0d1b31;
+}
+
+.eka-concepts-sub {
+  font-size: 12px;
+  color: #53627a;
+}
+
+.eka-concepts-empty {
+  padding: 18px 20px;
+  font-size: 13px;
+  color: #53627a;
+}
+
+.eka-concept-row {
+  padding: 12px 20px;
+  border-top: 1px solid #e5edf7;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eka-concept-row:first-child {
+  border-top: none;
+}
+
+.eka-concept-row:hover {
+  background: #f5f9ff;
+}
+
+.eka-concept-main {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.eka-concept-icon-img,
+.eka-concept-icon-fallback {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  flex-shrink: 0;
+}
+
+.eka-concept-icon-img {
+  object-fit: cover;
+}
+
+.eka-concept-icon-fallback {
+  background: linear-gradient(135deg, #0b2343 0%, #184377 100%);
+  color: #7cc5ff;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eka-concept-title-line {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.eka-concept-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #0d1b31;
+}
+
+.eka-concept-hook {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--blue-primary);
+}
+
+.eka-concept-desc {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: #53627a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eka-concept-tag {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--blue-primary);
+  flex-shrink: 0;
+}
+
+.eka-concepts-footer {
+  padding: 10px 20px;
+  background: #eef4fc;
+  border-top: 1px solid var(--border-soft);
+  text-align: center;
+}
+
+.eka-expand-btn-light {
+  background: none;
+  border: none;
+  color: var(--blue-primary);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* ABOUT US CARD */
+.eka-about-section {
+  scroll-margin-top: 64px;
+  padding-top: 16px;
+  padding-bottom: 36px;
+}
+
+.eka-about-card {
+  background: #ffffff;
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 26px 28px;
+  box-shadow: 0 4px 16px rgba(16, 27, 49, 0.04);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eka-about-eyebrow,
+.eka-card-eyebrow {
+  color: var(--blue-primary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.eka-about-title {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 30px;
+  color: var(--ink-dark);
+}
+
+.eka-about-text {
+  margin: 0;
+  max-width: 560px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-muted);
+}
+
+/* DETAIL & PRIVACY PAGES */
+.eka-detail-canvas {
+  background: linear-gradient(180deg, #071832 0%, #102b54 14%, #eef4fc 30%, #f6f9fd 100%);
+  padding: 28px 24px 48px;
+}
+
+.eka-detail-container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.eka-back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #a9ccf5;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.eka-back-link:hover {
+  color: #ffffff;
+}
+
+.eka-detail-hero {
+  background: linear-gradient(135deg, #091d3b 0%, #0f2c57 100%);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 24px;
+  padding: 28px;
+  color: #ffffff;
+  box-shadow: 0 18px 40px rgba(4, 13, 28, 0.35);
+  margin-bottom: 22px;
+}
+
+.eka-detail-hero-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.eka-detail-identity {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.eka-detail-icon-img,
+.eka-detail-icon-fallback {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.eka-detail-icon-img {
+  object-fit: cover;
+}
+
+.eka-detail-icon-fallback {
+  background: linear-gradient(135deg, #0b3c78 0%, #199bff 100%);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eka-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.eka-status-pill {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.badge-emerald { color: #34d399; }
+.badge-sky { color: #60a5fa; }
+.badge-ice { color: #93c5fd; }
+.badge-amber { color: #fbbf24; }
+
+.eka-package-id {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  color: #9ec0e6;
+}
+
+.eka-detail-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(28px, 3.6vw, 38px);
+  line-height: 1.1;
+}
+
+.eka-detail-hook {
+  margin: 6px 0 0;
+  color: #d4e4f9;
+  font-size: 15px;
+}
+
+.eka-btn-play-lg {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: var(--blue-primary);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 8px 20px rgba(8, 120, 239, 0.35);
+}
+
+.eka-btn-play-lg:hover {
+  background: #1b8aff;
+}
+
+.eka-card {
+  background: #ffffff;
+  border: 1px solid var(--border-soft);
+  border-radius: 24px;
+  padding: 26px 28px;
+  box-shadow: 0 4px 16px rgba(16, 27, 49, 0.04);
+  margin-bottom: 22px;
+}
+
+.eka-card-title {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--ink-dark);
+}
+
+.eka-card-header-split {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.eka-prose {
+  margin-top: 14px;
+  color: #344661;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.eka-prose p {
+  margin: 0 0 12px;
+}
+
+.eka-prose p:last-child {
+  margin-bottom: 0;
+}
+
+/* PROBLEMS IT SOLVES */
+.eka-problems-list {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.eka-problem-item {
+  background: #f6f9fe;
+  border: 1px solid #dce8f8;
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.eka-problem-q,
+.eka-problem-a {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.eka-tag-problem,
+.eka-tag-solution {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 2px 8px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.eka-tag-problem {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.eka-tag-solution {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+/* MARKETING HIGHLIGHTS & COMPACT YOUTUBE THUMBNAILS */
+.eka-highlights-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.eka-highlight-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #f7faff;
+  border: 1px solid #e1ebf8;
+  font-size: 15px;
+  line-height: 1.45;
+  color: #1f324d;
+}
+
+.eka-highlight-check {
+  color: var(--blue-primary);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.eka-video-thumb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 14px 7px 7px;
+  border-radius: 16px;
+  background: #f4f8ff;
+  border: 1px solid #cde0f8;
+  cursor: pointer;
+  text-align: start;
+  font-family: inherit;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.eka-video-thumb-btn:hover {
+  background: #e8f2ff;
+  border-color: #7db8ff;
+}
+
+.eka-video-thumb-frame {
+  position: relative;
+  width: 118px;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #07172f;
+  flex-shrink: 0;
+}
+
+.eka-video-thumb-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.eka-video-play-circle {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  color: #ffffff;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.eka-video-play-circle.is-blue { background: var(--blue-primary); }
+.eka-video-play-circle.is-teal { background: #0f766e; }
+
+.eka-video-thumb-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.eka-video-thumb-text strong {
+  font-size: 13px;
+  color: var(--ink-dark);
+}
+
+.eka-video-thumb-text span {
+  font-size: 11px;
+  color: #556985;
+}
+
+/* STEP-BY-STEP INSTRUCTIONS */
+.eka-steps-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.eka-step-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: #f8fbff;
+  border: 1px solid #e1ebf8;
+}
+
+.eka-step-num {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: var(--navy-hero);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.eka-step-title {
+  margin: 0 0 4px;
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--ink-dark);
+}
+
+.eka-step-details {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.65;
+  color: #364966;
+}
+
+/* VIDEO LIGHTBOX MODAL */
+.eka-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(3, 11, 23, 0.86);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.eka-modal[hidden] {
+  display: none;
+}
+
+.eka-modal-box {
+  width: 100%;
+  max-width: 840px;
+  background: #08172e;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.eka-modal-head {
+  padding: 14px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.eka-modal-kicker {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6bc1ff;
+}
+
+.eka-modal-title {
+  margin: 2px 0 0;
+  font-family: var(--font-display);
+  font-size: 22px;
+}
+
+.eka-modal-close {
+  background: rgba(255, 255, 255, 0.12);
+  border: none;
+  color: #ffffff;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.eka-modal-player {
+  aspect-ratio: 16 / 9;
+  background: #000000;
+}
+
+.eka-modal-player iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* PRIVACY POLICY SPECIFICS */
+.eka-privacy-dates {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: #c5daf4;
+}
+
+.eka-privacy-scope-bar {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.eka-privacy-scope {
+  margin: 0;
+  font-size: 14px;
+  color: #d4e3f8;
+  max-width: 640px;
+}
+
+.eka-view-toggle {
+  display: inline-flex;
+  padding: 4px;
+  border-radius: 12px;
+  background: #051022;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.eka-view-toggle button {
+  border: none;
+  background: transparent;
+  color: #a8c2e3;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.eka-view-toggle button.is-active {
+  background: var(--blue-primary);
+  color: #ffffff;
+}
+
+.eka-muted-note {
+  font-size: 12px;
+  color: #53627a;
+}
+
+.eka-covered-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 14px;
+}
+
+.eka-covered-box {
+  background: #f6f9fe;
+  border: 1px solid #dce8f8;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.eka-covered-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--blue-primary);
+  margin-bottom: 8px;
+}
+
+.eka-covered-box ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.eka-covered-box a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink-dark);
+}
+
+.eka-covered-box a:hover {
+  color: var(--blue-primary);
+  text-decoration: underline;
+}
+
+.eka-pdf-frame {
+  width: 100%;
+  height: 680px;
+  border-radius: 16px;
+  border: 1px solid var(--border-soft);
+}
+
+.eka-policy-body {
+  color: #344661;
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.eka-policy-section {
+  padding-top: 22px;
+  margin-top: 22px;
+  border-top: 1px solid #e8eef7;
+}
+
+.eka-policy-section:first-child {
+  padding-top: 0;
+  margin-top: 0;
+  border-top: none;
+}
+
+.eka-policy-section h2 {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 26px;
+  color: var(--blue-primary);
+}
+
+.eka-policy-section ul {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+
+.eka-policy-section li {
+  margin-bottom: 8px;
+}
+
+.eka-policy-section code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  background: #f1f6fd;
+  padding: 2px 6px;
+  border-radius: 5px;
+}
+
+.eka-policy-section a {
+  color: var(--blue-primary);
+  font-weight: 600;
+}
+
+.eka-contact-card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eka-contact-sub {
+  margin: 6px 0 0;
+  font-size: 14px;
+  color: var(--ink-muted);
+  max-width: 560px;
+}
+
+.eka-btn-navy {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  border-radius: 14px;
+  background: var(--navy-hero);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.eka-btn-navy:hover {
+  background: #0f2950;
+}
+
+/* GRADIENT CLOSING BAND */
+.eka-footer {
+  background: linear-gradient(
+    180deg,
+    #f6f9fd 0%,
+    #bdcfe8 18%,
+    #5a7ca8 40%,
+    #1b3860 64%,
+    #07172f 84%,
+    #040b18 100%
+  );
+  color: #ffffff;
+  text-align: center;
+  padding: 42px 24px 32px;
+}
+
+.eka-footer-logo-wrap {
+  display: inline-flex;
+  justify-content: center;
+}
+
+.eka-footer-logo {
+  height: 32px;
+  width: auto;
+}
+
+.eka-footer-tagline {
+  margin: 8px 0 6px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #e5eefb;
+}
+
+.eka-footer-copy {
+  font-size: 11px;
+  color: #8fa5c2;
+}
+
+/* STICKY BOTTOM NAVIGATION BAR (48px) */
+.eka-bottombar {
+  position: sticky;
+  bottom: 0;
+  z-index: 40;
+  height: 48px;
+  background: rgba(6, 19, 38, 0.95);
+  backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.eka-bottomnav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #e7eefb;
+  overflow-x: auto;
+}
+
+.eka-bottomnav a {
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.eka-bottomnav a:hover,
+.eka-bottomnav a.is-active {
+  color: #38a8ff;
+  font-weight: 600;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .eka-topnav {
+    display: none;
+  }
+
+  .eka-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .eka-hero-title {
+    white-space: normal;
+  }
+
+  .eka-hero-phone-col {
+    justify-content: flex-end;
+    margin-top: 4px;
+  }
+
+  .eka-phone-shell {
+    width: 114px;
+    height: 220px;
+  }
+
+  .eka-btn-play-sm {
+    display: none;
+  }
+
+  .eka-bottomnav {
+    gap: 16px;
+    font-size: 12px;
+  }
+}
