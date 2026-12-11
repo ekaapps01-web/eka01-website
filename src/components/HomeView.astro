@@ -1,0 +1,339 @@
+---
+import Base from "../layouts/Base.astro";
+import i18n from "../i18n.json";
+
+const lang = Astro.props.lang || "en";
+const t = (i18n as Record<string, any>)[lang] || (i18n as Record<string, any>).en;
+const appPrefix = lang === "en" ? "/apps/" : `/${lang}/apps/`;
+
+function pickLocalized(field: any, code: string): string {
+  if (!field) return "";
+  if (typeof field === "string") return field;
+  return field[code] || field.en || Object.values(field).find((v) => typeof v === "string" && v) || "";
+}
+
+function getInitials(name: string): string {
+  const words = (name || "EKA").replace(/[^a-zA-Z0-9 ]/g, " ").trim().split(/\s+/);
+  if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
+  return (words[0] || "EK").slice(0, 2).toUpperCase();
+}
+
+const appModules = import.meta.glob("../content/apps/*.json", { eager: true });
+const rawApps = Object.values(appModules)
+  .map((mod: any) => mod.default || mod)
+  .filter((a: any) => a && a.slug && a.name)
+  .sort((a: any, b: any) => (Number(a.order) || 999) - (Number(b.order) || 999));
+
+const conceptModules = import.meta.glob("../content/more-to-come/*.json", { eager: true });
+const concepts = Object.values(conceptModules)
+  .map((mod: any) => mod.default || mod)
+  .filter((c: any) => c && c.slug && c.name && c.visible !== false)
+  .sort((a: any, b: any) => (Number(a.order) || 999) - (Number(b.order) || 999))
+  .slice(0, 20);
+
+const STATUS_WINDOWS = [
+  {
+    status: "available",
+    rank: "01",
+    title: t.available || "Available on Google Play",
+    subtitle: "Production releases ready to download on Android devices.",
+    accentClass: "accent-emerald",
+    maxLimit: 40,
+  },
+  {
+    status: "closed-testing",
+    rank: "02",
+    title: t.closedTesting || "Closed Testing",
+    subtitle: "Active beta releases undergoing tester validation on Google Play.",
+    accentClass: "accent-sky",
+    maxLimit: 5,
+  },
+  {
+    status: "internal-testing",
+    rank: "03",
+    title: t.internalTesting || "Internal Testing",
+    subtitle: "Early builds in quality assurance and telemetry verification.",
+    accentClass: "accent-ice",
+    maxLimit: 5,
+  },
+  {
+    status: "in-development",
+    rank: "04",
+    title: t.inDevelopment || "In Development",
+    subtitle: "New architectures currently being engineered.",
+    accentClass: "accent-amber",
+    maxLimit: 5,
+  },
+];
+
+const INITIAL_VISIBLE = 5;
+---
+<Base lang={lang} title="Home" activeNav="home">
+  <!-- COMPACT TWILIGHT HERO + 3D ANDROID SMARTPHONE -->
+  <section class="eka-hero">
+    <img
+      src="/images/hero-mountain-lake.jpg"
+      alt="Twilight mountain lake reflection"
+      class="eka-hero-bg"
+    />
+    <div class="eka-hero-scrim-x"></div>
+    <div class="eka-hero-scrim-y"></div>
+
+    <div class="eka-container eka-hero-grid">
+      <div class="eka-hero-copy">
+        <div class="eka-eyebrow">{t.eyebrowHero}</div>
+        <h1 class="eka-hero-title">
+          {lang === "en" ? (
+            <>Apps that make life <span class="eka-highlight">easier.</span></>
+          ) : (
+            t.headline
+          )}
+        </h1>
+        <p class="eka-hero-intro">{t.intro}</p>
+        <a href="#apps" class="eka-cta-pill">
+          <span>{t.explore}</span>
+          <span aria-hidden="true">&darr;</span>
+        </a>
+      </div>
+
+      <div class="eka-hero-phone-col" aria-hidden="true">
+        <div class="eka-phone-stage">
+          <div class="eka-phone-glow"></div>
+          <div class="eka-phone-shell">
+            <div class="eka-phone-screen">
+              <div class="eka-phone-cam"></div>
+              <div class="eka-phone-brand">
+                <img src="/images/eka01-logo.svg" alt="" class="eka-phone-logo" />
+              </div>
+              <svg class="eka-phone-waves" viewBox="0 0 380 260" preserveAspectRatio="none">
+                <defs>
+                  <linearGradient id="ekaWaveGlow" x1="0%" y1="90%" x2="100%" y2="10%">
+                    <stop offset="0%" stop-color="#0050cc" stop-opacity="0.1" />
+                    <stop offset="45%" stop-color="#0099ff" stop-opacity="0.88" />
+                    <stop offset="100%" stop-color="#8ce6ff" stop-opacity="1" />
+                  </linearGradient>
+                  <linearGradient id="ekaWaveFill" x1="25%" y1="0%" x2="75%" y2="100%">
+                    <stop offset="0%" stop-color="#0095ff" stop-opacity="0.48" />
+                    <stop offset="65%" stop-color="#0044aa" stop-opacity="0.2" />
+                    <stop offset="100%" stop-color="#041022" stop-opacity="0" />
+                  </linearGradient>
+                </defs>
+                <ellipse cx="265" cy="145" rx="165" ry="85" fill="url(#ekaWaveFill)" opacity="0.7" />
+                <path d="M-20,240 C95,232 195,180 415,58 L415,265 L-20,265 Z" fill="url(#ekaWaveFill)" />
+                <path d="M-15,240 C100,230 205,168 412,54" fill="none" stroke="url(#ekaWaveGlow)" stroke-width="5.5" />
+                <path d="M40,234 C135,215 230,152 412,54" fill="none" stroke="#d8f3ff" stroke-width="2" opacity="0.9" />
+              </svg>
+              <div class="eka-phone-bar"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTINUOUS GRADIENT CANVAS: DEEP NAVY (#071832) -> DAYLIGHT ICE WHITE (#f6f9fd) -->
+  <div class="eka-gradient-canvas">
+    <section id="apps" class="eka-container eka-section">
+      <div class="eka-section-head">
+        <div>
+          <a
+            href="https://play.google.com/store/search?q=EKA01&c=apps"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="eka-play-eyebrow"
+          >
+            <span>{t.eyebrowApps}</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+          <h2 class="eka-section-title">{t.ourApps}</h2>
+          <p class="eka-section-sub">{t.appsSub}</p>
+        </div>
+      </div>
+
+      <div class="eka-windows-stack">
+        {STATUS_WINDOWS.map((win) => {
+          const items = rawApps
+            .filter((app: any) => (app.status || "available") === win.status)
+            .slice(0, win.maxLimit);
+
+          return (
+            <div class="eka-status-window" data-window={win.status}>
+              <div class="eka-window-header">
+                <div class="eka-window-title-group">
+                  <span class="eka-rank">{win.rank}.</span>
+                  <h3 class={`eka-window-title ${win.accentClass}`}>{win.title}</h3>
+                  <span class="eka-window-count">
+                    &middot; {items.length} / {win.maxLimit} apps
+                  </span>
+                </div>
+                <span class="eka-window-sub">
+                  {win.subtitle} (Limit: {win.maxLimit})
+                </span>
+              </div>
+
+              {items.length === 0 ? (
+                <div class="eka-window-empty">
+                  No applications listed in this stage yet.
+                </div>
+              ) : (
+                <div class="eka-app-rows">
+                  {items.map((app: any, idx: number) => {
+                    const href = `${appPrefix}${app.slug}/`;
+                    const hook = pickLocalized(app.tagline, lang);
+                    const isHidden = idx >= INITIAL_VISIBLE;
+                    return (
+                      <div class={`eka-app-row ${isHidden ? "is-extra-row" : ""}`}>
+                        <a href={href} class="eka-app-row-main">
+                          <span class="eka-row-num">{idx + 1}.</span>
+                          {app.icon ? (
+                            <img src={app.icon} alt={app.name} class="eka-app-icon-img" loading="lazy" />
+                          ) : (
+                            <div class="eka-app-icon-fallback">{getInitials(app.name)}</div>
+                          )}
+                          <div class="eka-app-row-text">
+                            <div class="eka-app-name">{app.name}</div>
+                            {hook && <div class="eka-app-tagline">{hook}</div>}
+                          </div>
+                        </a>
+
+                        <div class="eka-app-row-actions">
+                          {app.playStoreUrl && (
+                            <a
+                              href={app.playStoreUrl}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="eka-btn-play-sm"
+                            >
+                              <span>Google Play</span>
+                              <span aria-hidden="true">&#8599;</span>
+                            </a>
+                          )}
+                          <a href={href} class="eka-btn-details">
+                            <span>Details</span>
+                            <span aria-hidden="true">&rsaquo;</span>
+                          </a>
+                        </div>
+                      </div>
+                    );
+                  })}
+                </div>
+              )}
+
+              {items.length > INITIAL_VISIBLE && (
+                <div class="eka-window-footer">
+                  <button
+                    type="button"
+                    class="eka-expand-btn"
+                    data-expand-target={win.status}
+                    data-total={items.length}
+                    data-limit={win.maxLimit}
+                    data-kind="apps"
+                  >
+                    Show all {items.length} apps (+{items.length - INITIAL_VISIBLE} more, up to {win.maxLimit} max) &darr;
+                  </button>
+                </div>
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </section>
+
+    <!-- 05. MORE TO COME (UP TO 20 CONCEPTS) -->
+    <section id="more-to-come" class="eka-container eka-section">
+      <div class="eka-concepts-window" data-window="more-to-come">
+        <div class="eka-concepts-header">
+          <div class="eka-window-title-group">
+            <span class="eka-rank-light">05.</span>
+            <h2 class="eka-concepts-title">{t.moreToComeTitle}</h2>
+            <span class="eka-concepts-count">&middot; {concepts.length} / 20 concepts</span>
+          </div>
+          <span class="eka-concepts-sub">{t.moreToComeIntro} (Limit: 20)</span>
+        </div>
+
+        {concepts.length === 0 ? (
+          <div class="eka-concepts-empty">
+            New concepts managed in Pages CMS will appear here automatically.
+          </div>
+        ) : (
+          <div class="eka-concept-rows">
+            {concepts.map((concept: any, idx: number) => {
+              const cTagline = pickLocalized(concept.tagline, lang);
+              const cDesc = pickLocalized(concept.description, lang);
+              const isHidden = idx >= INITIAL_VISIBLE;
+              return (
+                <div class={`eka-concept-row ${isHidden ? "is-extra-row" : ""}`}>
+                  <div class="eka-concept-main">
+                    <span class="eka-row-num-light">{idx + 1}.</span>
+                    {concept.icon ? (
+                      <img src={concept.icon} alt={concept.name} class="eka-concept-icon-img" loading="lazy" />
+                    ) : (
+                      <div class="eka-concept-icon-fallback">{getInitials(concept.name)}</div>
+                    )}
+                    <div class="eka-app-row-text">
+                      <div class="eka-concept-title-line">
+                        <span class="eka-concept-name">{concept.name}</span>
+                        {cTagline && <span class="eka-concept-hook">&mdash; {cTagline}</span>}
+                      </div>
+                      {cDesc && <p class="eka-concept-desc">{cDesc}</p>}
+                    </div>
+                  </div>
+                  <span class="eka-concept-tag">{t.conceptLabel}</span>
+                </div>
+              );
+            })}
+          </div>
+        )}
+
+        {concepts.length > INITIAL_VISIBLE && (
+          <div class="eka-concepts-footer">
+            <button
+              type="button"
+              class="eka-expand-btn-light"
+              data-expand-target="more-to-come"
+              data-total={concepts.length}
+              data-limit="20"
+              data-kind="concepts"
+            >
+              Show all {concepts.length} concepts (+{concepts.length - INITIAL_VISIBLE} more, up to 20 max) &darr;
+            </button>
+          </div>
+        )}
+      </div>
+    </section>
+
+    <!-- ABOUT US CARD -->
+    <section id="about" class="eka-container eka-about-section">
+      <div class="eka-about-card">
+        <div>
+          <div class="eka-about-eyebrow">{t.eyebrowAbout}</div>
+          <h2 class="eka-about-title">{t.aboutTitle}</h2>
+        </div>
+        <p class="eka-about-text">{t.aboutText}</p>
+      </div>
+    </section>
+  </div>
+
+  <script is:inline>
+    (function () {
+      document.querySelectorAll("[data-expand-target]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const target = btn.getAttribute("data-expand-target");
+          const total = btn.getAttribute("data-total");
+          const limit = btn.getAttribute("data-limit");
+          const kind = btn.getAttribute("data-kind");
+          const container = document.querySelector('[data-window="' + target + '"]');
+          if (!container) return;
+          const expanded = container.classList.toggle("is-expanded");
+          if (expanded) {
+            btn.textContent = "Show first 5 " + kind + " ↑";
+          } else {
+            const extra = Number(total) - 5;
+            btn.textContent =
+              "Show all " + total + " " + kind + " (+" + extra + " more, up to " + limit + " max) ↓";
+          }
+        });
+      });
+    })();
+  </script>
+</Base>
