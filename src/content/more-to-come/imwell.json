@@ -1,0 +1,33 @@
+{
+  "slug": "imwell",
+  "name": "IMWell",
+  "icon": "",
+  "tagline": {
+    "en": "A better day starts with you.",
+    "es": "Un día mejor comienza contigo.",
+    "fr": "Une meilleure journée commence par vous.",
+    "de": "Ein besserer Tag beginnt mit dir.",
+    "pt": "Um dia melhor começa com você.",
+    "it": "Una giornata migliore inizia da te.",
+    "ru": "Хороший день начинается с вас.",
+    "he": "יום טוב יותר מתחיל בך.",
+    "ko": "더 나은 하루는 당신에게서 시작됩니다.",
+    "ja": "より良い一日はあなたから始まる。",
+    "zh": "美好的一天从你开始。"
+  },
+  "description": {
+    "en": "A positive daily reminder designed to help you start your morning with a smile.",
+    "es": "Un recordatorio diario positivo diseñado para ayudarte a comenzar la mañana con una sonrisa.",
+    "fr": "Un rappel quotidien positif conçu pour vous aider à commencer votre matinée avec le sourire.",
+    "de": "Eine positive tägliche Erinnerung, mit der Sie Ihren Morgen mit einem Lächeln beginnen.",
+    "pt": "Um lembrete diário positivo projetado para ajudar você a começar a manhã com um sorriso.",
+    "it": "Un promemoria quotidiano positivo pensato per aiutarti a iniziare la giornata con un sorriso.",
+    "ru": "Позитивное ежедневное напоминание, помогающее начать утро с улыбки.",
+    "he": "תזכורת יומית חיובית שנועדה לעזור לכם להתחיל את הבוקר עם חיוך.",
+    "ko": "미소와 함께 아침을 시작할 수 있도록 도와주는 긍정적인 일일 알림 앱입니다.",
+    "ja": "笑顔で朝をスタートできるようサポートするポジティブなデイリーリマインダー。",
+    "zh": "积极的每日提醒，助您带着微笑开启清晨。"
+  },
+  "order": 3,
+  "visible": true
+}
