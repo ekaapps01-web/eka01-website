@@ -1,39 +1,142 @@
 ---
 import i18n from "../i18n.json";
-const locales = ["en","es","fr","de","pt","it","ru","he","ko","ja","zh"];
-const langNames = {en:"English",es:"Español",fr:"Français",de:"Deutsch",pt:"Português",it:"Italiano",ru:"Русский",he:"עברית",ko:"한국어",ja:"日本語",zh:"简体中文"};
+
+const locales = ["en", "es", "fr", "de", "pt", "it", "ru", "he", "ko", "ja", "zh"];
+const langNames: Record<string, string> = {
+  en: "English",
+  es: "Español",
+  fr: "Français",
+  de: "Deutsch",
+  pt: "Português",
+  it: "Italiano",
+  ru: "Русский",
+  he: "עברית",
+  ko: "한국어",
+  ja: "日本語",
+  zh: "简体中文",
+};
+
 const lang = Astro.props.lang || Astro.currentLocale || "en";
-const t = i18n[lang] || i18n.en;
+const t = (i18n as Record<string, any>)[lang] || (i18n as Record<string, any>).en;
 const rtl = lang === "he";
 const pageTitle = Astro.props.title || "EKA01";
+const activeNav = Astro.props.activeNav || "home";
+const homeHref = lang === "en" ? "/" : `/${lang}/`;
+const privacyHref = "/privacy/";
+const year = new Date().getFullYear();
 ---
 <!doctype html>
 <html lang={lang} dir={rtl ? "rtl" : "ltr"}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#07172f" />
+  <meta name="theme-color" content="#071832" />
   <meta name="description" content={t.intro} />
+  <meta property="og:title" content={`${pageTitle} | EKA01`} />
+  <meta property="og:description" content={t.intro} />
   <title>{pageTitle} | EKA01</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Hebrew:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Noto+Sans+Hebrew:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&family=Noto+Sans+KR:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
   <link rel="stylesheet" href="/styles.css" />
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href={lang === "en" ? "/" : `/${lang}/`} aria-label="EKA01 home">EKA<span>01</span></a>
-    <nav><a href={lang === "en" ? "/" : `/${lang}/`}>{t.home}</a><a href={lang === "en" ? "/#apps" : `/${lang}/#apps`}>{t.apps}</a><a href="#about">{t.about}</a><a href="#contact">{t.contact}</a></nav>
-    <label class="language"><span class="sr-only">Choose language</span><select id="language-select" aria-label="Choose language">{locales.map(code => <option value={code} selected={code===lang}>{langNames[code]}</option>)}</select></label>
+<body class="eka-body">
+  <header class="eka-topbar">
+    <a href={homeHref} class="eka-brand" data-home-link="true" aria-label="EKA01 Home">
+      <img src="/images/eka01-logo.svg" alt="EKA01" class="eka-brand-logo" />
+    </a>
+
+    <nav class="eka-topnav" aria-label="Primary navigation">
+      <a href={homeHref} data-home-link="true" class={activeNav === "home" ? "is-active" : ""}>
+        {t.home}
+      </a>
+      <a href={`${homeHref}#apps`} class={activeNav === "apps" ? "is-active" : ""}>
+        {t.apps}
+      </a>
+      <a href={`${homeHref}#more-to-come`}>{t.moreToComeNav}</a>
+      <a href={`${homeHref}#about`}>{t.about}</a>
+      <a href={privacyHref} class={activeNav === "privacy" ? "is-active" : ""}>
+        {t.privacyPolicy || "Privacy Policy"}
+      </a>
+    </nav>
+
+    <div class="eka-lang-wrap">
+      <label class="sr-only" for="eka-lang-select">Language</label>
+      <select id="eka-lang-select" class="eka-lang-select" aria-label="Select language">
+        {locales.map((code) => (
+          <option value={code} selected={code === lang}>
+            {langNames[code]}
+          </option>
+        ))}
+      </select>
+    </div>
   </header>
-  <main><slot /></main>
-  <footer id="contact"><div class="footer-brand">EKA<span>01</span></div><p>{t.footer}</p><small>© {new Date().getFullYear()} EKA01. All rights reserved.</small></footer>
+
+  <main id="top" class="eka-main">
+    <slot />
+  </main>
+
+  <footer id="contact" class="eka-footer">
+    <div class="eka-footer-logo-wrap">
+      <img src="/images/eka01-logo.svg" alt="EKA01" class="eka-footer-logo" />
+    </div>
+    <p class="eka-footer-tagline">{t.footer}</p>
+    <small class="eka-footer-copy">&copy; {year} EKA01. All rights reserved.</small>
+  </footer>
+
+  <div class="eka-bottombar">
+    <nav class="eka-bottomnav" aria-label="Bottom navigation">
+      <a href={homeHref} data-home-link="true" class={activeNav === "home" ? "is-active" : ""}>
+        {t.home}
+      </a>
+      <a href={`${homeHref}#apps`} class={activeNav === "apps" ? "is-active" : ""}>
+        {t.apps}
+      </a>
+      <a href={`${homeHref}#more-to-come`}>{t.moreToComeNav}</a>
+      <a href={`${homeHref}#about`}>{t.about}</a>
+      <a href={privacyHref} class={activeNav === "privacy" ? "is-active" : ""}>
+        {t.privacyPolicy || "Privacy Policy"}
+      </a>
+    </nav>
+  </div>
+
   <script is:inline>
-    document.getElementById("language-select")?.addEventListener("change", e => {
-      const lang = e.target.value;
-      const path = location.pathname.replace(/^\/(es|fr|de|pt|it|ru|he|ko|ja|zh)(\/|$)/, "/");
-      location.href = lang === "en" ? path : "/" + lang + (path === "/" ? "/" : path);
-    });
+    (function () {
+      const langSelect = document.getElementById("eka-lang-select");
+      if (langSelect) {
+        langSelect.addEventListener("change", function () {
+          const target = langSelect.value;
+          const path = window.location.pathname;
+          if (path.startsWith("/privacy")) {
+            window.location.href = target === "en" ? "/" : "/" + target + "/";
+            return;
+          }
+          const appMatch = path.match(/^(?:\/[a-z]{2})?\/apps\/([^/]+)\/?$/);
+          if (appMatch) {
+            const slug = appMatch[1];
+            window.location.href =
+              target === "en" ? "/apps/" + slug + "/" : "/" + target + "/apps/" + slug + "/";
+            return;
+          }
+          window.location.href = target === "en" ? "/" : "/" + target + "/";
+        });
+      }
+
+      document.querySelectorAll('[data-home-link="true"]').forEach(function (link) {
+        link.addEventListener("click", function (e) {
+          const href = link.getAttribute("href") || "/";
+          const current = window.location.pathname.replace(/\/+$/, "") || "/";
+          const dest = href.replace(/\/+$/, "") || "/";
+          if (current === dest) {
+            e.preventDefault();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          }
+        });
+      });
+    })();
   </script>
 </body>
 </html>
