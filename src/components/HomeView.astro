@@ -160,14 +160,10 @@ const INITIAL_VISIBLE = 5;
             <div class="eka-status-window" data-window={win.status}>
               <div class="eka-window-header">
                 <div class="eka-window-title-group">
-                  <span class="eka-rank">{win.rank}.</span>
                   <h3 class={`eka-window-title ${win.accentClass}`}>{win.title}</h3>
-                  <span class="eka-window-count">
-                    &middot; {items.length} / {win.maxLimit} apps
-                  </span>
                 </div>
                 <span class="eka-window-sub">
-                  {win.subtitle} (Limit: {win.maxLimit})
+                  {win.subtitle}
                 </span>
               </div>
 
@@ -229,7 +225,7 @@ const INITIAL_VISIBLE = 5;
                     data-limit={win.maxLimit}
                     data-kind="apps"
                   >
-                    Show all {items.length} apps (+{items.length - INITIAL_VISIBLE} more, up to {win.maxLimit} max) &darr;
+                    Show all {items.length} apps (+{items.length - INITIAL_VISIBLE} more) &darr;
                   </button>
                 </div>
               )}
@@ -239,16 +235,14 @@ const INITIAL_VISIBLE = 5;
       </div>
     </section>
 
-    <!-- 05. MORE TO COME (UP TO 20 CONCEPTS) -->
+    <!-- MORE TO COME -->
     <section id="more-to-come" class="eka-container eka-section">
       <div class="eka-concepts-window" data-window="more-to-come">
         <div class="eka-concepts-header">
           <div class="eka-window-title-group">
-            <span class="eka-rank-light">05.</span>
             <h2 class="eka-concepts-title">{t.moreToComeTitle}</h2>
-            <span class="eka-concepts-count">&middot; {concepts.length} / 20 concepts</span>
           </div>
-          <span class="eka-concepts-sub">{t.moreToComeIntro} (Limit: 20)</span>
+          <span class="eka-concepts-sub">{t.moreToComeIntro}</span>
         </div>
 
         {concepts.length === 0 ? (
@@ -295,7 +289,7 @@ const INITIAL_VISIBLE = 5;
               data-limit="20"
               data-kind="concepts"
             >
-              Show all {concepts.length} concepts (+{concepts.length - INITIAL_VISIBLE} more, up to 20 max) &darr;
+              Show all {concepts.length} concepts (+{concepts.length - INITIAL_VISIBLE} more) &darr;
             </button>
           </div>
         )}
@@ -320,7 +314,6 @@ const INITIAL_VISIBLE = 5;
         btn.addEventListener("click", function () {
           const target = btn.getAttribute("data-expand-target");
           const total = btn.getAttribute("data-total");
-          const limit = btn.getAttribute("data-limit");
           const kind = btn.getAttribute("data-kind");
           const container = document.querySelector('[data-window="' + target + '"]');
           if (!container) return;
@@ -330,7 +323,7 @@ const INITIAL_VISIBLE = 5;
           } else {
             const extra = Number(total) - 5;
             btn.textContent =
-              "Show all " + total + " " + kind + " (+" + extra + " more, up to " + limit + " max) ↓";
+              "Show all " + total + " " + kind + " (+" + extra + " more) ↓";
           }
         });
       });
