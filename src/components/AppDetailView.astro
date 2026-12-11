@@ -1,0 +1,308 @@
+---
+import Base from "../layouts/Base.astro";
+import i18n from "../i18n.json";
+
+const { app, lang = "en" } = Astro.props;
+const t = (i18n as Record<string, any>)[lang] || (i18n as Record<string, any>).en;
+const homeHref = lang === "en" ? "/" : `/${lang}/`;
+
+function pickLocalizedText(field: any, code: string): string {
+  if (!field) return "";
+  if (typeof field === "string") return field;
+  return field[code] || field.en || Object.values(field).find((v) => typeof v === "string" && v) || "";
+}
+
+function pickLocalizedArray<T>(field: any, code: string): T[] {
+  if (!field) return [];
+  if (Array.isArray(field)) return field;
+  const val = field[code] || field.en;
+  return Array.isArray(val) ? val : [];
+}
+
+function extractYouTubeId(url?: string): string | null {
+  if (!url) return null;
+  const match = String(url).match(
+    /(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/
+  );
+  return match ? match[1] : null;
+}
+
+function extractPackageId(playUrl?: string): string | null {
+  if (!playUrl) return null;
+  const match = String(playUrl).match(/[?&]id=([a-zA-Z0-9._]+)/);
+  return match ? match[1] : null;
+}
+
+function getInitials(name: string): string {
+  const words = (name || "EKA").replace(/[^a-zA-Z0-9 ]/g, " ").trim().split(/\s+/);
+  if (words.length >= 2) return (words[0][0] + words[1][0]).toUpperCase();
+  return (words[0] || "EK").slice(0, 2).toUpperCase();
+}
+
+const statusMap: Record<string, { label: string; cls: string }> = {
+  available: { label: t.available || "Available on Google Play", cls: "badge-emerald" },
+  "closed-testing": { label: t.closedTesting || "Closed Testing", cls: "badge-sky" },
+  "internal-testing": { label: t.internalTesting || "Internal Testing", cls: "badge-ice" },
+  "in-development": { label: t.inDevelopment || "In Development", cls: "badge-amber" },
+};
+const statusInfo = statusMap[app.status || "available"] || statusMap.available;
+
+const tagline = pickLocalizedText(app.tagline, lang);
+const description = pickLocalizedText(app.description, lang);
+const descriptionParagraphs = description
+  .split(/\n\s*\n/)
+  .map((p) => p.trim())
+  .filter(Boolean);
+
+const problemsSolved = pickLocalizedArray<{ problem?: string; solution?: string }>(
+  app.problemsSolved,
+  lang
+);
+const features = pickLocalizedArray<string>(app.features, lang);
+const instructions = pickLocalizedArray<{ title?: string; details?: string }>(
+  app.instructions,
+  lang
+);
+
+const overviewVideoId = extractYouTubeId(app.marketingVideoUrl);
+const instructionalVideoId = extractYouTubeId(app.instructionalVideoUrl);
+const packageId = extractPackageId(app.playStoreUrl);
+---
+<Base lang={lang} title={app.name} activeNav="apps">
+  <div class="eka-detail-canvas">
+    <section class="eka-detail-container">
+      <a href={`${homeHref}#apps`} class="eka-back-link">
+        <span aria-hidden="true">&larr;</span>
+        <span>{t.back || "All applications"}</span>
+      </a>
+
+      <!-- 1. DARK NAVY HERO BANNER -->
+      <div class="eka-detail-hero">
+        <div class="eka-detail-hero-top">
+          <div class="eka-detail-identity">
+            {app.icon ? (
+              <img src={app.icon} alt={app.name} class="eka-detail-icon-img" />
+            ) : (
+              <div class="eka-detail-icon-fallback">{getInitials(app.name)}</div>
+            )}
+            <div>
+              <div class="eka-detail-meta">
+                <span class={`eka-status-pill ${statusInfo.cls}`}>{statusInfo.label}</span>
+                {packageId && <span class="eka-package-id">{packageId}</span>}
+              </div>
+              <h1 class="eka-detail-title">{app.name}</h1>
+              {tagline && <p class="eka-detail-hook">{tagline}</p>}
+            </div>
+          </div>
+
+          {app.playStoreUrl && (
+            <a
+              href={app.playStoreUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="eka-btn-play-lg"
+            >
+              <span>{t.download || "Get it on Google Play"}</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          )}
+        </div>
+      </div>
+
+      <!-- 2. ABOUT THIS APPLICATION -->
+      {descriptionParagraphs.length > 0 && (
+        <div class="eka-card">
+          <div class="eka-card-eyebrow">ABOUT THIS APPLICATION</div>
+          <h2 class="eka-card-title">About This Application</h2>
+          <div class="eka-prose">
+            {descriptionParagraphs.map((para) => (
+              <p>{para}</p>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <!-- 3. PROBLEMS IT SOLVES -->
+      {problemsSolved.length > 0 && (
+        <div class="eka-card">
+          <div class="eka-card-eyebrow">PROBLEMS IT SOLVES</div>
+          <h2 class="eka-card-title">Everyday Problems Solved</h2>
+          <div class="eka-problems-list">
+            {problemsSolved.map((item) => (
+              <div class="eka-problem-item">
+                {item.problem && (
+                  <div class="eka-problem-q">
+                    <span class="eka-tag-problem">Problem</span>
+                    <span>{item.problem}</span>
+                  </div>
+                )}
+                {item.solution && (
+                  <div class="eka-problem-a">
+                    <span class="eka-tag-solution">Solution</span>
+                    <span>{item.solution}</span>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <!-- 4. MARKETING HIGHLIGHTS + COMPACT OVERVIEW VIDEO THUMBNAIL -->
+      {(features.length > 0 || overviewVideoId) && (
+        <div class="eka-card">
+          <div class="eka-card-header-split">
+            <div>
+              <div class="eka-card-eyebrow">HIGHLIGHTS</div>
+              <h2 class="eka-card-title">Marketing Highlights</h2>
+            </div>
+
+            {overviewVideoId && (
+              <button
+                type="button"
+                class="eka-video-thumb-btn"
+                data-youtube-id={overviewVideoId}
+                data-video-title={`${app.name} — Overview Video`}
+                data-video-kicker="OVERVIEW VIDEO"
+              >
+                <span class="eka-video-thumb-frame">
+                  <img
+                    src={`https://img.youtube.com/vi/${overviewVideoId}/hqdefault.jpg`}
+                    alt="Overview Video"
+                    loading="lazy"
+                  />
+                  <span class="eka-video-play-circle is-blue" aria-hidden="true">&#9654;</span>
+                </span>
+                <span class="eka-video-thumb-text">
+                  <strong>Overview Video</strong>
+                  <span>Tap to watch</span>
+                </span>
+              </button>
+            )}
+          </div>
+
+          {features.length > 0 && (
+            <ul class="eka-highlights-grid">
+              {features.map((feat) => (
+                <li class="eka-highlight-item">
+                  <span class="eka-highlight-check" aria-hidden="true">&#10003;</span>
+                  <span>{feat}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
+
+      <!-- 5. DETAILED STEP-BY-STEP INSTRUCTIONS + COMPACT INSTRUCTIONAL VIDEO THUMBNAIL -->
+      {(instructions.length > 0 || instructionalVideoId) && (
+        <div class="eka-card">
+          <div class="eka-card-header-split">
+            <div>
+              <div class="eka-card-eyebrow">USER GUIDE</div>
+              <h2 class="eka-card-title">Detailed Step-by-Step Instructions</h2>
+            </div>
+
+            {instructionalVideoId && (
+              <button
+                type="button"
+                class="eka-video-thumb-btn"
+                data-youtube-id={instructionalVideoId}
+                data-video-title={`${app.name} — Instructional Video`}
+                data-video-kicker="INSTRUCTIONAL VIDEO"
+              >
+                <span class="eka-video-thumb-frame">
+                  <img
+                    src={`https://img.youtube.com/vi/${instructionalVideoId}/hqdefault.jpg`}
+                    alt="Instructional Video"
+                    loading="lazy"
+                  />
+                  <span class="eka-video-play-circle is-teal" aria-hidden="true">&#9654;</span>
+                </span>
+                <span class="eka-video-thumb-text">
+                  <strong>Instructional Video</strong>
+                  <span>Tap to watch</span>
+                </span>
+              </button>
+            )}
+          </div>
+
+          {instructions.length > 0 && (
+            <ol class="eka-steps-list">
+              {instructions.map((step, index) => (
+                <li class="eka-step-item">
+                  <div class="eka-step-num">{index + 1}</div>
+                  <div class="eka-step-body">
+                    {step.title && <h3 class="eka-step-title">{step.title}</h3>}
+                    {step.details && <p class="eka-step-details">{step.details}</p>}
+                  </div>
+                </li>
+              ))}
+            </ol>
+          )}
+        </div>
+      )}
+    </section>
+  </div>
+
+  <!-- TAP-TO-ACTIVATE YOUTUBE LIGHTBOX MODAL -->
+  <div id="eka-video-modal" class="eka-modal" hidden>
+    <div class="eka-modal-box" role="dialog" aria-modal="true" aria-labelledby="eka-video-modal-title">
+      <div class="eka-modal-head">
+        <div>
+          <div id="eka-video-modal-kicker" class="eka-modal-kicker">VIDEO</div>
+          <h3 id="eka-video-modal-title" class="eka-modal-title"></h3>
+        </div>
+        <button type="button" id="eka-video-modal-close" class="eka-modal-close" aria-label="Close video">
+          &times;
+        </button>
+      </div>
+      <div class="eka-modal-player">
+        <iframe
+          id="eka-video-iframe"
+          src=""
+          title="YouTube video player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const modal = document.getElementById("eka-video-modal");
+      const iframe = document.getElementById("eka-video-iframe");
+      const titleEl = document.getElementById("eka-video-modal-title");
+      const kickerEl = document.getElementById("eka-video-modal-kicker");
+      const closeBtn = document.getElementById("eka-video-modal-close");
+
+      function closeModal() {
+        if (!modal || !iframe) return;
+        modal.setAttribute("hidden", "");
+        iframe.setAttribute("src", "");
+      }
+
+      document.querySelectorAll("[data-youtube-id]").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const id = btn.getAttribute("data-youtube-id");
+          if (!id || !modal || !iframe) return;
+          if (titleEl) titleEl.textContent = btn.getAttribute("data-video-title") || "";
+          if (kickerEl) kickerEl.textContent = btn.getAttribute("data-video-kicker") || "VIDEO";
+          iframe.setAttribute("src", "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0");
+          modal.removeAttribute("hidden");
+        });
+      });
+
+      if (closeBtn) closeBtn.addEventListener("click", closeModal);
+      if (modal) {
+        modal.addEventListener("click", function (e) {
+          if (e.target === modal) closeModal();
+        });
+      }
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") closeModal();
+      });
+    })();
+  </script>
+</Base>
