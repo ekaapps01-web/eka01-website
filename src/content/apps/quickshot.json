@@ -1,0 +1,71 @@
+{
+  "slug": "quickshot",
+  "name": "QuickShot: Screen Capture App",
+  "status": "available",
+  "order": 3,
+  "icon": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.aistudio.quickshot.qksf",
+  "marketingVideoUrl": "https://youtu.be/XNsA9zxrT2U",
+  "instructionalVideoUrl": "https://youtu.be/75EqSewS4wg",
+  "featured": true,
+  "tagline": {
+    "en": "Effortless one-handed & foldable screen capture via tilt or chest gesture and auto-hiding floating trigger."
+  },
+  "description": {
+    "en": "QuickShot: Screen Capture App makes capturing screenshots on Android phones, tablets, and foldables fast, comfortable, and completely free of clumsy two-button gymnastics.\n\nChoose the trigger style that fits your hand: move your phone to a horizontal position (±10°) or bring it close to your chest to cover the light sensor. After the floating bubble activates, you feel crisp haptic feedback—perfect for one-handed operation. A subtle, semi-transparent pulsing widget aligned with your screen center (or foldable crease) lets you simply tap to capture your screen, and the floating bubble automatically hides during capture so your screenshots remain 100% clean. Every screenshot is saved at full original resolution directly to your device's local gallery with zero cloud uploads and strict on-device privacy."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Pressing hardware Power + Volume buttons simultaneously on large phones, tablets, or foldables is awkward and often locks the screen or changes volume by mistake.",
+        "solution": "Replaces clumsy hardware key combos with natural one-handed triggers: move your phone horizontally (±10°) or bring it close to your chest to activate the pulsing floating capture bubble with crisp haptic feedback."
+      },
+      {
+        "problem": "Floating screenshot widgets stay permanently in the way of reading or accidentally show up inside the saved screenshot.",
+        "solution": "The floating bubble automatically hides itself during capture so screenshots stay 100% clean—and supports an auto-hide timer (such as 10s or 15s) to keep your screen uncluttered."
+      },
+      {
+        "problem": "Standard screenshot tools break or misalign when switching between a foldable phone's outer cover screen and unfolded inner display.",
+        "solution": "Optimized for foldables and tablets, aligning the semi-transparent pulsing widget cleanly with your screen center or foldable crease."
+      },
+      {
+        "problem": "Worrying about screenshot utilities snooping on screen text, passwords, or uploading private images to remote servers.",
+        "solution": "Uses Android's AccessibilityService API solely to perform the native hardware screenshot action—never reads on-screen text or inputs, processes tilt sensors only in temporary memory, and saves images strictly locally in Pictures/QuickShot."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "One-handed Motion & Tilt activation—move phone horizontally (±10°) or bring close to chest to cover the light sensor",
+      "Crisp haptic feedback when the semi-transparent pulsing capture bubble activates",
+      "Auto-hiding floating bubble aligned with screen center (or foldable crease) for 100% clean screenshots",
+      "Customizable auto-hide timer (e.g., 10s or 15s) to keep your display uncluttered",
+      "Full original-resolution local saving directly to Pictures/QuickShot with in-app gallery management",
+      "100% local privacy—Accessibility API used exclusively for native screenshots with zero data collection or cloud uploads"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Enable Required Permissions",
+        "details": "Download QuickShot: Screen Capture App from Google Play and open the app. Follow the setup prompts to enable Overlay (Display over other apps) and Android Accessibility Service—used strictly to trigger Android's built-in hardware screenshot action."
+      },
+      {
+        "title": "Choose Your Preferred Capture Trigger",
+        "details": "Select one or more trigger methods: Motion & Tilt gestures (tilting horizontally or pulling the device toward your chest) to activate the movable Floating Action Button."
+      },
+      {
+        "title": "Customize Auto-Hide Timer",
+        "details": "Set an auto-hide timer (e.g., 10 or 15 seconds) for the floating trigger so your display stays uncluttered."
+      },
+      {
+        "title": "Capture Clean Screenshots Effortlessly",
+        "details": "Trigger a capture over any app—QuickShot automatically hides its overlay right before snapping so every screenshot is clean, crisp, and saved at full original resolution."
+      },
+      {
+        "title": "View & Manage Captures Locally in Pictures/QuickShot",
+        "details": "Open the built-in gallery view in QuickShot (or your phone's Gallery app under Pictures/QuickShot) to review, share, or delete your locally stored screenshots anytime."
+      }
+    ]
+  }
+}
