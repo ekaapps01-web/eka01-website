@@ -1,0 +1,386 @@
+---
+import Base from "../layouts/Base.astro";
+import siteConfig from "../content/site.json";
+
+const DEFAULT_DRIVE_URL =
+  "https://drive.google.com/drive/u/0/folders/1GoRf7qSwPrxzDZjNLkgCktWrukIqfJvk";
+const driveUrl = (siteConfig as any).privacyPolicyDriveUrl || DEFAULT_DRIVE_URL;
+const contactEmail = (siteConfig as any).contactEmail || "eka.apps01@gmail.com";
+
+const driveFileMatch = String(driveUrl).match(/drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/);
+const embedPdfUrl = driveFileMatch
+  ? `https://drive.google.com/file/d/${driveFileMatch[1]}/preview`
+  : null;
+
+const appModules = import.meta.glob("../content/apps/*.json", { eager: true });
+const allApps = Object.values(appModules)
+  .map((mod: any) => mod.default || mod)
+  .filter((a: any) => a && a.slug && a.name)
+  .sort((a: any, b: any) => (Number(a.order) || 999) - (Number(b.order) || 999));
+
+const GROUPS = [
+  { status: "available", title: "Available on Google Play" },
+  { status: "closed-testing", title: "Closed Testing" },
+  { status: "internal-testing", title: "Internal Testing" },
+  { status: "in-development", title: "In Development" },
+];
+---
+<Base lang="en" title="Privacy Policy" activeNav="privacy">
+  <div class="eka-detail-canvas">
+    <section class="eka-detail-container">
+      <a href="/" class="eka-back-link">
+        <span aria-hidden="true">&larr;</span>
+        <span>Back to Home</span>
+      </a>
+
+      <!-- 1. DARK NAVY PRIVACY HERO BANNER -->
+      <div class="eka-detail-hero">
+        <div class="eka-detail-hero-top">
+          <div>
+            <div class="eka-eyebrow">LEGAL &amp; DATA SAFETY</div>
+            <h1 class="eka-detail-title">Privacy Policy for EKA01 Mobile Applications</h1>
+            <div class="eka-privacy-dates">
+              <span><strong>Effective Date:</strong> October 25, 2026</span>
+              <span>&middot;</span>
+              <span><strong>Last Updated:</strong> November 30, 2026</span>
+              <span>&middot;</span>
+              <span><strong>Developer Contact:</strong> {contactEmail}</span>
+            </div>
+          </div>
+
+          <a
+            href={driveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="eka-btn-play-lg"
+          >
+            <span>Open Master PDF</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+        </div>
+
+        <div class="eka-privacy-scope-bar">
+          <p class="eka-privacy-scope">
+            This Privacy Policy governs all mobile applications developed and published by
+            <strong>EKA01</strong> on Google Play.
+          </p>
+
+          {embedPdfUrl && (
+            <div class="eka-view-toggle" role="tablist" aria-label="Policy view mode">
+              <button type="button" id="btn-view-web" class="is-active">Web Policy View</button>
+              <button type="button" id="btn-view-pdf">Embedded Master PDF</button>
+            </div>
+          )}
+        </div>
+      </div>
+
+      <!-- 2. COVERED APPLICATIONS (AUTO-SYNCED FROM PAGES CMS) -->
+      {allApps.length > 0 && (
+        <div id="covered-apps" class="eka-card">
+          <div class="eka-card-header-split">
+            <div>
+              <div class="eka-card-eyebrow">COVERED APPLICATIONS</div>
+              <h2 class="eka-card-title">EKA01 Applications Covered by This Policy</h2>
+            </div>
+            <span class="eka-muted-note">Auto-synced with all EKA01 releases</span>
+          </div>
+
+          <div class="eka-covered-grid">
+            {GROUPS.map((grp) => {
+              const items = allApps.filter((a: any) => (a.status || "available") === grp.status);
+              if (items.length === 0) return null;
+              return (
+                <div class="eka-covered-box">
+                  <div class="eka-covered-label">
+                    {grp.title} ({items.length})
+                  </div>
+                  <ul>
+                    {items.map((app: any) => (
+                      <li>
+                        <a href={`/apps/${app.slug}/`}>{app.name}</a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      <!-- 3. OPTIONAL EMBEDDED MASTER PDF VIEW (AUTO-ENABLED WHEN A GOOGLE DRIVE FILE LINK IS SET) -->
+      {embedPdfUrl && (
+        <div id="panel-view-pdf" class="eka-card" hidden>
+          <div class="eka-card-header-split">
+            <div>
+              <div class="eka-card-eyebrow">SINGLE MASTER FILE (GOOGLE DRIVE)</div>
+              <h2 class="eka-card-title">Embedded Master Privacy Policy PDF</h2>
+            </div>
+            <a href={driveUrl} target="_blank" rel="noopener noreferrer" class="eka-btn-play-sm">
+              <span>Open in Google Drive</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+          </div>
+          <iframe
+            src={embedPdfUrl}
+            title="Privacy Policy for EKA01 Mobile Applications (Master PDF)"
+            class="eka-pdf-frame"
+          ></iframe>
+        </div>
+      )}
+
+      <!-- 4. VERBATIM 10-SECTION GOOGLE-APPROVED ENGLISH PRIVACY POLICY -->
+      <article id="panel-view-web" class="eka-card eka-policy-body">
+        <div class="eka-policy-section">
+          <h2>1. General Principles &amp; Zero Third-Party Sharing</h2>
+          <ul>
+            <li>
+              We do <strong>NOT</strong> sell, rent, monetize, or share any user data with
+              third-party advertisers, data brokers, or marketing networks.
+            </li>
+            <li>
+              All core application data is processed and stored locally on your device, except
+              where specific cloud or third-party API services are disclosed in the app-specific
+              sections below.
+            </li>
+          </ul>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>2. QuickShot: Screen Capture &amp; Accessibility Service Disclosure</h2>
+          <ul>
+            <li>
+              <strong>Accessibility API Usage:</strong> QuickShot uses Android&apos;s
+              AccessibilityService API solely and exclusively to perform the hardware screenshot
+              action (<code>GLOBAL_ACTION_TAKE_SCREENSHOT</code>) when triggered by user action
+              (such as crease tap, tilt gesture, or floating button).
+            </li>
+            <li>
+              <strong>No Data Collection via Accessibility:</strong> QuickShot does{' '}
+              <strong>NOT</strong> read, monitor, intercept, record, or transmit any on-screen
+              text, user inputs, passwords, financial details, or personal data.
+            </li>
+            <li>
+              <strong>Photos &amp; Media Storage:</strong> Captured screenshots are saved directly
+              to your device&apos;s local gallery (Pictures/QuickShot) using Android&apos;s standard
+              MediaStore. The app does not transmit your images to any remote servers or cloud
+              storage.
+            </li>
+            <li>
+              <strong>Device Sensors:</strong> Motion and orientation sensors
+              (accelerometer/gravity) are used solely in real time to calculate device tilt angles
+              for gesture triggers. Sensor data is processed in temporary memory and never stored
+              or exported.
+            </li>
+          </ul>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>3. Driving &amp; Safety Applications (SpeedWarn, CarDrive Auto)</h2>
+          <ul>
+            <li>
+              <strong>Location &amp; GPS:</strong> Accesses device GPS sensors exclusively while
+              driving or within user scheduled monitoring windows to calculate real-time speed,
+              detect speed limit violations, and generate trip safety reports.
+            </li>
+            <li>
+              <strong>Foreground Service:</strong> An Android foreground service ensures continuous
+              speed monitoring while driving. When outside driving windows, the app enters Standby
+              Sleep and GPS hardware is turned off.
+            </li>
+            <li>
+              <strong>Reports &amp; Sharing:</strong> Drive reports and speed logs are stored
+              locally. Reports are only shared when the user explicitly taps export (e.g., via
+              email or messaging).
+            </li>
+          </ul>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>4. PairPals: Couples &amp; Shared Relationship Data</h2>
+          <ul>
+            <li>
+              <strong>Purpose &amp; Scope:</strong> To connect partners together, PairPals uses
+              secure authentication. This information is used strictly to authenticate user
+              identity and maintain the private connection between the two paired accounts.
+            </li>
+            <li>
+              <strong>Profile &amp; Questionnaire Information:</strong> To determine mutual
+              compatibility, couples voluntarily provide preference criteria, including spoken
+              languages, general age bracket, primary country/residence, preferred social
+              activities, and couple lifestyle vibes.
+            </li>
+            <li>
+              <strong>Bilateral Privacy &amp; Contact Protection:</strong>
+              <ul>
+                <li>
+                  <strong>Private by Design:</strong> PairPals does <strong>NOT</strong> maintain a
+                  public, searchable member directory or public dating feed. Other users cannot
+                  browse, search, or view your profile at will.
+                </li>
+                <li>
+                  <strong>Mutual Consent Introductions:</strong> Contact information (such as your
+                  contact email or optional mobile number) is <strong>NEVER</strong> displayed
+                  publicly. Contact details are only shared directly with a compatible couple when
+                  a verified high-compatibility bilateral match is achieved and both parties have
+                  provided their bilateral consent.
+                </li>
+                <li>
+                  <strong>One Profile per Email:</strong> To protect user identity and prevent
+                  duplicate listings, each unique contact email is linked to exactly one active
+                  couple profile.
+                </li>
+              </ul>
+            </li>
+            <li>
+              <strong>Secure Cloud Synchronization:</strong> Compatibility data is securely
+              processed and stored in an encrypted cloud database (Google Cloud / Firebase
+              Firestore) solely to compute mutual compatibility scores and facilitate verified
+              introductions. All communication is encrypted in transit using industry-standard TLS
+              / HTTPS.
+            </li>
+            <li>
+              <strong>Account &amp; Data Deletion:</strong> Couples retain complete control over
+              their information. You may update your profile or request immediate and permanent
+              deletion of your couple profile and all associated cloud data at any time directly
+              through the app or by emailing{' '}
+              <a href={`mailto:${contactEmail}`}>{contactEmail}</a>.
+            </li>
+          </ul>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>5. PointTo: Camera, On-Demand Location &amp; Visual Discovery</h2>
+          <ul>
+            <li>
+              <strong>On-Demand Foreground Location (Where am I?):</strong> Accessed strictly when
+              you tap <em>&quot;Where am I?&quot;</em> to determine your standing coordinates and
+              calculate air distance and compass bearing to target points. PointTo does{' '}
+              <strong>not</strong> track location in the background and does <strong>not</strong>{' '}
+              store location history on EKA01 servers.
+            </li>
+            <li>
+              <strong>Camera &amp; Photos:</strong> Camera and gallery access is used solely when
+              you take or select a photo to identify a landmark/object or set a custom wallpaper.
+              Photos remain locally on your device and are only passed to external apps you
+              explicitly choose (such as Google Lens, Google Search, or Android Share) via
+              temporary app-private cache.
+            </li>
+            <li>
+              <strong>External Map &amp; Lookup Services:</strong> Address lookups and interactive
+              maps interact with third-party services (such as Google Maps and OpenStreetMap
+              Nominatim), governed by their respective privacy policies.
+            </li>
+            <li>
+              <strong>Google Play Billing:</strong> Optional PRO Annual subscriptions and Lifetime
+              Premium unlocks are processed exclusively by Google Play; EKA01 never accesses or
+              stores your payment card details.
+            </li>
+          </ul>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>6. Probbl: AI-Assisted Evidence Analysis &amp; Local Storage</h2>
+          <ul>
+            <li>
+              <strong>AI-Assisted Evidence Generation:</strong> When you tap Get Evidence, your
+              event text is sent over encrypted HTTPS to Google&apos;s Gemini API solely to
+              generate structured evidence factors. EKA01 does not store your prompts on remote
+              servers; please avoid entering sensitive personal data. AI outputs are for
+              informational exploration only.
+            </li>
+            <li>
+              <strong>Local Search History:</strong> Up to 10 recent searches (event summary, AI
+              score, engine label, and date) are stored locally on your device and can be deleted
+              anytime inside the app or by clearing app storage.
+            </li>
+            <li>
+              <strong>No Account &amp; Minimal Permissions:</strong> Probbl requires no login or
+              personal profile, accesses no location, camera, microphone, or contacts, and collects
+              no payment details (free for 90 days after installation).
+            </li>
+            <li>
+              <strong>App Security &amp; Sharing:</strong> Probbl uses the Google Play Integrity
+              API to help protect against tampering (handled by Google Play Services under
+              Google&apos;s Privacy Policy). Share, Copy Link, and Feedback actions run only when
+              you explicitly tap them.
+            </li>
+          </ul>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>7. Data Deletion &amp; User Control</h2>
+          <p>
+            Users retain 100% control over their data at all times. Any locally saved screenshots,
+            logs, recent search history, or preferences can be permanently deleted immediately
+            inside the app, by clearing app storage in Android System Settings, or by uninstalling
+            the app.
+          </p>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>8. Children&apos;s Privacy</h2>
+          <p>
+            Our applications are productivity, utility, and driving tools not directed toward
+            children under 13 years of age. We do not knowingly collect personal information from
+            children.
+          </p>
+        </div>
+
+        <div class="eka-policy-section">
+          <h2>9. Changes to this Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy from time to time. Any revisions will be reflected on
+            this page with an updated effective date.
+          </p>
+        </div>
+      </article>
+
+      <!-- 5. SECTION 10: DEVELOPER CONTACT -->
+      <div id="privacy-contact" class="eka-card eka-contact-card">
+        <div>
+          <div class="eka-card-eyebrow">10. DEVELOPER CONTACT</div>
+          <h2 class="eka-card-title">Privacy Inquiries &amp; Data Deletion</h2>
+          <p class="eka-contact-sub">
+            For any privacy-related inquiries or questions regarding our applications, please
+            contact us directly by email.
+          </p>
+        </div>
+
+        <a
+          href={`mailto:${contactEmail}?subject=EKA01%20Privacy%20Inquiry`}
+          class="eka-btn-navy"
+        >
+          <span>{contactEmail}</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  {embedPdfUrl && (
+    <script is:inline>
+      (function () {
+        const btnWeb = document.getElementById("btn-view-web");
+        const btnPdf = document.getElementById("btn-view-pdf");
+        const panelWeb = document.getElementById("panel-view-web");
+        const panelPdf = document.getElementById("panel-view-pdf");
+        if (!btnWeb || !btnPdf || !panelWeb || !panelPdf) return;
+
+        btnWeb.addEventListener("click", function () {
+          btnWeb.classList.add("is-active");
+          btnPdf.classList.remove("is-active");
+          panelWeb.removeAttribute("hidden");
+          panelPdf.setAttribute("hidden", "");
+        });
+
+        btnPdf.addEventListener("click", function () {
+          btnPdf.classList.add("is-active");
+          btnWeb.classList.remove("is-active");
+          panelPdf.removeAttribute("hidden");
+          panelWeb.setAttribute("hidden", "");
+        });
+      })();
+    </script>
+  )}
+</Base>
