@@ -1,0 +1,17 @@
+---
+import AppDetailView from "../../components/AppDetailView.astro";
+
+export function getStaticPaths() {
+  const modules = import.meta.glob("../../content/apps/*.json", { eager: true });
+  return Object.values(modules)
+    .map((mod: any) => mod.default || mod)
+    .filter((app: any) => app && app.slug)
+    .map((app: any) => ({
+      params: { slug: app.slug },
+      props: { app },
+    }));
+}
+
+const { app } = Astro.props;
+---
+<AppDetailView app={app} lang="en" />
