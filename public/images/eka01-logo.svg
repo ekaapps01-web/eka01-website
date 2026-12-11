@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" fill="none">
+  <!-- E: Rounded futuristic C-curve + middle bar -->
+  <path d="M196 42H112C66.7 42 30 76.9 30 120C30 163.1 66.7 198 112 198H196V160H112C87.1 160 67.5 142.5 67.5 120C67.5 97.5 87.1 80 112 80H196V42Z" fill="#FFFFFF"/>
+  <rect x="62" y="102" width="134" height="36" fill="#FFFFFF"/>
+  <!-- K: White top diagonal + vibrant cyan-blue lower diagonal -->
+  <polygon points="204,117 302,42 355,42 254,119" fill="#FFFFFF"/>
+  <polygon points="254,119 332,198 282,198 224,139" fill="#0095FF"/>
+  <!-- A: White chevron + cyan-blue inner triangle -->
+  <path d="M418 52C424.5 41.5 439.5 41.5 446 52L536 198H491L432 100L373 198H328L418 52Z" fill="#FFFFFF"/>
+  <polygon points="432,135 466,198 398,198" fill="#0095FF"/>
+  <!-- 01: Tilted cyan-blue futuristic numerals -->
+  <g transform="translate(545, 38) rotate(42)">
+    <rect x="0" y="0" width="58" height="86" rx="26" stroke="#0095FF" stroke-width="22" fill="none"/>
+    <rect x="78" y="4" width="22" height="82" rx="4" fill="#0095FF"/>
+    <rect x="66" y="74" width="46" height="16" rx="3" fill="#0095FF"/>
+  </g>
+</svg>
