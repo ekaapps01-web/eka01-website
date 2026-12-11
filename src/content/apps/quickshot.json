@@ -3,7 +3,7 @@
   "name": "QuickShot: Screen Capture App",
   "status": "available",
   "order": 3,
-  "icon": "",
+  "icon": "/uploads/quickshot_store_icon_512x512.png",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.aistudio.quickshot.qksf",
   "marketingVideoUrl": "https://youtu.be/XNsA9zxrT2U",
   "instructionalVideoUrl": "https://youtu.be/75EqSewS4wg",
