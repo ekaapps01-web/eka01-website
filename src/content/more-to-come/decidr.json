@@ -1,0 +1,33 @@
+{
+  "slug": "decidr",
+  "name": "Decidr",
+  "icon": "",
+  "tagline": {
+    "en": "Make better decisions.",
+    "es": "Toma mejores decisiones.",
+    "fr": "Prenez de meilleures décisions.",
+    "de": "Bessere Entscheidungen treffen.",
+    "pt": "Tome melhores decisões.",
+    "it": "Prendi decisioni migliori.",
+    "ru": "Принимайте взвешенные решения.",
+    "he": "לקבל החלטות טובות יותר.",
+    "ko": "더 나은 결정을 내리세요.",
+    "ja": "より良い意思決定を。",
+    "zh": "做出更好的决定。"
+  },
+  "description": {
+    "en": "A transparent weighted decision calculator that compares options according to your priorities.",
+    "es": "Una calculadora de decisiones ponderada y transparente que compara opciones según tus prioridades.",
+    "fr": "Un calculateur de décision pondéré et transparent qui compare vos options selon vos priorités.",
+    "de": "Ein transparenter gewichteter Entscheidungsrechner, der Optionen nach Ihren Prioritäten vergleicht.",
+    "pt": "Uma calculadora de decisão ponderada que compara opções de acordo com suas prioridades.",
+    "it": "Un calcolatore decisionale ponderato che confronta le opzioni in base alle tue priorità.",
+    "ru": "Прозрачный калькулятор взвешенных решений, сравнивающий варианты по вашим приоритетам.",
+    "he": "מחשבון החלטות שקוף המשקלל ומשווה אפשרויות לפי סדרי העדיפויות שלכם.",
+    "ko": "우선순위에 따라 선택지를 비교하는 투명한 가중치 의사결정 계산기입니다.",
+    "ja": "優先順位に基づいて選択肢を比較する、透明性の高い意思決定計算ツール。",
+    "zh": "透明的加权决策计算器，根据您的优先级比较不同方案。"
+  },
+  "order": 1,
+  "visible": true
+}
