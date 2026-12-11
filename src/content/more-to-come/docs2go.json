@@ -1,0 +1,33 @@
+{
+  "slug": "docs2go",
+  "name": "Docs2Go",
+  "icon": "",
+  "tagline": {
+    "en": "Your important documents. Always within reach.",
+    "es": "Tus documentos importantes. Siempre a mano.",
+    "fr": "Vos documents importants. Toujours à portée de main.",
+    "de": "Ihre wichtigen Dokumente. Immer griffbereit.",
+    "pt": "Seus documentos importantes. Sempre ao alcance.",
+    "it": "I tuoi documenti importanti. Sempre a portata di mano.",
+    "ru": "Важные документы. Всегда под рукой.",
+    "he": "המסמכים החשובים שלך. תמיד בהישג יד.",
+    "ko": "중요한 문서를 언제 어디서나 손쉽게.",
+    "ja": "大切な書類を、いつでも手元に。",
+    "zh": "重要文档，随时随地触手可及。"
+  },
+  "description": {
+    "en": "A secure personal document organizer with folders, favorites and Quick Present.",
+    "es": "Un organizador seguro de documentos personales con carpetas, favoritos y vista rápida.",
+    "fr": "Un organiseur sécurisé de documents personnels avec dossiers, favoris et présentation rapide.",
+    "de": "Ein sicherer persönlicher Dokumenten-Organizer mit Ordnern, Favoriten und Schnellansicht.",
+    "pt": "Um organizador seguro de documentos pessoais com pastas, favoritos e apresentação rápida.",
+    "it": "Un organizzatore sicuro di documenti personali con cartelle, preferiti e presentazione rapida.",
+    "ru": "Надежный органайзер личных документов с папками, избранным и быстрым показом.",
+    "he": "מארגן מסמכים אישי מאובטח עם תיקיות, מועדפים והצגה מהירה.",
+    "ko": "폴더, 즐겨찾기, 빠른 제시 기능을 갖춘 안전한 개인 문서 정리함입니다.",
+    "ja": "フォルダ、お気に入り、クイック表示機能を備えた安全な個人用ドキュメント整理アプリ。",
+    "zh": "安全的个人文档整理工具，支持文件夹、收藏夹和快速展示。"
+  },
+  "order": 4,
+  "visible": true
+}
