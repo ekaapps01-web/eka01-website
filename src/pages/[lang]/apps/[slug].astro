@@ -1,0 +1,21 @@
+---
+import AppDetailView from "../../../components/AppDetailView.astro";
+
+export function getStaticPaths() {
+  const langs = ["es", "fr", "de", "pt", "it", "ru", "he", "ko", "ja", "zh"];
+  const modules = import.meta.glob("../../../content/apps/*.json", { eager: true });
+  const apps = Object.values(modules)
+    .map((mod: any) => mod.default || mod)
+    .filter((app: any) => app && app.slug);
+
+  return langs.flatMap((lang) =>
+    apps.map((app: any) => ({
+      params: { lang, slug: app.slug },
+      props: { app, lang },
+    }))
+  );
+}
+
+const { app, lang } = Astro.props;
+---
+<AppDetailView app={app} lang={lang} />
