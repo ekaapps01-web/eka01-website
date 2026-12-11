@@ -1,0 +1,33 @@
+{
+  "slug": "peace",
+  "name": "Peace",
+  "icon": "",
+  "tagline": {
+    "en": "Find common ground.",
+    "es": "Encuentra puntos en común.",
+    "fr": "Trouvez un terrain d’entente.",
+    "de": "Gemeinsamkeiten finden.",
+    "pt": "Encontre um ponto em comum.",
+    "it": "Trova un punto d’incontro.",
+    "ru": "Найдите точки соприкосновения.",
+    "he": "למצוא את המכנה המשותף.",
+    "ko": "공통점을 찾아보세요.",
+    "ja": "共通の解決策を見つける。",
+    "zh": "寻找共识与平衡。"
+  },
+  "description": {
+    "en": "An AI-assisted mediator that helps people understand different perspectives and explore fair compromises.",
+    "es": "Un mediador asistido que ayuda a comprender diferentes perspectivas y explorar acuerdos justos.",
+    "fr": "Un médiateur assisté qui aide à comprendre différents points de vue et à explorer des compromis équitables.",
+    "de": "Ein KI-gestützter Mediator, der hilft, verschiedene Perspektiven zu verstehen und faire Kompromisse zu finden.",
+    "pt": "Um mediador assistido que ajuda as pessoas a entender diferentes perspectivas e explorar acordos justos.",
+    "it": "Un mediatore assistito che aiuta a comprendere diverse prospettive ed esplorare compromessi equi.",
+    "ru": "Помощник-медиатор, помогающий понять разные точки зрения и найти справедливый компромисс.",
+    "he": "מגשר חכם המסייע להבין נקודות מבט שונות ולמצוא פשרות הוגנות.",
+    "ko": "서로 다른 관점을 이해하고 공정한 타협점을 찾도록 돕는 중재 도우미입니다.",
+    "ja": "異なる視点を理解し、公平な妥協点を探るためのメディエーターアプリ。",
+    "zh": "智能调解助手，帮助人们理解不同视角并探索公平的折中方案。"
+  },
+  "order": 2,
+  "visible": true
+}
