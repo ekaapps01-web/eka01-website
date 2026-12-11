@@ -1,0 +1,71 @@
+{
+  "slug": "pairpals",
+  "name": "PairPals: Couple Friends 40+",
+  "status": "available",
+  "order": 2,
+  "icon": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.eka01.pairpals",
+  "marketingVideoUrl": "https://youtu.be/7xYTjwWu-Po",
+  "instructionalVideoUrl": "",
+  "featured": true,
+  "tagline": {
+    "en": "Private, ad-free bilateral matching for genuine 100% platonic friendships (40+)."
+  },
+  "description": {
+    "en": "PairPals: Couple Friends 40+ is a private, ad-free Android app created mostly for married couples, long-term partners, empty nesters, expats, and retirees in their 40s, 50s, 60s, and 70+ who want genuine, 100% platonic friendships.\n\nUnlike public social feeds or dating apps, PairPals has no searchable member directory, no swiping, and no unsolicited messages. You complete a simple shared couple profile—including your age bracket, primary or part-time countries, up to three spoken languages, lifestyle vibes, and favorite activities—and PairPals performs bilateral compatibility matching in both directions. Contact details are never shown publicly and are shared only via an official match email when a verified high-compatibility mutual match occurs."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Making genuine new couple friends after 40—especially after relocating, retiring, or becoming empty nesters.",
+        "solution": "Focuses exclusively on adults 40+ (40s, 50s, 60s, and 70+) looking for authentic, 100% platonic friendships for dining, culture, travel, and everyday companionship."
+      },
+      {
+        "problem": "Uncomfortable public social profiles, endless swiping, dating-app vibes, and unsolicited messages from strangers.",
+        "solution": "Private by Design—there is no public member directory or open feed. Nobody can browse or search your profile, and contact details are never exposed publicly."
+      },
+      {
+        "problem": "Wasting time on one-sided connections with people who do not share your language, location, or socializing style.",
+        "solution": "Bilateral Compatibility Matching checks both couples' criteria—age bracket, primary/part-time countries, up to 3 spoken languages, activities, and couple vibes—before making an introduction."
+      },
+      {
+        "problem": "Cluttered, ad-heavy apps with tiny text that are frustrating to read and navigate.",
+        "solution": "Clean, 100% ad-free experience translated into 31 languages, complete with built-in instant text zoom (100%, 120%, and 140%) for effortless reading."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "100% platonic friendship matching designed for adults 40+, 50s, 60s, and 70+",
+      "Private by Design—zero public profile browsing, zero feeds, and zero unsolicited messaging",
+      "Bilateral mutual-consent matching across age bracket, countries, up to 3 spoken languages, activities, and lifestyle vibes",
+      "Official Match Email introductions with a compatibility breakdown and direct contact details only upon mutual match",
+      "Completely ad-free interface available in 31 languages with instant 100%, 120%, and 140% text zoom",
+      "One active couple profile per email with encrypted cloud security and immediate permanent deletion anytime"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Choose Your Language and Text Size",
+        "details": "Download PairPals: Couple Friends 40+ from Google Play and open the app. Pick your preferred language from 31 supported languages and select your most comfortable reading zoom (100%, 120%, or 140%)."
+      },
+      {
+        "title": "Authenticate Securely (One Profile per Email)",
+        "details": "Sign in with your contact email to protect identity and prevent duplicate listings. Each unique email address is linked to one private, active couple profile."
+      },
+      {
+        "title": "Complete Your Shared Couple Profile & Preferences",
+        "details": "Fill out your couple profile together—specifying your couple type, general age bracket, primary or part-time countries, up to three spoken languages, preferred social activities (such as dining out, theater, concerts, museums, travel, or weekend road trips), couple vibes, and socializing style."
+      },
+      {
+        "title": "Let Private Bilateral Matching Work for You",
+        "details": "No swiping or browsing required. PairPals privately evaluates compatibility in both directions using your preferences—your profile and contact details stay completely hidden from public view."
+      },
+      {
+        "title": "Receive an Official Match Email & Connect at Your Own Pace",
+        "details": "When a verified high-compatibility bilateral match is found with mutual consent, both couples receive an official match email containing the compatibility breakdown and direct contact details so you can introduce yourselves comfortably. You can update or permanently delete your profile and all cloud data anytime inside the app."
+      }
+    ]
+  }
+}
