@@ -69,35 +69,55 @@ content:
       - name: icon
         label: App icon
         type: image
-      - name: screenshots
-        label: Screenshots
-        type: image
-        list: true
       - name: playStoreUrl
         label: Google Play URL
         type: string
       - name: marketingVideoUrl
-        label: Marketing Video URL (YouTube)
+        label: Overview Video URL (YouTube — small tap-to-play thumbnail auto-generated inside Marketing Highlights)
         type: string
       - name: instructionalVideoUrl
-        label: Instructional Video URL (YouTube)
+        label: Instructional Video URL (YouTube — small tap-to-play thumbnail auto-generated inside Step-by-Step Instructions)
         type: string
       - name: featured
         label: Feature on homepage
         type: boolean
       - name: tagline
-        label: Short description
+        label: Short marketing hook
         type: text
         localized: true
       - name: description
-        label: Full description
+        label: About This Application (Full description)
         type: rich-text
         localized: true
+      - name: problemsSolved
+        label: Problems It Solves
+        type: object
+        list: true
+        localized: true
+        fields:
+          - name: problem
+            label: Everyday Problem
+            type: text
+          - name: solution
+            label: How This App Solves It
+            type: text
       - name: features
-        label: Key features
+        label: Marketing Highlights
         type: string
         list: true
         localized: true
+      - name: instructions
+        label: Detailed Step-by-Step Instructions
+        type: object
+        list: true
+        localized: true
+        fields:
+          - name: title
+            label: Step Title
+            type: string
+          - name: details
+            label: Step Details (clear, easy-to-read walkthrough)
+            type: text
 
   - name: moreToCome
     label: More to Come (up to 20 concepts)
@@ -155,7 +175,7 @@ content:
         label: Contact email
         type: string
       - name: privacyPolicyDriveUrl
-        label: Master Privacy Policy Google Drive URL (auto-embedded on /privacy/)
+        label: Master Privacy Policy Google Drive File/Folder URL (Option B — update PDF via Manage Versions in Drive to keep link permanent)
         type: string
       - name: socialLinks
         type: object
