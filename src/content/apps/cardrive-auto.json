@@ -1,0 +1,71 @@
+{
+  "slug": "cardrive-auto",
+  "name": "CarDrive Auto: Help Drivers Remember What Matters",
+  "status": "available",
+  "order": 4,
+  "icon": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.cardrive.auto",
+  "marketingVideoUrl": "https://youtu.be/vegQ9Gra_gA",
+  "instructionalVideoUrl": "https://youtu.be/9H4Hm3VrhNs",
+  "featured": true,
+  "tagline": {
+    "en": "Automatic Bluetooth car companion with spoken backseat safety alerts, parking shortcuts, and 1-tap navigation."
+  },
+  "description": {
+    "en": "CarDrive Auto: Help Drivers Remember What Matters is a lightweight, zero-touch Android driving assistant and Bluetooth car launcher built to work in any vehicle—no official Android Auto system required.\n\nThe moment your phone connects to your car's Bluetooth during your preset operating hours, CarDrive Auto wakes up automatically: playing a reminder not to forget to pay for parking, boosting screen brightness for clear daytime visibility, and putting Waze or Google Maps one tap away. When you arrive and turn off the engine (Bluetooth disconnect), it speaks essential safety alerts helping you never leave children, pets, belongings, or important items behind—while instantly offering shortcuts to parking apps (such as EasyPark, PayByPhone, or ParkMobile) and reminding you to take a picture of the parking spot or save your GPS parking spot in one tap."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Forgetting children, pets, bags, phones, or important documents in the car during busy, distracted routines—or forgetting things to do during a drive.",
+        "solution": "Plays immediate spoken safety warnings and custom voice alerts the second your car's Bluetooth disconnects—helping you remember what matters most before walking away. It also reminds you of what you wanted to remember during a drive by playing the personal memos recorded before the drive."
+      },
+      {
+        "problem": "Fumbling with your phone before every drive to turn up brightness and open Waze or Google Maps.",
+        "solution": "Automatically activates on car Bluetooth connection within your chosen operating hours, boosts screen brightness for clear road visibility, and puts your navigation apps one tap away."
+      },
+      {
+        "problem": "Forgetting to activate parking payment apps (or forgetting which street or garage level you parked on).",
+        "solution": "Automatically surfaces quick shortcuts to your parking apps (EasyPark, PayByPhone, ParkMobile, and more) upon disconnect and reminds you to take a photo of your parking spot or save your exact GPS spot with a single tap."
+      },
+      {
+        "problem": "Driving a car that does not have built-in Android Auto—or wanting a simpler, faster driving routine.",
+        "solution": "Works independently of Android Auto in any vehicle with Bluetooth, running cleanly on-device with zero clutter."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Automatic Bluetooth detection within preset operating hours—zero manual launch required",
+      "Spoken voice alerts and reminders when you start, during, or end your drive",
+      "Backseat safety warnings and personal voice memos on disconnect so children, pets, and belongings are never left behind",
+      "1-tap quick launch for Waze, Google Maps, and other navigation apps plus automatic daytime brightness boost",
+      "Instant Parking Assistant on disconnect with shortcuts to EasyPark, PayByPhone, ParkMobile, parking photo reminder, and 1-tap GPS parking location saving",
+      "Works in any Bluetooth-equipped vehicle—completely independent of Google Android Auto"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Select Your Car's Bluetooth Device",
+        "details": "Download CarDrive Auto: Help Drivers Remember What Matters from Google Play, open the app, grant the required Bluetooth and Location permissions, and pick your car's Bluetooth system from your paired devices list."
+      },
+      {
+        "title": "Set Your Operating Hours & Welcome Reminders",
+        "details": "Choose the days and hours when CarDrive Auto should activate automatically, and customize spoken reminders for when you start, drive, or finish your trip."
+      },
+      {
+        "title": "Pick Your Navigation & Parking Apps",
+        "details": "Select your preferred navigation app (such as Waze or Google Maps) for 1-tap launch and choose your local parking payment apps (such as EasyPark, PayByPhone, or ParkMobile) to appear automatically when you park."
+      },
+      {
+        "title": "Enable Backseat Safety Warnings & Personal Memos",
+        "details": "Turn on disconnect safety reminders (for children, pets, or personal belongings) and record personal memos before your drive so CarDrive Auto plays them when you need them."
+      },
+      {
+        "title": "Drive Hands-Free & Remember Your Parking Spot",
+        "details": "From then on, everything runs automatically: connect to start driving mode with bright display and quick navigation, and upon parking, hear your safety reminders, launch your parking app, snap a photo of your parking spot, or tap once to save your GPS location."
+      }
+    ]
+  }
+}
