@@ -146,6 +146,7 @@ img {
   height: 100%;
   object-fit: cover;
   object-position: center 38%;
+  filter: brightness(1.14) contrast(0.99) saturate(1.03);
 }
 
 .eka-hero-scrim-x {
@@ -153,20 +154,20 @@ img {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(5, 16, 36, 0.86) 0%,
-    rgba(6, 22, 51, 0.56) 44%,
-    rgba(7, 23, 47, 0.08) 72%,
-    rgba(7, 23, 47, 0.14) 100%
+    rgba(5, 16, 36, 0.58) 0%,
+    rgba(6, 22, 51, 0.32) 43%,
+    rgba(7, 23, 47, 0.04) 70%,
+    rgba(7, 23, 47, 0.06) 100%
   );
 }
 
 [dir="rtl"] .eka-hero-scrim-x {
   background: linear-gradient(
     270deg,
-    rgba(5, 16, 36, 0.86) 0%,
-    rgba(6, 22, 51, 0.56) 44%,
-    rgba(7, 23, 47, 0.08) 72%,
-    rgba(7, 23, 47, 0.14) 100%
+    rgba(5, 16, 36, 0.58) 0%,
+    rgba(6, 22, 51, 0.32) 43%,
+    rgba(7, 23, 47, 0.04) 70%,
+    rgba(7, 23, 47, 0.06) 100%
   );
 }
 
@@ -175,9 +176,9 @@ img {
   inset: 0;
   background: linear-gradient(
     180deg,
-    rgba(6, 19, 38, 0.18) 0%,
-    rgba(6, 19, 38, 0) 48%,
-    rgba(7, 24, 50, 0.65) 85%,
+    rgba(6, 19, 38, 0.1) 0%,
+    rgba(6, 19, 38, 0) 52%,
+    rgba(7, 24, 50, 0.52) 86%,
     #071832 100%
   );
 }
@@ -192,12 +193,13 @@ img {
 }
 
 .eka-eyebrow {
-  color: #6bc1ff;
+  color: #7cc8ff;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   margin-bottom: 6px;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.65);
 }
 
 .eka-hero-title {
@@ -207,7 +209,7 @@ img {
   font-size: clamp(30px, 4.6vw, 52px);
   line-height: 1.06;
   letter-spacing: -0.015em;
-  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+  text-shadow: 0 4px 22px rgba(0, 0, 0, 0.6);
   white-space: nowrap;
 }
 
@@ -217,10 +219,11 @@ img {
 
 .eka-hero-intro {
   margin: 0 0 18px;
-  color: #dbe7f8;
+  color: #e6f0fc;
   font-size: 16px;
   line-height: 1.45;
   max-width: 540px;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.65);
 }
 
 .eka-cta-pill {
