@@ -1,0 +1,71 @@
+{
+  "slug": "probbl",
+  "name": "Probbl: AI Chance Calculator",
+  "status": "closed-testing",
+  "order": 2,
+  "icon": "",
+  "playStoreUrl": "https://play.google.com/store/apps/details?id=com.probbl.app",
+  "marketingVideoUrl": "https://youtu.be/L1A_Z2rPDWo",
+  "instructionalVideoUrl": "https://youtube.com/shorts/2XPLE25deJg",
+  "featured": true,
+  "tagline": {
+    "en": "Stop guessing—weigh the top AI facts for and against any everyday question and see the live odds in seconds."
+  },
+  "description": {
+    "en": "Not sure what the real chances are? Stop guessing and check the facts first. Probbl (\"The Scales of Facts\") is a simple AI decision maker, pros and cons helper, and probability calculator for everyday life. Type any question, event, or choice—and see the real facts for and against it in seconds.\n\nUse Probbl to check real-world questions across Jobs & Careers (\"Will AI replace graphic designers in 5 years?\" / \"Will remote tech jobs grow in 2027?\"), Money & Big Purchases (\"Will mortgage rates drop this year?\" / \"Will EV prices fall next year?\"), News, Tech & Sports (\"Will [Team] win the title?\" / \"Will this tech trend take off?\"), and Everyday Fact-Checking (\"How likely is this headline or prediction to be true?\"). Enjoy unlimited calculations 100% free for 90 days after installation—no credit card or subscription needed.\n\nDisclaimer: Probbl uses generative AI and probability estimates based on reliable sources of statistics, political situations, economic data, and research to provide everyday informational and decision-making assistance. The results are estimates, not guarantees, and are not intended to provide financial, medical, legal, or professional advice."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Making career, money, or big-purchase decisions (like job trends, mortgage rates, or EV prices) based on gut feeling alone.",
+        "solution": "Generates the top 10 AI facts for and against your question side by side and turns them into one clear percentage chance and odds score—no math needed."
+      },
+      {
+        "problem": "Getting misled by one-sided headlines, hype, or biased predictions in news, tech, and sports.",
+        "solution": "Helps you fact-check any headline or prediction cleanly and compare multiple AI engines to see another point of view before jumping to conclusions."
+      },
+      {
+        "problem": "Wondering how your odds would shift if one key assumption changes or if you include personal factors.",
+        "solution": "Interactive \"What If\" checkboxes let you exclude any AI-fetched fact and include up to three personal factors—watching the odds update live."
+      },
+      {
+        "problem": "Decision and AI apps that require immediate subscriptions, force account sign-ups, or store your queries in the cloud.",
+        "solution": "100% free for 90 days after installation with no credit card, no login, and no personal profile—your last 10 searches stay privately on your phone across 11 supported languages."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Simple Probability & Odds Calculator—turns complex facts into one clear percentage and odds score with no math needed",
+      "Pros and Cons Side by Side with the Top 10 AI Facts, plus interactive \"What If\" checkboxes that allow you to exclude an AI-fetched fact and include up to three personal factors",
+      "Compare Multiple AI Engines to check your question from another point of view",
+      "Recent Searches History—saves your last 10 searches privately on your phone so you can track how the odds change over time",
+      "11 Languages Supported: English, Spanish, French, German, Italian, Portuguese, Chinese, Japanese, Korean, Russian, and Hebrew",
+      "Fast, Private & 100% Free for 90 Days—no account, no login, no credit card, and no subscription required"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Launch Immediately (No Sign-Up Needed)",
+        "details": "Download Probbl: AI Chance Calculator from Google Play and open the app. No account, login, or credit card is required—enjoy unlimited calculations 100% free for 90 days in your choice of 11 supported languages."
+      },
+      {
+        "title": "Step 1 — Type Your Question",
+        "details": "Ask about any event, trend, headline, or everyday choice in plain words—from careers and big purchases to news, tech, and sports."
+      },
+      {
+        "title": "Step 2 — Get Top 10 Facts with AI",
+        "details": "Tap once to generate the strongest pros (facts for) and cons (facts against) side by side, together with a clear percentage chance and odds score."
+      },
+      {
+        "title": "Step 3 — Test \"What If\" Ideas & Compare AI Engines",
+        "details": "Use the interactive \"What If\" checkboxes to exclude any AI-fetched fact and include up to three personal factors, watching the odds update live. You can also check the same question with another AI engine for a second perspective."
+      },
+      {
+        "title": "Review Your Private Recent Searches History",
+        "details": "Revisit your last 10 searches stored locally on your phone to track how the odds evolve over time—and delete any entry anytime inside the app."
+      }
+    ]
+  }
+}
