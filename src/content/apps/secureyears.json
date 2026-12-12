@@ -1,0 +1,71 @@
+{
+  "slug": "secureyears",
+  "name": "SecureYears — Finance Planner",
+  "status": "in-development",
+  "order": 1,
+  "icon": "",
+  "playStoreUrl": "",
+  "marketingVideoUrl": "",
+  "instructionalVideoUrl": "",
+  "featured": true,
+  "tagline": {
+    "en": "Overall financial retirement savings planner for pensions, budget & cash flow."
+  },
+  "description": {
+    "en": "Plan your retirement savings, household budget, pensions, and long-term cash flow in one clear place. SecureYears is an overall financial retirement savings planner built for everyday life, helping individuals, couples, and families see whether their money will last across decades of retirement.\n\nInstead of relying on rough guesses or complicated spreadsheets, map out your real income, monthly living expenses, taxes, inflation, and major life events year by year—so you can spot potential shortfalls early and make confident financial decisions.\n\nNote: SecureYears is a personal financial planning and cash-flow estimation tool. It does not provide licensed financial, investment, or tax advice."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Relying on rough guesses or fragile spreadsheets to figure out whether household savings will last across decades of retirement.",
+        "solution": "Models 1 to 4 household members (single, couple, or family) with birthdates, work history, retirement dates, editable life expectancy (Estimated End Age), spouse or partner survivor continuity on Pensions and Social Security, and flexible Adjust Spending phases (for example, stepping down spending to 90%, 80%, or 60% later in life)."
+      },
+      {
+        "problem": "Overestimating available retirement money by ignoring capital-gains taxes, withdrawal taxes, inflation, or varied income streams.",
+        "solution": "Tracks savings across clear tax buckets—Before-Tax (Profit), After-Tax / Cash, and optional Full-Withdrawal Tax accounts—showing live After Tax balances per account, while modeling every monthly income source (pensions, Social Security, multi-year work salaries, part-time bridge work, rent, dividends, business income, allowances, annuities) as fixed or Price-Linked to inflation."
+      },
+      {
+        "problem": "Getting blindsided by major one-time expenses or windfalls—or losing sight of how inflation erodes future purchasing power.",
+        "solution": "Lets you schedule major life events (buying a car or home, home renovation, healthcare, education, travel, unexpected expenses, inheritance, downsizing, or severance) in today’s money (auto-inflated) or fixed amounts, and displays your Balance Projection Curve in both Nominal value and Real value (today’s purchasing power) alongside a scrollable Year-by-Year Cash-Flow Table."
+      },
+      {
+        "problem": "Cloud finance apps that force bank logins, expose private household finances online, or fail to track real monthly spending against your long-term plan.",
+        "solution": "Works privately and offline on your device with Save, Share, and Restore backup files, custom currency symbols, 11 languages, built-in Example Data, and an integrated Monthly Expense Tracker (credit card, cash, direct debit, bank transfer, mortgage, or single net bank withdrawal) with optional monthly reminders."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Household & Life Expectancy Planning—plan for 1 to 4 household members with retirement dates, editable Estimated End Age, flexible Adjust Spending phases (by age, year, or single-survivor stage), and survivor continuity on Pensions & Social Security",
+      "Savings Accounts & After-Tax Clarity—track Before-Tax (Profit), After-Tax / Cash, and optional Full-Withdrawal Tax accounts with Taxable Profit entries, live After Tax balances, and a complete Savings Breakdown summary",
+      "Every Source of Monthly Income—add pensions, Social Security, multi-year work salaries, part-time bridge work, rental income, dividends & interest, business income, allowances, annuities, or custom streams (fixed or Price-Linked to inflation)",
+      "Inflation, Investment Growth & Major Life Events—set annual Savings Growth % and Price Growth % (quick 3-year setup, auto-fill, Year 1 monthly proration, year-by-year table edits) and schedule one-time expenses or windfalls in today’s money or fixed amounts",
+      "Clear Projections & Monthly Expense Tracker—view Nominal and Real (today’s purchasing power) Balance Projection Curves, a scrollable Year-by-Year Cash-Flow Table, key indicators (Minimum Balance Stable vs. Deficit Risk, Final Balance, Starting Net Savings, YTD Net Draw), and actual monthly spending/inflows with optional reminders",
+      "Private, Offline & Easy to Start—runs locally on your device with Save, Share, and Restore backup files, custom currency symbols, 11 languages, and built-in Example Data to explore before entering your own numbers"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Explore Built-In Example Data or Start Your Own Plan",
+        "details": "Open SecureYears — Finance Planner in your preferred language (11 languages supported) and choose your currency symbol. Explore the built-in Example Data first to see how the curves and tables behave, or start directly with your own numbers."
+      },
+      {
+        "title": "Set Up Household Members, Retirement Dates & Spending Phases",
+        "details": "Add 1 to 4 household members with birthdates, work history, retirement dates, and editable life expectancy (Estimated End Age). Enable spouse or partner survivor continuity on Pensions and Social Security and set flexible Adjust Spending phases (such as 90%, 80%, or 60% later in life)."
+      },
+      {
+        "title": "Enter Savings Tax Buckets & Every Monthly Income Stream",
+        "details": "Record your accounts under Before-Tax (Profit), After-Tax / Cash, and optional Full-Withdrawal Tax buckets (including Taxable Profit for live After Tax clarity), then add all monthly income streams—choosing whether each stays fixed or grows automatically with inflation (Price-Linked)."
+      },
+      {
+        "title": "Configure Growth, Inflation & Major Life Events",
+        "details": "Set annual Savings Growth % and Price Growth % (inflation) via the quick 3-year setup, auto-fill, Year 1 monthly proration, or year-by-year table edits, and schedule one-time future expenses or windfalls (car, home, renovation, healthcare, education, travel, inheritance, downsizing, or severance)."
+      },
+      {
+        "title": "Review Projections, Track Monthly Actuals & Back Up Privately",
+        "details": "Inspect your Nominal and Real Balance Projection Curves, Year-by-Year Cash-Flow Table, and key indicators (Minimum Balance, Final Balance, Starting Net Savings, YTD Net Draw). Track actual monthly spending and inflows with optional reminders, and use Save, Share, and Restore backup files anytime."
+      }
+    ]
+  }
+}
