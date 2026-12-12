@@ -1,0 +1,71 @@
+{
+  "slug": "speedpace",
+  "name": "SpeedPace: Adaptive Speed Guard",
+  "status": "internal-testing",
+  "order": 1,
+  "icon": "",
+  "playStoreUrl": "",
+  "marketingVideoUrl": "",
+  "instructionalVideoUrl": "",
+  "featured": true,
+  "tagline": {
+    "en": "Offline eyes-free speed guard to stop unnoticed speeding & help avoid tickets."
+  },
+  "description": {
+    "en": "SpeedPace is a 100% offline, eyes-free adaptive speed range guard built to help prevent drivers from unknowingly creeping above their intended speed and avoid getting speeding tickets—all without ever looking at your phone screen.\n\nUnlike traditional map-based speed cameras or noisy radar apps, SpeedPace creates a calm, adaptive speed envelope that automatically adjusts as you transition between city streets, arterial roads, and highways—delivering a gentle two-stage audio cue only when your speed drifts above your active comfort range or exceeds your personal maximum speed ceiling.\n\n100% Offline Privacy: SpeedPace does not request the Android INTERNET permission."
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Unknowingly creeping above your intended speed across city streets, arterial roads, and highways—risking speeding tickets or constantly glancing down at your phone screen.",
+        "solution": "Creates a calm, adaptive speed envelope starting at your chosen City Floor (30, 40, or 50 km/h) plus your Comfort Margin, automatically stepping up in 10 km/h zones when you hold a steady highway cruise and smoothly stepping back down in city traffic."
+      },
+      {
+        "problem": "Noisy map or radar apps that blast harsh sirens, abruptly cut off music or podcasts, or keep warning you even after you ease off the accelerator.",
+        "solution": "Delivers calm two-stage eyes-free audio cues: a gentle Stage 1 soft double-chime after 5 seconds (configurable 2–7s), followed by a clear Stage 2 voice alert (\"Above speed range!\") with Audio Ducking, Deceleration Auto-Silence when you are already slowing down, and a configurable repeat cooldown (default 60s)."
+      },
+      {
+        "problem": "Forgetting to turn on a speed guard before your commute—or suffering overnight GPS battery drain when background apps stay active all night.",
+        "solution": "Smart Hybrid Standby restricts background standby strictly to your Active Time Range (HH:mm precision, e.g., 06:00–23:00) with 0% overnight GPS drain, wakes hands-free via Car Bluetooth whitelist, In-Vehicle motion (with driveway Wi-Fi guard), Charger Connected, or Walk-to-Mount, sleeps automatically after 5 minutes parked, and offers an optional Daily Drive Reminder Alarm that auto-skips if you are already driving."
+      },
+      {
+        "problem": "Driving utilities that demand internet access, cloud accounts, or silently log and upload your GPS driving history.",
+        "solution": "Works 100% offline without even requesting the Android INTERNET permission—real-time 1 Hz GPS speed is calculated strictly on your device with zero location data stored, logged, or transmitted, and full UI plus offline voice alerts in 11 built-in languages."
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Adaptive Speed Range Guard (No Maps or Internet Required)—starts at your chosen City Floor (30, 40, or 50 km/h) + Comfort Margin and smoothly steps up or down in 10 km/h zones as road speeds change",
+      "Calm Two-Stage Eyes-Free Audio Cues—Stage 1 soft double-chime (configurable 2–7s) followed by Stage 2 clear voice alerts with Deceleration Auto-Silence, Audio Ducking, and configurable repeat cooldown (default 60s)",
+      "Smart Hybrid Standby & Auto-Wake Triggers—HH:mm Active Time Range (0% overnight GPS drain), Car Bluetooth whitelist, In-Vehicle motion with driveway Wi-Fi guard, Charger Connected, Walk-to-Mount, Manual Start/Stop & Quick Settings Tile, plus 5-minute automatic parked sleep",
+      "Daily Drive Reminder Alarm—customizable Sun–Sat weekday schedule with up to 5 daily reminder times (default 08:30) and a lock-screen pop-up (\"Open SpeedPace\" / \"Stop Alarm\") that auto-skips if you are already driving",
+      "11 Built-In Languages (Full UI & Offline Voice Alerts): English, Français, Deutsch, עברית (Hebrew RTL), Italiano, Português, 日本語, 한국어, Русский, Español, and 中文",
+      "100% Offline Privacy—does not request the Android INTERNET permission; calculates real-time 1 Hz on-device GPS speed with the screen off or alongside navigation apps with zero location data stored, logged, or transmitted"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Grant On-Device Location Permissions",
+        "details": "Install SpeedPace: Adaptive Speed Guard, open the app, and grant Precise Location and Background Location permissions so it can calculate real-time 1 Hz GPS speed even when your screen is off or while navigation apps are in the foreground. SpeedPace never requests INTERNET permission."
+      },
+      {
+        "title": "Set Your City Floor, Comfort Margin & Max Speed Ceiling",
+        "details": "Pick your starting City Floor (30, 40, or 50 km/h), your Comfort Margin, and your personal maximum speed ceiling. SpeedPace automatically adapts your active range in 10 km/h zones as you transition between city streets, arterial roads, and highways."
+      },
+      {
+        "title": "Customize Two-Stage Audio Cues & Offline Voice Language",
+        "details": "Select your preferred language from 11 built-in languages for the full UI and offline voice alerts, tune the Stage 1 double-chime delay (2–7 seconds, default 5s) and Stage 2 voice repeat cooldown (default 60s), and rely on Deceleration Auto-Silence and Audio Ducking for calm, distraction-free alerts."
+      },
+      {
+        "title": "Configure Active Hours, Auto-Wake Triggers & Drive Reminders",
+        "details": "Set your Active Time Range (HH:mm precision, e.g., 06:00–23:00) for 0% overnight GPS drain, select your Auto-Wake triggers (Car Bluetooth whitelist, In-Vehicle motion with driveway Wi-Fi guard, Charger Connected, Walk-to-Mount, or Quick Settings Tile), and optionally set up to 5 Sun–Sat Daily Drive Reminder alarms."
+      },
+      {
+        "title": "Drive Eyes-Free with Automatic Parked Sleep",
+        "details": "Keep your eyes on the road—SpeedPace starts hands-free when you drive, plays a gentle chime or clear voice cue only when your speed drifts above your comfort range or hard ceiling, and automatically ends the trip and turns off GPS after 5 minutes stationary."
+      }
+    ]
+  }
+}
