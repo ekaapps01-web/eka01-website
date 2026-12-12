@@ -3,7 +3,6 @@
   "name": "SecureYears — Finance Planner",
   "status": "in-development",
   "order": 1,
-  "icon": "",
   "playStoreUrl": "",
   "marketingVideoUrl": "",
   "instructionalVideoUrl": "",
@@ -67,5 +66,6 @@
         "details": "Inspect your Nominal and Real Balance Projection Curves, Year-by-Year Cash-Flow Table, and key indicators (Minimum Balance, Final Balance, Starting Net Savings, YTD Net Draw). Track actual monthly spending and inflows with optional reminders, and use Save, Share, and Restore backup files anytime."
       }
     ]
-  }
+  },
+  "icon": "/uploads/Secure Golden Shield Icon.png"
 }
