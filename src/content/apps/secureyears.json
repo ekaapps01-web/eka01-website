@@ -3,7 +3,6 @@
   "name": "SecureYears — Finance Planner",
   "status": "in-development",
   "order": 1,
-  "icon": "",
   "playStoreUrl": "",
   "marketingVideoUrl": "",
   "instructionalVideoUrl": "",
@@ -567,5 +566,6 @@
         "details": "查看名义与实际余额预测曲线、逐年现金流表与核心指标（最低余额、最终余额、期初净储蓄、年内净提取）；借助可选提醒记录实际月度开销，随时使用保存、分享与恢复备份文件。"
       }
     ]
-  }
+  },
+  "icon": "/uploads/Secure Golden Shield Icon.png"
 }
