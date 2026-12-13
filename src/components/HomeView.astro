@@ -36,7 +36,7 @@ const STATUS_WINDOWS = [
     status: "available",
     rank: "01",
     title: t.available || "Available on Google Play",
-    subtitle: "Production releases ready to download on Android devices.",
+    subtitle: t.availableSub || "Production releases ready to download on Android devices.",
     accentClass: "accent-emerald",
     maxLimit: 40,
   },
@@ -44,7 +44,7 @@ const STATUS_WINDOWS = [
     status: "closed-testing",
     rank: "02",
     title: t.closedTesting || "Closed Testing",
-    subtitle: "Active beta releases undergoing tester validation on Google Play.",
+    subtitle: t.closedTestingSub || "Active beta releases undergoing tester validation on Google Play.",
     accentClass: "accent-sky",
     maxLimit: 5,
   },
@@ -52,7 +52,7 @@ const STATUS_WINDOWS = [
     status: "internal-testing",
     rank: "03",
     title: t.internalTesting || "Internal Testing",
-    subtitle: "Early builds in quality assurance and telemetry verification.",
+    subtitle: t.internalTestingSub || "Early builds in quality assurance and verification.",
     accentClass: "accent-ice",
     maxLimit: 5,
   },
@@ -60,7 +60,7 @@ const STATUS_WINDOWS = [
     status: "in-development",
     rank: "04",
     title: t.inDevelopment || "In Development",
-    subtitle: "New architectures currently being engineered.",
+    subtitle: t.inDevelopmentSub || "New architectures currently being engineered.",
     accentClass: "accent-amber",
     maxLimit: 5,
   },
@@ -84,7 +84,7 @@ const INITIAL_VISIBLE = 5;
         <div class="eka-eyebrow">{t.eyebrowHero}</div>
         <h1 class="eka-hero-title">
           {lang === "en" ? (
-            <>Apps that make life <span class="eka-highlight">easier.</span></>
+            <>Apps that make <strong class="eka-highlight">life easier...</strong></>
           ) : (
             t.headline
           )}
@@ -205,7 +205,7 @@ const INITIAL_VISIBLE = 5;
                             </a>
                           )}
                           <a href={href} class="eka-btn-details">
-                            <span>Details</span>
+                            <span>{t.detailsBtn || "Details"}</span>
                             <span aria-hidden="true">&rsaquo;</span>
                           </a>
                         </div>
@@ -272,7 +272,17 @@ const INITIAL_VISIBLE = 5;
                       {cDesc && <p class="eka-concept-desc">{cDesc}</p>}
                     </div>
                   </div>
-                  <span class="eka-concept-tag">{t.conceptLabel}</span>
+                  <button
+                    type="button"
+                    class="eka-vote-btn"
+                    data-vote-slug={concept.slug}
+                    aria-pressed="false"
+                  >
+                    <span aria-hidden="true">&#128077;</span>
+                    <span>{t.iWantThis || "I want this"}</span>
+                    <span class="eka-vote-dot" aria-hidden="true">&middot;</span>
+                    <span class="eka-vote-score" data-vote-count={concept.slug}>0</span>
+                  </button>
                 </div>
               );
             })}
@@ -325,6 +335,96 @@ const INITIAL_VISIBLE = 5;
             btn.textContent =
               "Show all " + total + " " + kind + " (+" + extra + " more) ↓";
           }
+        });
+      });
+
+      const STORAGE_VOTED_KEY = "eka01_concept_voted_v1";
+      const STORAGE_COUNTS_KEY = "eka01_concept_counts_v1";
+
+      function readJson(key) {
+        try {
+          const raw = window.localStorage.getItem(key);
+          return raw ? JSON.parse(raw) : {};
+        } catch {
+          return {};
+        }
+      }
+
+      function writeJson(key, val) {
+        try {
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch {
+          // Ignore storage errors
+        }
+      }
+
+      const votedMap = readJson(STORAGE_VOTED_KEY);
+      const localCounts = readJson(STORAGE_COUNTS_KEY);
+      const voteButtons = Array.from(document.querySelectorAll("[data-vote-slug]"));
+
+      function applyVoteUI(countsMap) {
+        voteButtons.forEach(function (btn) {
+          const slug = btn.getAttribute("data-vote-slug");
+          if (!slug) return;
+          const isVoted = !!votedMap[slug];
+          btn.classList.toggle("is-voted", isVoted);
+          btn.setAttribute("aria-pressed", isVoted ? "true" : "false");
+          const countEl = btn.querySelector("[data-vote-count]");
+          if (countEl && countsMap && typeof countsMap[slug] === "number") {
+            countEl.textContent = String(countsMap[slug]);
+          }
+        });
+      }
+
+      applyVoteUI(localCounts);
+
+      if (voteButtons.length > 0) {
+        fetch("/api/votes", { headers: { Accept: "application/json" } })
+          .then(function (res) {
+            return res.ok ? res.json() : null;
+          })
+          .then(function (data) {
+            if (data && data.votes) {
+              Object.assign(localCounts, data.votes);
+              writeJson(STORAGE_COUNTS_KEY, localCounts);
+              applyVoteUI(localCounts);
+            }
+          })
+          .catch(function () {
+            // Keep cached counts if offline
+          });
+      }
+
+      voteButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const slug = btn.getAttribute("data-vote-slug");
+          if (!slug) return;
+          const alreadyVoted = !!votedMap[slug];
+          const delta = alreadyVoted ? -1 : 1;
+          votedMap[slug] = !alreadyVoted;
+          localCounts[slug] = Math.max(0, (Number(localCounts[slug]) || 0) + delta);
+          writeJson(STORAGE_VOTED_KEY, votedMap);
+          writeJson(STORAGE_COUNTS_KEY, localCounts);
+          applyVoteUI(localCounts);
+
+          fetch("/api/votes", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ slug: slug, delta: delta }),
+          })
+            .then(function (res) {
+              return res.ok ? res.json() : null;
+            })
+            .then(function (data) {
+              if (data && typeof data.count === "number") {
+                localCounts[slug] = data.count;
+                writeJson(STORAGE_COUNTS_KEY, localCounts);
+                applyVoteUI(localCounts);
+              }
+            })
+            .catch(function () {
+              // Optimistic local value remains visible
+            });
         });
       });
     })();
