@@ -492,11 +492,13 @@ img {
   background: rgba(255, 255, 255, 0.05);
 }
 
-.is-extra-row {
+.eka-app-row.is-extra-row,
+.eka-concept-row.is-extra-row {
   display: none;
 }
 
-.is-expanded .is-extra-row {
+.is-expanded .eka-app-row.is-extra-row,
+.is-expanded .eka-concept-row.is-extra-row {
   display: flex;
 }
 
