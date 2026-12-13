@@ -9,10 +9,30 @@
   "instructionalVideoUrl": "https://youtu.be/75EqSewS4wg",
   "featured": true,
   "tagline": {
-    "en": "Effortless one-handed & foldable screen capture via tilt or chest gesture and auto-hiding floating trigger."
+    "en": "Effortless one-handed & foldable screen capture via tilt or chest gesture and auto-hiding floating trigger.",
+    "es": "Captura de pantalla sin esfuerzo con una mano y en plegables mediante inclinación o gesto al pecho y botón flotante autoocultable.",
+    "fr": "Capture d'écran facile à une main et sur pliables par inclinaison ou geste vers la poitrine avec bouton flottant auto-masqué.",
+    "de": "Mühelose Screenshots mit einer Hand und auf Foldables per Neige- oder Brustgeste und automatisch ausblendendem Button.",
+    "pt": "Captura de tela sem esforço com uma mão e em dobráveis por inclinação ou gesto no peito com botão flutuante auto-ocultável.",
+    "it": "Screenshot facili con una mano e su pieghevoli tramite inclinazione o gesto al petto con pulsante flottante a scomparsa.",
+    "ru": "Удобные скриншоты одной рукой и на складных смартфонах по наклону или жесту к груди со скрывающейся кнопкой.",
+    "he": "צילום מסך קל ביד אחת ובמכשירים מתקפלים באמצעות הטיה או קירוב לחזה וכפתור צף שנעלם אוטומטית.",
+    "ko": "기울이기·가슴 제스처와 자동 숨김 플로팅 버튼으로 한 손 및 폴더블에서도 간편한 화면 캡처.",
+    "ja": "傾き・胸元ジェスチャーと自動非表示フローティングボタンで、片手や折りたたみ端末でも手軽にスクリーンショット。",
+    "zh": "通过倾斜或贴近胸口手势与自动隐藏悬浮按钮，轻松实现单手及折叠屏截屏。"
   },
   "description": {
-    "en": "QuickShot: Screen Capture App makes capturing screenshots on Android phones, tablets, and foldables fast, comfortable, and completely free of clumsy two-button gymnastics.\n\nChoose the trigger style that fits your hand: move your phone to a horizontal position (±10°) or bring it close to your chest to cover the light sensor. After the floating bubble activates, you feel crisp haptic feedback—perfect for one-handed operation. A subtle, semi-transparent pulsing widget aligned with your screen center (or foldable crease) lets you simply tap to capture your screen, and the floating bubble automatically hides during capture so your screenshots remain 100% clean. Every screenshot is saved at full original resolution directly to your device's local gallery with zero cloud uploads and strict on-device privacy."
+    "en": "QuickShot: Screen Capture App makes capturing screenshots on Android phones, tablets, and foldables fast, comfortable, and completely free of clumsy two-button gymnastics.\n\nChoose the trigger style that fits your hand: move your phone to a horizontal position (±10°) or bring it close to your chest to cover the light sensor. After the floating bubble activates, you feel crisp haptic feedback—perfect for one-handed operation. A subtle, semi-transparent pulsing widget aligned with your screen center (or foldable crease) lets you simply tap to capture your screen, and the floating bubble automatically hides during capture so your screenshots remain 100% clean. Every screenshot is saved at full original resolution directly to your device's local gallery with zero cloud uploads and strict on-device privacy.",
+    "es": "QuickShot: Screen Capture App hace que capturar pantallas en teléfonos, tablets y plegables Android sea rápido, cómodo y libre de incómodas combinaciones de dos botones.\n\nElige el gesto que mejor se adapte a tu mano: coloca el teléfono en posición horizontal (±10°) o acércalo a tu pecho para cubrir el sensor de luz. Al activarse la burbuja flotante sentirás una respuesta háptica nítida, ideal para usar con una sola mano. Un discreto widget semitransparente alineado con el centro de la pantalla (o el pliegue en plegables) te permite tocar para capturar, y la burbuja se oculta automáticamente durante la captura para obtener imágenes 100% limpias. Cada captura se guarda en resolución original directamente en la galería local de tu dispositivo, sin subidas a la nube y con privacidad total.",
+    "fr": "QuickShot: Screen Capture App rend les captures d'écran sur téléphones, tablettes et smartphones pliables Android rapides, confortables et sans combinaisons maladroites de deux boutons.\n\nChoisissez le geste adapté à votre main : placez le téléphone à l'horizontale (±10°) ou approchez-le de votre poitrine pour couvrir le capteur de luminosité. Lorsque la bulle flottante s'active, un retour haptique net vous avertit—parfait à une main. Un widget discret semi-transparent aligné au centre de l'écran (ou au pli sur les pliables) permet de capturer d'un simple appui, et la bulle se masque automatiquement lors de la capture pour des images 100 % propres. Chaque capture est enregistrée en résolution d'origine dans votre galerie locale, sans aucun envoi dans le cloud.",
+    "de": "QuickShot: Screen Capture App macht Screenshots auf Android-Smartphones, Tablets und Foldables schnell, bequem und völlig frei von umständlichen Zwei-Tasten-Kombinationen.\n\nWählen Sie den passenden Auslöser für Ihre Hand: Halten Sie das Smartphone waagerecht (±10°) oder führen Sie es nah an Ihre Brust, um den Lichtsensor abzudecken. Sobald die schwebende Schaltfläche aktiv wird, spüren Sie ein klares haptisches Feedback—ideal für die Einhandbedienung. Ein dezentes, halbtransparentes Widget in der Bildschirmmitte (oder entlang der Falte bei Foldables) nimmt per kurzem Tipp auf und blendet sich während der Aufnahme automatisch aus, sodass jeder Screenshot 100 % sauber bleibt. Alle Aufnahmen werden in voller Originalauflösung lokal gespeichert—ohne Cloud-Uploads.",
+    "pt": "QuickShot: Screen Capture App torna as capturas de tela em celulares, tablets e dobráveis Android rápidas, confortáveis e livres de combinações desajeitadas de dois botões.\n\nEscolha o gesto ideal para sua mão: mova o celular para a posição horizontal (±10°) ou aproxime-o do peito para cobrir o sensor de luz. Quando o botão flutuante ativa, você sente um feedback tátil nítido—perfeito para usar com uma só mão. Um widget discreto e semitransparente alinhado ao centro da tela (ou à dobra em dobráveis) captura com um toque e se oculta automaticamente na hora do print para imagens 100% limpas. Cada captura é salva em resolução original diretamente na galeria local, sem uploads na nuvem e com privacidade total.",
+    "it": "QuickShot: Screen Capture App rende gli screenshot su smartphone, tablet e pieghevoli Android rapidi, comodi e privi di scomode combinazioni a due tasti.\n\nScegli lo stile di attivazione più adatto alla tua mano: porta il telefono in posizione orizzontale (±10°) oppure avvicinalo al petto per coprire il sensore di luce. Quando la bolla flottante si attiva avverti un feedback aptico preciso, perfetto per l'uso a una mano. Un discreto widget semitrasparente allineato al centro dello schermo (o alla piega sui dispositivi pieghevoli) permette di scattare con un tocco e si nasconde automaticamente durante lo scatto per screenshot puliti al 100%. Ogni immagine viene salvata a piena risoluzione nella galleria locale, senza caricamenti sul cloud.",
+    "ru": "QuickShot: Screen Capture App делает создание скриншотов на смартфонах, планшетах и складных устройствах Android быстрым, удобным и свободным от неудобного зажатия двух кнопок.\n\nВыберите удобный способ активации: переведите телефон в горизонтальное положение (±10°) или поднесите его к груди, закрыв датчик освещённости. При появлении плавающей кнопки вы почувствуете чёткий тактильный отклик — идеально для управления одной рукой. Аккуратный полупрозрачный пульсирующий виджет по центру экрана (или вдоль сгиба складного экрана) делает снимок одним касанием и автоматически скрывается в момент захвата, чтобы скриншоты оставались на 100% чистыми. Все снимки сохраняются в исходном разрешении локально в галерее без загрузки в облако.",
+    "he": "QuickShot: Screen Capture App הופכת צילום מסך בטלפונים, טאבלטים ומכשירי אנדרואיד מתקפלים למהיר, נוח וללא לחיצות מסורבלות על שני כפתורים יחד.\n\nבחרו את סגנון ההפעלה שנוח לידכם: הטו את הטלפון למצב אופקי (±10°) או קרבו אותו לחזה כדי לכסות את חיישן האור. כשהבועה הצפה מופעלת תרגישו רטט מדויק — מושלם לתפעול ביד אחת. ווידג'ט עדין ושקוף למחצה המיושר למרכז המסך (או לקפל במכשירים מתקפלים) מאפשר צילום בנגיעה אחת ונעלם אוטומטית בזמן הצילום לתמונה נקייה ב-100%. כל צילום נשמר ברזולוציה מלאה ישירות בגלריה המקומית ללא העלאה לענן ובפרטיות מוחלטת.",
+    "ko": "QuickShot: Screen Capture App은 Android 스마트폰, 태블릿, 폴더블 기기에서 번거로운 두 버튼 조합 없이 빠르고 편하게 화면을 캡처할 수 있게 해줍니다.\n\n손에 맞는 작동 방식을 선택하세요: 휴대폰을 수평(±10°)으로 움직이거나 가슴 가까이로 가져가 조도 센서를 가리면 됩니다. 플로팅 버튼이 활성화되면 또렷한 햅틱 진동이 느껴져 한 손 조작에 최적화되어 있습니다. 화면 중앙(또는 폴더블 접힘선)에 맞춰 표시되는 은은한 반투명 위젯을 가볍게 탭하면 캡처되며, 촬영 순간 버튼이 자동으로 숨겨져 100% 깨끗한 이미지를 얻을 수 있습니다. 모든 스크린샷은 클라우드 업로드 없이 원본 해상도 그대로 기기 갤러리에 안전하게 저장됩니다.",
+    "ja": "QuickShot: Screen Capture App は、Androidスマートフォン・タブレット・折りたたみ端末で、面倒な2ボタン同時押しなしに素早く快適にスクリーンショットを撮れるアプリです。\n\n手に合う起動方法を選べます。端末を水平（±10°）に傾けるか、胸元に近づけて照度センサーを覆うだけ。フローティングボタンが起動すると明確な振動フィードバックがあり、片手操作に最適です。画面中央（折りたたみ端末では折り目）に揃う控えめな半透明ウィジェットをタップすれば撮影でき、撮影時はボタンが自動で隠れるため100％クリアな画像が残ります。すべての画像はクラウド送信なしに元の解像度のまま端末ギャラリーへローカル保存されます。",
+    "zh": "QuickShot: Screen Capture App 让您在 Android 手机、平板和折叠屏设备上快速、舒适地截屏，彻底告别笨拙的双键组合操作。\n\n选择最顺手的触发方式：将手机放至水平位置（±10°），或贴近胸口遮挡光线传感器。悬浮球激活时会带来清脆的触觉反馈，非常适合单手操作。与屏幕中心（或折叠屏折痕）对齐的柔和半透明脉冲按钮只需轻点即可截屏，并在截屏瞬间自动隐藏，确保画面 100% 干净。每张截图均以原始分辨率直接保存在本地相册中，零云端上传，严格保护设备隐私。"
   },
   "problemsSolved": {
     "en": [
@@ -32,6 +52,186 @@
         "problem": "Worrying about screenshot utilities snooping on screen text, passwords, or uploading private images to remote servers.",
         "solution": "Uses Android's AccessibilityService API solely to perform the native hardware screenshot action—never reads on-screen text or inputs, processes tilt sensors only in temporary memory, and saves images strictly locally in Pictures/QuickShot."
       }
+    ],
+    "es": [
+      {
+        "problem": "Pulsar a la vez los botones de Encendido y Volumen en teléfonos grandes, tablets o plegables es incómodo y suele bloquear la pantalla o cambiar el volumen por error.",
+        "solution": "Sustituye los botones físicos por gestos naturales con una mano: coloca el teléfono horizontal (±10°) o acércalo al pecho para activar la burbuja flotante con respuesta háptica nítida."
+      },
+      {
+        "problem": "Los botones flotantes de captura estorban permanentemente al leer o aparecen por accidente dentro de la captura guardada.",
+        "solution": "La burbuja flotante se oculta automáticamente al capturar para que las imágenes sean 100% limpias, y admite un temporizador de autoocultado (como 10 s o 15 s)."
+      },
+      {
+        "problem": "Las herramientas estándar fallan o se desalinean al cambiar entre la pantalla exterior y la interior desplegada de un teléfono plegable.",
+        "solution": "Optimizada para plegables y tablets, alineando el widget semitransparente con el centro de la pantalla o el pliegue."
+      },
+      {
+        "problem": "Preocupación de que las apps de captura lean textos en pantalla, contraseñas o suban imágenes privadas a servidores remotos.",
+        "solution": "Usa la API AccessibilityService de Android únicamente para ejecutar la captura nativa del sistema—nunca lee textos ni contraseñas, procesa sensores solo en memoria temporal y guarda todo localmente en Pictures/QuickShot."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Appuyer simultanément sur Alimentation + Volume sur de grands téléphones, tablettes ou pliables est maladroit et verrouille souvent l'écran ou modifie le volume par erreur.",
+        "solution": "Remplace ces raccourcis par des gestes naturels à une main : mettez le téléphone à l'horizontale (±10°) ou approchez-le de votre poitrine pour activer la bulle flottante avec retour haptique."
+      },
+      {
+        "problem": "Les widgets flottants gênent la lecture en permanence ou apparaissent accidentellement sur la capture enregistrée.",
+        "solution": "La bulle flottante se masque automatiquement pendant la capture pour un résultat 100 % propre, avec minuterie d'auto-masquage (par ex. 10 s ou 15 s)."
+      },
+      {
+        "problem": "Les outils classiques se décalent lors du passage entre l'écran externe et l'écran interne déplié d'un smartphone pliable.",
+        "solution": "Optimisé pour les pliables et tablettes, en alignant proprement le widget semi-transparent sur le centre de l'écran ou le pli."
+      },
+      {
+        "problem": "Craindre que l'outil ne lise le texte à l'écran, les mots de passe ou n'envoie vos captures vers des serveurs distants.",
+        "solution": "Utilise l'API AccessibilityService uniquement pour déclencher la capture native Android—ne lit aucun texte ni saisie, traite les capteurs uniquement en mémoire temporaire et enregistre localement dans Pictures/QuickShot."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Gleichzeitiges Drücken von Power- und Lautstärketaste auf großen Smartphones, Tablets oder Foldables ist unhandlich und sperrt oft versehentlich den Bildschirm.",
+        "solution": "Ersetzt umständliche Tastenkombinationen durch natürliche Einhand-Gesten: waagerecht halten (±10°) oder an die Brust führen aktiviert den schwebenden Auslöser mit klarem haptischem Feedback."
+      },
+      {
+        "problem": "Schwebende Screenshot-Buttons stören dauerhaft beim Lesen oder tauchen versehentlich im gespeicherten Screenshot auf.",
+        "solution": "Die schwebende Schaltfläche blendet sich während der Aufnahme automatisch aus, damit Screenshots 100 % sauber bleiben—inklusive Auto-Hide-Timer (z. B. 10 s oder 15 s)."
+      },
+      {
+        "problem": "Standard-Tools verschieben sich beim Wechsel zwischen Außen- und aufgeklapptem Innendisplay eines Foldables.",
+        "solution": "Optimiert für Foldables und Tablets mit sauberer Ausrichtung des halbtransparenten Widgets an Bildschirmmitte oder Falte."
+      },
+      {
+        "problem": "Sorge, dass Screenshot-Tools Bildschirminhalte oder Passwörter auslesen oder private Bilder auf fremde Server hochladen.",
+        "solution": "Nutzt Androids AccessibilityService API ausschließlich für die native Screenshot-Funktion—liest niemals Texte oder Eingaben aus, verarbeitet Sensoren nur im Arbeitsspeicher und speichert rein lokal in Pictures/QuickShot."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Pressionar os botões Liga/Desliga + Volume juntos em celulares grandes, tablets ou dobráveis é desconfortável e costuma bloquear a tela ou mudar o volume sem querer.",
+        "solution": "Substitui combinações físicas por gestos naturais com uma mão: mova o celular para a horizontal (±10°) ou aproxime-o do peito para ativar o botão flutuante com feedback tátil nítido."
+      },
+      {
+        "problem": "Widgets flutuantes ficam atrapalhando a leitura o tempo todo ou aparecem por acidente dentro da captura salva.",
+        "solution": "O botão flutuante se oculta automaticamente na hora da captura para manter os prints 100% limpos e oferece temporizador de ocultação automática (como 10s ou 15s)."
+      },
+      {
+        "problem": "Ferramentas comuns falham ou ficam desalinhadas ao alternar entre a tela externa e a tela interna aberta de celulares dobráveis.",
+        "solution": "Otimizado para dobráveis e tablets, alinhando o widget semitransparente com precisão ao centro da tela ou à dobra."
+      },
+      {
+        "problem": "Preocupação com apps de captura espiando textos na tela, senhas ou enviando imagens privadas para servidores remotos.",
+        "solution": "Usa a API AccessibilityService do Android apenas para disparar a captura nativa do sistema—nunca lê textos ou senhas, processa sensores apenas em memória temporária e salva localmente em Pictures/QuickShot."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Premere insieme i tasti Accensione + Volume su telefoni grandi, tablet o pieghevoli è scomodo e spesso blocca lo schermo o cambia il volume per sbaglio.",
+        "solution": "Sostituisce le combinazioni di tasti con gesti naturali a una mano: porta il telefono in orizzontale (±10°) o avvicinalo al petto per attivare la bolla flottante con feedback aptico preciso."
+      },
+      {
+        "problem": "I widget flottanti restano sempre in mezzo durante la lettura o compaiono per errore nello screenshot salvato.",
+        "solution": "La bolla flottante si nasconde automaticamente durante lo scatto per screenshot puliti al 100% e supporta un timer di auto-scomparsa (es. 10 s o 15 s)."
+      },
+      {
+        "problem": "Gli strumenti standard si disallineano passando dallo schermo esterno a quello interno aperto di uno smartphone pieghevole.",
+        "solution": "Ottimizzato per pieghevoli e tablet, allineando con precisione il widget semitrasparente al centro dello schermo o alla piega."
+      },
+      {
+        "problem": "Timore che le app per screenshot leggano testi sullo schermo, password o carichino immagini private su server remoti.",
+        "solution": "Utilizza l'API AccessibilityService di Android solo per eseguire lo screenshot nativo—non legge mai testi né digitazioni, elabora i sensori solo in memoria temporanea e salva localmente in Pictures/QuickShot."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Одновременное нажатие кнопок питания и громкости на больших смартфонах, планшетах или складных моделях неудобно и часто случайно блокирует экран или меняет громкость.",
+        "solution": "Заменяет неудобные комбинации клавиш естественными жестами одной рукой: переведите телефон горизонтально (±10°) или поднесите к груди, чтобы активировать плавающую кнопку с тактильным откликом."
+      },
+      {
+        "problem": "Плавающие виджеты постоянно мешают чтению или случайно попадают на сам скриншот.",
+        "solution": "Плавающая кнопка автоматически скрывается в момент захвата для 100% чистых снимков и поддерживает таймер автоскрытия (например, 10 или 15 секунд)."
+      },
+      {
+        "problem": "Обычные инструменты съезжают при переключении между внешним и раскрытым внутренним экраном складного смартфона.",
+        "solution": "Оптимизировано для складных устройств и планшетов: полупрозрачный виджет точно выравнивается по центру экрана или по линии сгиба."
+      },
+      {
+        "problem": "Опасения, что утилиты для скриншотов считывают текст, пароли или отправляют личные снимки на удалённые серверы.",
+        "solution": "Использует Android AccessibilityService API исключительно для системного действия скриншота — не читает текст и ввод, обрабатывает датчики только в оперативной памяти и сохраняет файлы локально в Pictures/QuickShot."
+      }
+    ],
+    "he": [
+      {
+        "problem": "לחיצה בו-זמנית על כפתורי ההפעלה והעוצמה בטלפונים גדולים, טאבלטים או מכשירים מתקפלים מסורבלת ולעיתים נועלת את המסך או משנה עוצמה בטעות.",
+        "solution": "מחליפה שילובי כפתורים בהפעלה טבעית ביד אחת: הטו את הטלפון למצב אופקי (±10°) או קרבו לחזה כדי להפעיל את הבועה הצפה עם רטט ברור."
+      },
+      {
+        "problem": "ווידג'טים צפים לצילום מסך מפריעים בקביעות לקריאה או מופיעים בטעות בתוך צילום המסך שנשמר.",
+        "solution": "הבועה הצפה נעלמת אוטומטית בזמן הצילום לתמונות נקיות ב-100%, וכוללת טיימר הסתרה אוטומטית (כגון 10 או 15 שניות)."
+      },
+      {
+        "problem": "כלי צילום מסך רגילים מאבדים יישור במעבר בין המסך החיצוני למסך הפנימי הפתוח במכשירים מתקפלים.",
+        "solution": "מותאם למכשירים מתקפלים וטאבלטים, עם יישור מדויק של הווידג'ט השקוף למרכז המסך או לקו הקיפול."
+      },
+      {
+        "problem": "חשש שאפליקציות צילום מסך קוראות טקסט, סיסמאות או מעלות תמונות פרטיות לשרתים מרוחקים.",
+        "solution": "משתמשת ב-AccessibilityService API של אנדרואיד אך ורק להפעלת צילום המסך המובנה — לעולם לא קוראת טקסט או הקלדות, מעבדת חיישנים בזיכרון זמני בלבד ושומרת מקומית בתיקיית Pictures/QuickShot."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "대화형 폰, 태블릿, 폴더블에서 전원+볼륨 버튼을 동시에 누르기는 불편하며 실수로 화면이 잠기거나 볼륨이 바뀌기 쉽습니다.",
+        "solution": "불편한 물리 키 조합을 자연스러운 한 손 제스처로 대체합니다. 폰을 수평(±10°)으로 기울이거나 가슴에 가까이 대면 햅틱 피드백과 함께 플로팅 캡처 버튼이 나타납니다."
+      },
+      {
+        "problem": "플로팅 캡처 위젯이 항상 화면을 가리거나 저장된 스크린샷에 함께 찍히는 문제가 있습니다.",
+        "solution": "캡처 순간 플로팅 버튼이 자동으로 숨겨져 100% 깨끗한 이미지를 유지하며, 10초·15초 등의 자동 숨김 타이머도 지원합니다."
+      },
+      {
+        "problem": "폴더블 폰의 외부 커버 화면과 펼친 내부 화면을 오갈 때 일반 캡처 도구가 어긋납니다.",
+        "solution": "폴더블과 태블릿에 최적화되어 반투명 위젯을 화면 중앙이나 접힘선에 깔끔하게 정렬합니다."
+      },
+      {
+        "problem": "캡처 앱이 화면 텍스트나 비밀번호를 엿보거나 개인 이미지를 외부 서버로 전송할까 걱정됩니다.",
+        "solution": "Android AccessibilityService API는 오직 기본 시스템 스크린샷 실행에만 사용하며, 텍스트나 입력을 읽지 않고 센서는 임시 메모리에서만 처리하며 이미지는 Pictures/QuickShot에 로컬 저장합니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "大型スマホ・タブレット・折りたたみ端末で電源＋音量ボタンを同時に押すのは難しく、誤って画面ロックや音量変更をしてしまいがちです。",
+        "solution": "物理ボタン操作を自然な片手ジェスチャーに置き換えます。端末を水平（±10°）に傾けるか胸元に近づけるだけで、振動フィードバック付きでフローティングボタンが起動します。"
+      },
+      {
+        "problem": "フローティングボタンが常に画面の邪魔になったり、保存したスクリーンショットに写り込んだりします。",
+        "solution": "撮影時はボタンが自動で非表示になり100％クリアな画像が残ります。10秒・15秒などの自動非表示タイマーにも対応しています。"
+      },
+      {
+        "problem": "折りたたみスマホのカバー画面と開いた大画面を切り替えると、従来のツールは位置がずれてしまいます。",
+        "solution": "折りたたみ端末とタブレットに最適化し、半透明ウィジェットを画面中央または折り目に美しく配置します。"
+      },
+      {
+        "problem": "画面上のテキストやパスワードが読み取られたり、画像が外部サーバーへ送信されたりする不安があります。",
+        "solution": "AndroidのAccessibilityService APIはネイティブのスクリーンショット実行のみに使用し、画面テキストや入力は一切読み取らず、センサーは一時メモリ内のみで処理し、画像はPictures/QuickShotへローカル保存します。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "在大屏手机、平板或折叠屏上同时按电源键和音量键很不顺手，经常误触锁屏或调节音量。",
+        "solution": "用自然的单手手势替代繁琐的实体按键组合：将手机平放（±10°）或贴近胸口，即可伴随清脆触觉反馈唤出悬浮截屏球。"
+      },
+      {
+        "problem": "悬浮截屏按钮一直挡住阅读内容，甚至不小心被截进保存的图片里。",
+        "solution": "悬浮球会在截屏瞬间自动隐藏，确保画面 100% 干净，并支持 10 秒或 15 秒等自动隐藏计时器，保持屏幕整洁。"
+      },
+      {
+        "problem": "在折叠屏手机的外屏与展开内屏之间切换时，普通截屏工具容易错位或失效。",
+        "solution": "专为折叠屏和平板优化，将半透明脉冲悬浮按钮精准对齐屏幕中心或折叠屏折痕处。"
+      },
+      {
+        "problem": "担心截屏工具窃取屏幕文字、密码，或将私人图片上传到远程服务器。",
+        "solution": "仅使用 Android 的 AccessibilityService API 触发系统原生截屏，绝不读取屏幕文本或输入内容，传感器数据仅在临时内存中处理，图片严格本地保存于 Pictures/QuickShot。"
+      }
     ]
   },
   "features": {
@@ -42,6 +242,86 @@
       "Customizable auto-hide timer (e.g., 10s or 15s) to keep your display uncluttered",
       "Full original-resolution local saving directly to Pictures/QuickShot with in-app gallery management",
       "100% local privacy—Accessibility API used exclusively for native screenshots with zero data collection or cloud uploads"
+    ],
+    "es": [
+      "Activación con una mano por movimiento e inclinación: coloca el teléfono horizontal (±10°) o acércalo al pecho para cubrir el sensor de luz",
+      "Respuesta háptica nítida cuando se activa la burbuja de captura semitransparente",
+      "Burbuja flotante autoocultable alineada con el centro de la pantalla (o pliegue) para capturas 100% limpias",
+      "Temporizador de autoocultado personalizable (p. ej., 10 s o 15 s) para mantener la pantalla despejada",
+      "Guardado local en resolución original en Pictures/QuickShot con gestión de galería dentro de la app",
+      "Privacidad 100% local: API de accesibilidad usada solo para capturas nativas, sin recopilación de datos ni nube"
+    ],
+    "fr": [
+      "Activation à une main par mouvement et inclinaison : téléphone à l'horizontale (±10°) ou approché de la poitrine pour couvrir le capteur de luminosité",
+      "Retour haptique net à l'activation de la bulle de capture semi-transparente",
+      "Bulle flottante auto-masquée alignée sur le centre de l'écran (ou le pli) pour des captures 100 % propres",
+      "Minuterie d'auto-masquage personnalisable (ex. 10 s ou 15 s) pour un écran toujours dégagé",
+      "Enregistrement local en résolution d'origine dans Pictures/QuickShot avec galerie intégrée",
+      "Confidentialité 100 % locale : API d'accessibilité dédiée uniquement aux captures natives, sans collecte ni cloud"
+    ],
+    "de": [
+      "Einhand-Aktivierung per Bewegung & Neigung: Smartphone waagerecht halten (±10°) oder nah an die Brust führen",
+      "Klares haptisches Feedback beim Aktivieren der halbtransparenten schwebenden Aufnahme-Schaltfläche",
+      "Automatisch ausblendender Button, ausgerichtet an Bildschirmmitte (oder Foldable-Falte) für 100 % saubere Screenshots",
+      "Anpassbarer Auto-Hide-Timer (z. B. 10 s oder 15 s) für ein aufgeräumtes Display",
+      "Lokale Speicherung in voller Originalauflösung in Pictures/QuickShot inklusive In-App-Galerie",
+      "100 % lokale Privatsphäre: Accessibility API nur für native Screenshots, ohne Datensammlung oder Cloud-Uploads"
+    ],
+    "pt": [
+      "Ativação com uma mão por movimento e inclinação: celular na horizontal (±10°) ou próximo ao peito cobrindo o sensor de luz",
+      "Feedback tátil nítido ao ativar o botão de captura semitransparente pulsante",
+      "Botão flutuante que se oculta automaticamente alinhado ao centro da tela (ou dobra) para prints 100% limpos",
+      "Temporizador de ocultação automática personalizável (ex.: 10s ou 15s) para manter a tela livre",
+      "Salvamento local em resolução original em Pictures/QuickShot com galeria integrada no app",
+      "Privacidade 100% local: API de acessibilidade usada apenas para capturas nativas, sem coleta de dados ou nuvem"
+    ],
+    "it": [
+      "Attivazione a una mano tramite movimento e inclinazione: telefono orizzontale (±10°) o vicino al petto per coprire il sensore di luce",
+      "Feedback aptico nitido all'attivazione della bolla di cattura semitrasparente",
+      "Bolla flottante a scomparsa automatica allineata al centro schermo (o alla piega) per screenshot puliti al 100%",
+      "Timer di auto-scomparsa personalizzabile (es. 10 s o 15 s) per mantenere lo schermo ordinato",
+      "Salvataggio locale a piena risoluzione in Pictures/QuickShot con galleria integrata nell'app",
+      "Privacy 100% locale: API di accessibilità usata esclusivamente per screenshot nativi, senza raccolta dati né cloud"
+    ],
+    "ru": [
+      "Активация одной рукой по движению и наклону: телефон горизонтально (±10°) или к груди для закрытия датчика света",
+      "Чёткий тактильный отклик при появлении полупрозрачной пульсирующей кнопки захвата",
+      "Автоскрытие плавающей кнопки с выравниванием по центру экрана (или сгибу) для 100% чистых скриншотов",
+      "Настраиваемый таймер автоскрытия (например, 10 или 15 сек), чтобы экран оставался свободным",
+      "Локальное сохранение в полном исходном разрешении в Pictures/QuickShot со встроенной галереей",
+      "100% локальная приватность: Accessibility API используется только для системного скриншота без сбора данных и облака"
+    ],
+    "he": [
+      "הפעלה ביד אחת באמצעות תנועה והטיה — החזקה אופקית (±10°) או קירוב לחזה לכיסוי חיישן האור",
+      "משוב רטט חד ומדויק ברגע שהבועה הצפה השקופה מופעלת",
+      "בועה צפה שנעלמת אוטומטית ומיושרת למרכז המסך (או לקפל) לצילומי מסך נקיים ב-100%",
+      "טיימר הסתרה אוטומטית מותאם אישית (למשל 10 או 15 שניות) לשמירה על מסך פנוי",
+      "שמירה מקומית ברזולוציה מלאה ישירות לתיקיית Pictures/QuickShot עם ניהול גלריה באפליקציה",
+      "פרטיות מקומית של 100% — שימוש ב-Accessibility API אך ורק לצילום מסך מובנה ללא איסוף מידע או ענן"
+    ],
+    "ko": [
+      "한 손 동작 및 기울이기 활성화—휴대폰을 수평(±10°)으로 움직이거나 가슴 가까이 대어 조도 센서 감지",
+      "반투명 펄스 캡처 버튼이 활성화될 때 또렷한 햅틱 진동 피드백",
+      "화면 중앙(또는 폴더블 접힘선)에 정렬되고 촬영 시 자동 숨김되는 버튼으로 100% 깨끗한 캡처",
+      "화면을 깔끔하게 유지하는 맞춤형 자동 숨김 타이머(예: 10초 또는 15초)",
+      "Pictures/QuickShot 폴더에 원본 해상도 그대로 로컬 저장 및 앱 내 갤러리 관리",
+      "100% 로컬 개인정보 보호—Accessibility API는 기본 스크린샷 전용이며 데이터 수집·클라우드 업로드 없음"
+    ],
+    "ja": [
+      "片手のモーション＆傾き起動：端末を水平（±10°）に傾けるか胸元に近づけて照度センサーをカバー",
+      "半透明のパルス型キャプチャボタン起動時のクリアな触覚フィードバック",
+      "画面中央（または折りたたみ端末の折り目）に揃い、撮影時に自動非表示になる100％クリアなキャプチャ",
+      "画面をすっきり保つカスタマイズ可能な自動非表示タイマー（例：10秒・15秒）",
+      "Pictures/QuickShotへ元解像度のままローカル保存＆アプリ内ギャラリー管理",
+      "100％ローカルプライバシー：Accessibility APIは標準スクリーンショット専用でデータ収集・クラウド送信ゼロ"
+    ],
+    "zh": [
+      "单手动作与倾斜触发：将手机放至水平（±10°）或贴近胸口遮挡光线传感器",
+      "半透明脉冲截屏悬浮球激活时提供清脆的触觉反馈",
+      "与屏幕中心（或折叠屏折痕）对齐且截屏时自动隐藏的悬浮球，确保画面 100% 干净",
+      "可自定义自动隐藏计时器（如 10 秒或 15 秒），让屏幕保持清爽不遮挡",
+      "以完整原始分辨率直接本地保存至 Pictures/QuickShot，并支持应用内相册管理",
+      "100% 本地隐私：无障碍 API 仅用于触发原生截屏，零数据收集、零云端上传"
     ]
   },
   "instructions": {
@@ -65,6 +345,226 @@
       {
         "title": "View & Manage Captures Locally in Pictures/QuickShot",
         "details": "Open the built-in gallery view in QuickShot (or your phone's Gallery app under Pictures/QuickShot) to review, share, or delete your locally stored screenshots anytime."
+      }
+    ],
+    "es": [
+      {
+        "title": "Instala y activa los permisos necesarios",
+        "details": "Descarga QuickShot: Screen Capture App desde Google Play y ábrela. Sigue los pasos para activar Superposición (mostrar sobre otras apps) y el Servicio de Accesibilidad de Android, usado exclusivamente para ejecutar la captura nativa del sistema."
+      },
+      {
+        "title": "Elige tu método de activación preferido",
+        "details": "Selecciona uno o varios activadores: gestos de movimiento e inclinación (inclinar horizontalmente o acercar el dispositivo al pecho) para mostrar el botón flotante móvil."
+      },
+      {
+        "title": "Personaliza el temporizador de autoocultado",
+        "details": "Configura un temporizador de autoocultado (p. ej., 10 o 15 segundos) para el botón flotante y mantén la pantalla despejada."
+      },
+      {
+        "title": "Captura pantallas limpias sin esfuerzo",
+        "details": "Dispara una captura sobre cualquier aplicación—QuickShot oculta automáticamente su superposición justo antes de capturar para que cada imagen salga limpia y en resolución original."
+      },
+      {
+        "title": "Consulta y gestiona tus capturas localmente en Pictures/QuickShot",
+        "details": "Abre la galería integrada en QuickShot (o la app Galería en Pictures/QuickShot) para ver, compartir o eliminar tus capturas guardadas localmente en cualquier momento."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Installez et activez les autorisations requises",
+        "details": "Téléchargez QuickShot: Screen Capture App sur Google Play et ouvrez l'app. Activez la superposition (afficher sur d'autres applications) et le service d'accessibilité Android, utilisé uniquement pour déclencher la capture native du système."
+      },
+      {
+        "title": "Choisissez votre déclencheur préféré",
+        "details": "Sélectionnez un ou plusieurs gestes de mouvement et d'inclinaison (incliner à l'horizontale ou rapprocher de la poitrine) pour activer le bouton d'action flottant."
+      },
+      {
+        "title": "Personnalisez la minuterie d'auto-masquage",
+        "details": "Définissez un délai d'auto-masquage (ex. 10 ou 15 secondes) pour que le déclencheur flottant laisse votre écran libre."
+      },
+      {
+        "title": "Capturez des écrans impeccables sans effort",
+        "details": "Lancez une capture depuis n'importe quelle application—QuickShot masque automatiquement son bouton juste avant la prise pour un résultat net en résolution d'origine."
+      },
+      {
+        "title": "Consultez et gérez vos captures dans Pictures/QuickShot",
+        "details": "Ouvrez la galerie intégrée dans QuickShot (ou votre application Galerie dans Pictures/QuickShot) pour afficher, partager ou supprimer vos captures locales à tout moment."
+      }
+    ],
+    "de": [
+      {
+        "title": "Installieren & erforderliche Berechtigungen aktivieren",
+        "details": "Laden Sie QuickShot: Screen Capture App bei Google Play herunter und öffnen Sie die App. Aktivieren Sie gemäß den Hinweisen die Overlay-Berechtigung und den Android-Bedienungshilfen-Dienst—ausschließlich für die native Screenshot-Funktion."
+      },
+      {
+        "title": "Bevorzugten Auslöser wählen",
+        "details": "Wählen Sie eine oder mehrere Methoden: Bewegungs- und Neigegesten (waagerecht halten oder an die Brust ziehen), um den beweglichen schwebenden Auslöser zu aktivieren."
+      },
+      {
+        "title": "Auto-Hide-Timer anpassen",
+        "details": "Legen Sie einen Auto-Hide-Timer (z. B. 10 oder 15 Sekunden) fest, damit Ihr Bildschirm stets übersichtlich bleibt."
+      },
+      {
+        "title": "Mühelos saubere Screenshots aufnehmen",
+        "details": "Lösen Sie über jeder beliebigen App aus—QuickShot blendet sein Overlay unmittelbar vor der Aufnahme aus, sodass jeder Screenshot gestochen scharf in Originalauflösung gespeichert wird."
+      },
+      {
+        "title": "Aufnahmen lokal in Pictures/QuickShot verwalten",
+        "details": "Öffnen Sie die integrierte Galerie in QuickShot (oder Ihre Galerie-App unter Pictures/QuickShot), um Ihre lokal gespeicherten Screenshots jederzeit anzusehen, zu teilen oder zu löschen."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Instale e ative as permissões necessárias",
+        "details": "Baixe o QuickShot: Screen Capture App no Google Play e abra o app. Siga as instruções para ativar Sobreposição (exibir sobre outros apps) e o Serviço de Acessibilidade do Android—usado estritamente para disparar a captura nativa."
+      },
+      {
+        "title": "Escolha seu gatilho de captura preferido",
+        "details": "Selecione um ou mais métodos: gestos de movimento e inclinação (inclinar horizontalmente ou aproximar o aparelho do peito) para ativar o botão flutuante móvel."
+      },
+      {
+        "title": "Personalize o temporizador de ocultação automática",
+        "details": "Defina um tempo de ocultação automática (ex.: 10 ou 15 segundos) para manter sua tela livre de distrações."
+      },
+      {
+        "title": "Capture telas limpas sem esforço",
+        "details": "Dispare a captura em qualquer app—o QuickShot oculta automaticamente o botão instantes antes do clique para salvar imagens nítidas em resolução original."
+      },
+      {
+        "title": "Veja e gerencie capturas localmente em Pictures/QuickShot",
+        "details": "Abra a galeria integrada do QuickShot (ou o app Galeria em Pictures/QuickShot) para revisar, compartilhar ou excluir seus prints locais a qualquer momento."
+      }
+    ],
+    "it": [
+      {
+        "title": "Installa e abilita i permessi necessari",
+        "details": "Scarica QuickShot: Screen Capture App da Google Play e apri l'app. Segui le istruzioni per abilitare la sovrapposizione (mostra sopra altre app) e il Servizio di Accessibilità Android, usato solo per lo screenshot nativo di sistema."
+      },
+      {
+        "title": "Scegli il metodo di attivazione preferito",
+        "details": "Seleziona uno o più gesti di movimento e inclinazione (inclinare orizzontalmente o avvicinare il telefono al petto) per attivare il pulsante flottante spostabile."
+      },
+      {
+        "title": "Personalizza il timer di auto-scomparsa",
+        "details": "Imposta un timer di auto-scomparsa (es. 10 o 15 secondi) per mantenere lo schermo libero."
+      },
+      {
+        "title": "Cattura screenshot puliti senza sforzo",
+        "details": "Avvia la cattura su qualsiasi app—QuickShot nasconde automaticamente il pulsante un istante prima dello scatto per ottenere immagini nitide a piena risoluzione originale."
+      },
+      {
+        "title": "Visualizza e gestisci gli scatti in Pictures/QuickShot",
+        "details": "Apri la galleria integrata in QuickShot (o la Galleria del telefono in Pictures/QuickShot) per rivedere, condividere o eliminare gli screenshot locali quando vuoi."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Установите приложение и выдайте необходимые разрешения",
+        "details": "Скачайте QuickShot: Screen Capture App в Google Play и откройте его. Следуйте подсказкам, чтобы включить отображение поверх других приложений и службу специальных возможностей Android — она используется строго для системного скриншота."
+      },
+      {
+        "title": "Выберите удобный способ активации",
+        "details": "Выберите один или несколько жестов движения и наклона (горизонтальный наклон или поднесение телефона к груди) для вызова плавающей кнопки."
+      },
+      {
+        "title": "Настройте таймер автоскрытия",
+        "details": "Установите таймер автоматического скрытия (например, 10 или 15 секунд) для плавающей кнопки, чтобы экран оставался чистым."
+      },
+      {
+        "title": "Делайте чистые скриншоты без усилий",
+        "details": "Активируйте захват поверх любого приложения — QuickShot автоматически скроет кнопку прямо перед снимком, сохраняя чёткое изображение в исходном разрешении."
+      },
+      {
+        "title": "Просматривайте и управляйте снимками локально в Pictures/QuickShot",
+        "details": "Откройте встроенную галерею QuickShot (или системную Галерею в папке Pictures/QuickShot), чтобы просматривать, отправлять или удалять локальные скриншоты в любой момент."
+      }
+    ],
+    "he": [
+      {
+        "title": "התקינו ואשרו את ההרשאות הנדרשות",
+        "details": "הורידו את QuickShot: Screen Capture App מ-Google Play ופתחו את האפליקציה. עקבו אחר ההנחיות כדי לאשר תצוגה מעל אפליקציות אחרות ושירות נגישות של אנדרואיד — המשמש אך ורק להפעלת צילום המסך המובנה."
+      },
+      {
+        "title": "בחרו את שיטת ההפעלה המועדפת",
+        "details": "בחרו שיטת הפעלה אחת או יותר: מחוות תנועה והטיה (הטיה אופקית או קירוב המכשיר לחזה) להצגת כפתור הצילום הצף."
+      },
+      {
+        "title": "התאימו את טיימר ההסתרה האוטומטית",
+        "details": "הגדירו טיימר הסתרה אוטומטית (למשל 10 או 15 שניות) עבור הכפתור הצף כדי שהמסך יישאר נקי."
+      },
+      {
+        "title": "צלמו מסכים נקיים בקלות",
+        "details": "הפעילו צילום מעל כל אפליקציה — QuickShot מסתירה אוטומטית את הכפתור רגע לפני הצילום כך שכל תמונה נשמרת נקייה, חדה וברזולוציה המקורית."
+      },
+      {
+        "title": "צפו ונהלו צילומים מקומית בתיקיית Pictures/QuickShot",
+        "details": "פתחו את הגלריה המובנית ב-QuickShot (או את אפליקציית הגלריה תחת Pictures/QuickShot) כדי לצפות, לשתף או למחוק את צילומי המסך המקומיים בכל עת."
+      }
+    ],
+    "ko": [
+      {
+        "title": "설치 및 필수 권한 허용",
+        "details": "Google Play에서 QuickShot: Screen Capture App을 다운로드해 실행하세요. 안내에 따라 다른 앱 위에 표시(오버레이)와 Android 접근성 서비스를 허용합니다(기본 하드웨어 스크린샷 실행에만 사용)."
+      },
+      {
+        "title": "원하는 캡처 트리거 선택",
+        "details": "이동 가능한 플로팅 버튼을 활성화할 모션 및 기울이기 제스처(수평 기울이기 또는 가슴 쪽으로 당기기)를 하나 이상 선택합니다."
+      },
+      {
+        "title": "자동 숨김 타이머 설정",
+        "details": "화면이 복잡해지지 않도록 플로팅 버튼의 자동 숨김 시간(예: 10초 또는 15초)을 설정하세요."
+      },
+      {
+        "title": "깨끗한 스크린샷을 간편하게 촬영",
+        "details": "어떤 앱 위에서든 캡처를 실행하면 QuickShot이 촬영 직전 오버레이를 자동으로 숨겨 원본 해상도의 깨끗한 스크린샷을 저장합니다."
+      },
+      {
+        "title": "Pictures/QuickShot에서 로컬 관리",
+        "details": "QuickShot 내장 갤러리 또는 기기 갤러리의 Pictures/QuickShot 폴더에서 로컬에 저장된 스크린샷을 언제든 확인·공유·삭제할 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "インストールと必要な権限の有効化",
+        "details": "Google PlayからQuickShot: Screen Capture Appをダウンロードして開きます。案内に従い、他のアプリの上に重ねて表示（オーバーレイ）とAndroidユーザー補助サービス（標準スクリーンショット実行専用）を有効にしてください。"
+      },
+      {
+        "title": "お好みの起動トリガーを選択",
+        "details": "移動可能なフローティングボタンを起動するためのモーション＆傾きジェスチャー（水平に傾ける、または胸元へ近づける）を1つ以上選択します。"
+      },
+      {
+        "title": "自動非表示タイマーを設定",
+        "details": "画面をすっきり保つために、フローティングボタンの自動非表示タイマー（例：10秒または15秒）を設定します。"
+      },
+      {
+        "title": "クリアなスクリーンショットを手軽に撮影",
+        "details": "どのアプリ上でも撮影を実行すると、QuickShotが直前にオーバーレイを自動非表示にし、元の解像度のまま鮮明に保存します。"
+      },
+      {
+        "title": "Pictures/QuickShotでローカル管理",
+        "details": "QuickShot内蔵ギャラリーまたは端末のギャラリーアプリ（Pictures/QuickShot）から、保存した画像をいつでも確認・共有・削除できます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "安装并开启所需权限",
+        "details": "从 Google Play 下载并打开 QuickShot: Screen Capture App。按指引开启悬浮窗权限（显示在其他应用上层）和 Android 无障碍服务——仅用于触发系统自带的截屏操作。"
+      },
+      {
+        "title": "选择您偏好的截屏触发方式",
+        "details": "选择一种或多种触发方式：通过动作与倾斜手势（水平放置或将手机贴近胸口）激活可移动的悬浮操作按钮。"
+      },
+      {
+        "title": "自定义自动隐藏计时器",
+        "details": "为悬浮按钮设置自动隐藏计时器（例如 10 秒或 15 秒），保持屏幕整洁无干扰。"
+      },
+      {
+        "title": "轻松截取干净清晰的画面",
+        "details": "在任意应用上触发截屏，QuickShot 会在截取前自动隐藏悬浮层，使每张截图都干净锐利并以完整原始分辨率保存。"
+      },
+      {
+        "title": "在 Pictures/QuickShot 中本地查看与管理",
+        "details": "随时打开 QuickShot 内置相册（或手机相册中的 Pictures/QuickShot 文件夹）查看、分享或删除本地保存的截图。"
       }
     ]
   }
