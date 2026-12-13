@@ -9,10 +9,30 @@
   "instructionalVideoUrl": "https://youtube.com/shorts/2XPLE25deJg",
   "featured": true,
   "tagline": {
-    "en": "Stop guessing—weigh the top AI facts for and against any everyday question and see the live odds in seconds."
+    "en": "Stop guessing—weigh the top AI facts for and against any everyday question and see the live odds in seconds.",
+    "es": "Deja de adivinar: sopesa los principales hechos de IA a favor y en contra de cualquier pregunta cotidiana y ve las probabilidades en segundos.",
+    "fr": "Ne devinez plus : pesez les principaux faits IA pour et contre toute question du quotidien et voyez les probabilités en quelques secondes.",
+    "de": "Schluss mit Raten: Wägen Sie die wichtigsten KI-Fakten für und gegen jede Alltagsfrage ab und sehen Sie die Live-Chancen in Sekunden.",
+    "pt": "Pare de adivinhar: pese os principais fatos de IA a favor e contra qualquer dúvida do dia a dia e veja as chances ao vivo em segundos.",
+    "it": "Smetti di tirare a indovinare: pesa i migliori fatti IA a favore e contro qualsiasi domanda quotidiana e scopri le probabilità in pochi secondi.",
+    "ru": "Хватит гадать — взвесьте главные ИИ-факты «за» и «против» по любому жизненному вопросу и узнайте реальные шансы за секунды.",
+    "he": "תפסיקו לנחש — שקלו את עובדות ה-AI המרכזיות בעד ונגד כל שאלה יומיומית וראו את הסיכויים בזמן אמת תוך שניות.",
+    "ko": "추측은 그만—일상의 모든 질문에 대한 핵심 AI 찬반 사실을 비교하고 실시간 확률을 몇 초 만에 확인하세요.",
+    "ja": "勘に頼るのは終わり。日常のあらゆる疑問についてAIの賛否ファクトを比較し、リアルタイムの確率を数秒で確認できます。",
+    "zh": "告别盲目猜测——权衡任意日常问题的核心 AI 正反事实，几秒内查看实时概率。"
   },
   "description": {
-    "en": "Not sure what the real chances are? Stop guessing and check the facts first. Probbl (\"The Scales of Facts\") is a simple AI decision maker, pros and cons helper, and probability calculator for everyday life. Type any question, event, or choice—and see the real facts for and against it in seconds.\n\nUse Probbl to check real-world questions across Jobs & Careers (\"Will AI replace graphic designers in 5 years?\" / \"Will remote tech jobs grow in 2027?\"), Money & Big Purchases (\"Will mortgage rates drop this year?\" / \"Will EV prices fall next year?\"), News, Tech & Sports (\"Will [Team] win the title?\" / \"Will this tech trend take off?\"), and Everyday Fact-Checking (\"How likely is this headline or prediction to be true?\"). Enjoy unlimited calculations 100% free for 90 days after installation—no credit card or subscription needed.\n\nDisclaimer: Probbl uses generative AI and probability estimates based on reliable sources of statistics, political situations, economic data, and research to provide everyday informational and decision-making assistance. The results are estimates, not guarantees, and are not intended to provide financial, medical, legal, or professional advice."
+    "en": "Not sure what the real chances are? Stop guessing and check the facts first. Probbl ('The Scales of Facts') is a simple AI decision maker, pros and cons helper, and probability calculator for everyday life. Type any question, event, or choice—and see the real facts for and against it in seconds.\n\nUse Probbl to check real-world questions across Jobs & Careers ('Will AI replace graphic designers in 5 years?' / 'Will remote tech jobs grow in 2027?'), Money & Big Purchases ('Will mortgage rates drop this year?' / 'Will EV prices fall next year?'), News, Tech & Sports ('Will [Team] win the title?' / 'Will this tech trend take off?'), and Everyday Fact-Checking ('How likely is this headline or prediction to be true?'). Enjoy unlimited calculations 100% free for 90 days after installation—no credit card or subscription needed.\n\nDisclaimer: Probbl uses generative AI and probability estimates based on reliable sources of statistics, political situations, economic data, and research to provide everyday informational and decision-making assistance. The results are estimates, not guarantees, and are not intended to provide financial, medical, legal, or professional advice.",
+    "es": "¿No sabes cuáles son las probabilidades reales? Deja de adivinar y comprueba primero los hechos. Probbl ('La Balanza de los Hechos') es un asistente de decisiones con IA, comparador de pros y contras y calculador de probabilidades para la vida diaria. Escribe cualquier pregunta, evento o decisión y consulta los hechos a favor y en contra en segundos.\n\nUsa Probbl para preguntas reales sobre Empleo y Carrera ('¿La IA reemplazará a los diseñadores gráficos en 5 años?' / '¿Crecerán los empleos tecnológicos remotos en 2027?'), Dinero y Grandes Compras ('¿Bajarán las hipotecas este año?' / '¿Bajarán los precios de los autos eléctricos el próximo año?'), Noticias, Tecnología y Deportes, y Verificación Cotidiana. Disfruta de cálculos ilimitados 100% gratis durante 90 días tras la instalación, sin tarjeta ni suscripción.\n\nAviso: Probbl utiliza IA generativa y estimaciones de probabilidad basadas en fuentes confiables de estadísticas, contexto político, datos económicos e investigación para ofrecer ayuda informativa y de decisión cotidiana. Los resultados son estimaciones, no garantías, y no constituyen asesoramiento financiero, médico, legal ni profesional.",
+    "fr": "Vous hésitez sur les chances réelles ? Arrêtez de deviner et vérifiez d'abord les faits. Probbl ('La Balance des Faits') est un outil simple d'aide à la décision par IA, d'analyse pour/contre et de calcul de probabilités au quotidien. Saisissez n'importe quelle question, événement ou choix et voyez les faits pour et contre en quelques secondes.\n\nUtilisez Probbl pour vos questions sur l'Emploi et la Carrière ('L'IA remplacera-t-elle les graphistes d'ici 5 ans ?' / 'Les postes tech à distance vont-ils croître en 2027 ?'), l'Argent et les Grands Achats ('Les taux immobiliers vont-ils baisser cette année ?' / 'Le prix des véhicules électriques va-t-il reculer l'an prochain ?'), l'Actualité, la Tech, le Sport et la vérification d'infos. Profitez de calculs illimités 100 % gratuits pendant 90 jours après l'installation, sans carte bancaire ni abonnement.\n\nAvertissement : Probbl utilise l'IA générative et des estimations de probabilité basées sur des sources fiables de statistiques, contextes politiques, données économiques et recherches pour une aide informative au quotidien. Les résultats sont des estimations, pas des garanties, et ne constituent pas un conseil financier, médical, juridique ou professionnel.",
+    "de": "Unsicher, wie die echten Chancen stehen? Raten Sie nicht länger und prüfen Sie zuerst die Fakten. Probbl ('Die Waage der Fakten') ist ein einfacher KI-Entscheidungshelfer, Pro-und-Kontra-Assistent und Wahrscheinlichkeitsrechner für den Alltag. Geben Sie eine Frage, ein Ereignis oder eine Wahl ein und sehen Sie die Fakten dafür und dagegen in Sekunden.\n\nNutzen Sie Probbl für Fragen zu Job & Karriere ('Ersetzt KI Grafikdesigner in 5 Jahren?' / 'Wachsen Remote-Tech-Jobs 2027?'), Geld & großen Anschaffungen ('Sinken Bauzinsen dieses Jahr?' / 'Fallen E-Auto-Preise nächstes Jahr?'), Nachrichten, Tech & Sport sowie Faktenchecks im Alltag. Genießen Sie 90 Tage nach Installation unbegrenzte Berechnungen 100 % kostenlos—ohne Kreditkarte oder Abo.\n\nHinweis: Probbl nutzt generative KI und Wahrscheinlichkeitsschätzungen auf Basis verlässlicher Quellen aus Statistik, politischer Lage, Wirtschaftsdaten und Forschung als alltägliche Informations- und Entscheidungshilfe. Ergebnisse sind Schätzungen, keine Garantien, und ersetzen keine Finanz-, Medizin-, Rechts- oder Fachberatung.",
+    "pt": "Não sabe quais são as chances reais? Pare de adivinhar e confira os fatos primeiro. O Probbl ('A Balança dos Fatos') é um auxiliar simples de decisões com IA, prós e contras e calculador de probabilidades para o dia a dia. Digite qualquer pergunta, evento ou escolha e veja os fatos a favor e contra em segundos.\n\nUse o Probbl para perguntas reais sobre Carreira e Emprego ('A IA substituirá designers gráficos em 5 anos?' / 'As vagas remotas de tecnologia crescerão em 2027?'), Dinheiro e Grandes Compras ('Os juros imobiliários vão cair este ano?' / 'Os preços de carros elétricos vão cair no próximo ano?'), Notícias, Tecnologia, Esportes e checagem de manchetes. Aproveite cálculos ilimitados 100% grátis por 90 dias após a instalação—sem cartão de crédito ou assinatura.\n\nAviso: O Probbl utiliza IA generativa e estimativas de probabilidade baseadas em fontes confiáveis de estatísticas, cenários políticos, dados econômicos e pesquisas para oferecer apoio informativo e de decisão no dia a dia. Os resultados são estimativas, não garantias, e não constituem aconselhamento financeiro, médico, jurídico ou profissional.",
+    "it": "Non sei sicuro di quali siano le vere probabilità? Smetti di tirare a indovinare e verifica prima i fatti. Probbl ('La Bilancia dei Fatti') è un semplice assistente decisionale IA, strumento di pro e contro e calcolatore di probabilità per la vita di tutti i giorni. Scrivi qualsiasi domanda, evento o scelta e guarda i fatti a favore e contro in pochi secondi.\n\nUsa Probbl per domande su Lavoro e Carriera ('L'IA sostituirà i graphic designer in 5 anni?' / 'Cresceranno i lavori tech da remoto nel 2027?'), Denaro e Grandi Acquisti ('I tassi dei mutui scenderanno quest'anno?' / 'I prezzi delle auto elettriche caleranno l'anno prossimo?'), Notizie, Tech, Sport e fact-checking quotidiano. Goditi calcoli illimitati 100% gratis per 90 giorni dall'installazione, senza carta di credito né abbonamento.\n\nAvvertenza: Probbl utilizza IA generativa e stime probabilistiche basate su fonti affidabili di statistiche, scenari politici, dati economici e ricerche per offrire un supporto informativo quotidiano. I risultati sono stime, non garanzie, e non costituiscono consulenza finanziaria, medica, legale o professionale.",
+    "ru": "Не уверены в реальных шансах? Перестаньте гадать и проверьте факты. Probbl («Весы фактов») — простой ИИ-помощник для принятия решений, сравнения «за» и «против» и расчёта вероятностей в повседневной жизни. Введите любой вопрос, событие или выбор — и за секунды увидите реальные аргументы за и против.\n\nИспользуйте Probbl для вопросов о карьере («Заменит ли ИИ графических дизайнеров через 5 лет?» / «Вырастет ли удалённая работа в IT в 2027 году?»), финансах и крупных покупках («Снизятся ли ставки по ипотеке в этом году?» / «Подешевеют ли электромобили в следующем году?»), новостях, технологиях, спорте и проверке заголовков. Пользуйтесь безлимитными расчётами 100% бесплатно 90 дней после установки — без банковской карты и подписки.\n\nОтказ от ответственности: Probbl использует генеративный ИИ и вероятностные оценки на основе надёжных источников статистики, политической обстановки, экономических данных и исследований для повседневной информационной поддержки и принятия решений. Результаты являются оценками, а не гарантиями, и не предназначены для предоставления финансовой, медицинской, юридической или профессиональной консультации.",
+    "he": "לא בטוחים מה הסיכויים האמיתיים? תפסיקו לנחש ובדקו קודם את העובדות. Probbl ('מאזני העובדות') היא אפליקציית AI פשוטה לקבלת החלטות, שקילת בעד ונגד וחישוב הסתברויות לחיי היומיום. הקלידו כל שאלה, אירוע או בחירה — וראו את העובדות בעד ונגד בתוך שניות.\n\nהשתמשו ב-Probbl לשאלות מהחיים האמיתיים בנושאי עבודה וקריירה ('האם AI תחליף מעצבים גרפיים בתוך 5 שנים?' / 'האם משרות הייטק מרחוק יצמחו ב-2027?'), כסף ורכישות גדולות ('האם ריביות המשכנתא יירדו השנה?' / 'האם מחירי הרכב החשמלי יירדו בשנה הבאה?'), חדשות, טכנולוגיה וספורט, ובדיקת עובדות יומיומית. תהנו מחישובים ללא הגבלה 100% בחינם ל-90 ימים מההתקנה — ללא כרטיס אשראי וללא מנוי.\n\nהבהרה: Probbl משתמשת בבינה מלאכותית יוצרת ובהערכות הסתברות המבוססות על מקורות אמינים של סטטיסטיקה, מצבים פוליטיים, נתונים כלכליים ומחקרים לצורך מידע וסיוע בקבלת החלטות יומיומיות. התוצאות הן הערכות בלבד ואינן הבטחה, ואינן מיועדות לספק ייעוץ פיננסי, רפואי, משפטי או מקצועי.",
+    "ko": "실제 가능성이 궁금하신가요? 추측 대신 먼저 사실을 확인해 보세요. Probbl('사실의 저울')은 일상을 위한 간편한 AI 의사결정 도우미, 장단점 분석기, 확률 계산기입니다. 어떤 질문, 사건, 선택이든 입력하면 몇 초 만에 찬반 핵심 사실을 확인할 수 있습니다.\n\n직업·커리어('AI가 5년 안에 그래픽 디자이너를 대체할까?' / '2027년에 원격 IT 일자리가 늘어날까?'), 금융·큰 지출('올해 주택담보대출 금리가 내릴까?' / '내년에 전기차 가격이 떨어질까?'), 뉴스·기술·스포츠, 일상 팩트체크에 활용해 보세요. 설치 후 90일간 신용카드나 구독 없이 100% 무료로 무제한 계산할 수 있습니다.\n\n면책 조항: Probbl은 신뢰할 수 있는 통계, 정치 상황, 경제 데이터 및 연구 자료를 바탕으로 생성형 AI와 확률 추정치를 사용하여 일상적인 정보 및 의사결정 보조를 제공합니다. 결과는 보장이 아닌 추정치이며 재무, 의료, 법률 또는 전문 자문을 제공하기 위한 것이 아닙니다.",
+    "ja": "本当の確率が気になりませんか？勘で決める前にまず事実を確認しましょう。Probbl（「事実の天秤」）は、日常のためのシンプルなAI意思決定ツール・賛否比較・確率計算アプリです。質問・出来事・選択を入力するだけで、賛成と反対の事実を数秒で確認できます。\n\n仕事・キャリア（「AIは5年以内にグラフィックデザイナーに取って代わるか？」「2027年にリモートIT求人は増えるか？」）、お金・大きな買い物（「今年住宅ローン金利は下がるか？」「来年EV価格は下がるか？」）、ニュース・テック・スポーツ、日常のファクトチェックに活用できます。インストール後90日間はクレジットカードや定期購入不要で無制限・100％無料です。\n\n免責事項：Probblは、信頼できる統計、政治情勢、経済データ、研究資料に基づく生成AIと確率推定を用いて、日常的な情報提供と意思決定支援を行います。結果は保証ではなく推定値であり、金融・医療・法律その他専門的助言を提供するものではありません。",
+    "zh": "不确定真正的胜算有多大？别再靠猜，先看事实。Probbl（「事实天平」）是一款面向日常生活的简洁 AI 决策助手、利弊分析工具与概率计算器。输入任何问题、事件或选择，几秒内即可看到支持与反对的真实依据。\n\n用 Probbl 评估职场与职业发展（「AI 会在 5 年内取代平面设计师吗？」/「2027 年远程科技岗位会增长吗？」）、理财与大额消费（「今年房贷利率会下降吗？」/「明年电动车价格会下跌吗？」）、新闻科技与体育以及日常事实核查。安装后 90 天内 100% 免费无限次测算，无需信用卡或订阅。\n\n免责声明：Probbl 基于可靠的统计数据、政治局势、经济数据与研究资料，利用生成式 AI 和概率估算提供日常信息参考与决策辅助。结果仅为估算而非保证，不构成金融、医疗、法律或专业建议。"
   },
   "problemsSolved": {
     "en": [
@@ -26,22 +46,282 @@
       },
       {
         "problem": "Wondering how your odds would shift if one key assumption changes or if you include personal factors.",
-        "solution": "Interactive \"What If\" checkboxes let you exclude any AI-fetched fact and include up to three personal factors—watching the odds update live."
+        "solution": "Interactive 'What If' checkboxes let you exclude any AI-fetched fact and include up to three personal factors—watching the odds update live."
       },
       {
         "problem": "Decision and AI apps that require immediate subscriptions, force account sign-ups, or store your queries in the cloud.",
         "solution": "100% free for 90 days after installation with no credit card, no login, and no personal profile—your last 10 searches stay privately on your phone across 11 supported languages."
+      }
+    ],
+    "es": [
+      {
+        "problem": "Tomar decisiones de carrera, dinero o grandes compras (tendencias laborales, hipotecas o coches eléctricos) basándote solo en corazonadas.",
+        "solution": "Genera los 10 principales hechos de IA a favor y en contra lado a lado y los convierte en un porcentaje claro y puntuación de probabilidades sin matemáticas."
+      },
+      {
+        "problem": "Dejarte llevar por titulares parciales, exageraciones o predicciones sesgadas en noticias, tecnología y deportes.",
+        "solution": "Te ayuda a verificar cualquier titular o predicción con claridad y comparar varios motores de IA para ver otro punto de vista."
+      },
+      {
+        "problem": "Preguntarte cómo cambiarían las probabilidades si cambia un supuesto clave o si añades factores personales.",
+        "solution": "Las casillas interactivas '¿Qué pasaría si...?' te permiten excluir cualquier hecho obtenido por la IA e incluir hasta tres factores personales viendo actualizarse las probabilidades en vivo."
+      },
+      {
+        "problem": "Apps de IA y decisiones que exigen suscripciones inmediatas, registros obligatorios o guardan tus consultas en la nube.",
+        "solution": "100% gratis durante 90 días tras instalar, sin tarjeta, sin inicio de sesión ni perfil: tus últimas 10 búsquedas permanecen en privado en tu teléfono en 11 idiomas."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Prendre des décisions de carrière, d'argent ou de grands achats (marché de l'emploi, taux, véhicules électriques) au simple feeling.",
+        "solution": "Génère les 10 meilleurs faits IA pour et contre côte à côte et les transforme en un pourcentage clair et un score de cotes—sans calcul."
+      },
+      {
+        "problem": "Se laisser tromper par des titres partiaux, du battage médiatique ou des prédictions biaisées dans l'actu, la tech ou le sport.",
+        "solution": "Permet de vérifier clairement n'importe quel titre ou pronostic et de comparer plusieurs moteurs d'IA pour obtenir un autre angle."
+      },
+      {
+        "problem": "Se demander comment évolueraient les chances si une hypothèse clé changeait ou en intégrant des éléments personnels.",
+        "solution": "Des cases interactives 'Et si...' permettent d'exclure tout fait généré par l'IA et d'ajouter jusqu'à trois facteurs personnels, avec mise à jour des chances en direct."
+      },
+      {
+        "problem": "Applications IA imposant un abonnement immédiat, un compte obligatoire ou stockant vos questions dans le cloud.",
+        "solution": "100 % gratuit pendant 90 jours après installation sans carte bancaire, sans connexion ni profil : vos 10 dernières recherches restent en privé sur votre téléphone dans 11 langues."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Karriere-, Geld- oder große Kaufentscheidungen (Jobtrends, Zinsen, E-Auto-Preise) rein nach Bauchgefühl zu treffen.",
+        "solution": "Erstellt die Top 10 KI-Fakten dafür und dagegen nebeneinander und fasst sie ohne Rechenaufwand zu einer klaren Prozent- und Quoten-Einschätzung zusammen."
+      },
+      {
+        "problem": "Von einseitigen Schlagzeilen, Hype oder voreingenommenen Prognosen in Nachrichten, Tech und Sport in die Irre geführt zu werden.",
+        "solution": "Hilft beim schnellen Faktencheck jeder Schlagzeile oder Prognose und vergleicht mehrere KI-Engines für eine zweite Perspektive."
+      },
+      {
+        "problem": "Sich zu fragen, wie sich die Chancen ändern, wenn eine Annahme wegfällt oder persönliche Faktoren hinzukommen.",
+        "solution": "Interaktive 'Was-wäre-wenn'-Checkboxen erlauben es, jeden KI-Fakt auszuschließen und bis zu drei persönliche Faktoren einzubinden—mit Live-Neuberechnung."
+      },
+      {
+        "problem": "KI-Apps, die sofort ein Abo verlangen, eine Anmeldung erzwingen oder Ihre Fragen in der Cloud speichern.",
+        "solution": "90 Tage nach Installation 100 % kostenlos ohne Kreditkarte, Login oder Profil—Ihre letzten 10 Abfragen bleiben privat auf Ihrem Smartphone in 11 Sprachen."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Tomar decisões de carreira, dinheiro ou grandes compras (tendências de emprego, juros ou carros elétricos) apenas por intuição.",
+        "solution": "Gera os 10 principais fatos de IA a favor e contra lado a lado e os transforma em uma porcentagem clara e placar de chances—sem precisar fazer contas."
+      },
+      {
+        "problem": "Ser enganado por manchetes parciais, exageros ou previsões enviesadas em notícias, tecnologia e esportes.",
+        "solution": "Ajuda a checar qualquer manchete ou previsão com clareza e comparar múltiplos motores de IA para ver outro ponto de vista."
+      },
+      {
+        "problem": "Querer saber como as chances mudariam se uma premissa mudasse ou incluindo fatores pessoais.",
+        "solution": "Caixas interativas 'E se' permitem excluir qualquer fato trazido pela IA e incluir até três fatores pessoais, acompanhando as chances atualizarem ao vivo."
+      },
+      {
+        "problem": "Apps de IA e decisão que exigem assinatura imediata, cadastro obrigatório ou armazenam suas consultas na nuvem.",
+        "solution": "100% grátis por 90 dias após instalar, sem cartão, sem login e sem perfil—suas últimas 10 buscas ficam privadamente no seu celular em 11 idiomas."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Prendere decisioni su carriera, denaro o grandi acquisti (lavoro, mutui, auto elettriche) basandosi solo sull'istinto.",
+        "solution": "Genera i 10 migliori fatti IA a favore e contro affiancati e li trasforma in una percentuale chiara e un punteggio di probabilità senza calcoli."
+      },
+      {
+        "problem": "Lasciarsi fuorviare da titoli di parte, clamore o previsioni sbilanciate in notizie, tecnologia e sport.",
+        "solution": "Ti aiuta a verificare ogni titolo o previsione con chiarezza e a confrontare più motori IA per un secondo punto di vista."
+      },
+      {
+        "problem": "Chiedersi come cambierebbero le probabilità eliminando un'ipotesi chiave o includendo fattori personali.",
+        "solution": "Le caselle interattive 'E se...' ti permettono di escludere qualsiasi fatto generato dall'IA e aggiungere fino a tre fattori personali, vedendo le probabilità aggiornarsi in diretta."
+      },
+      {
+        "problem": "App IA che richiedono abbonamenti immediati, account obbligatori o salvano le ricerche sul cloud.",
+        "solution": "100% gratis per 90 giorni dall'installazione senza carta di credito, login o profilo—le ultime 10 ricerche restano in privato sul telefono in 11 lingue."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Принимать решения о карьере, финансах или крупных покупках (рынок труда, ипотека, электромобили) исключительно по интуиции.",
+        "solution": "Формирует топ-10 ИИ-фактов «за» и «против» рядом и переводит их в понятный процент вероятности и оценку шансов — без сложной математики."
+      },
+      {
+        "problem": "Попадаться на однобокие заголовки, хайп и предвзятые прогнозы в новостях, технологиях и спорте.",
+        "solution": "Помогает объективно проверить любой заголовок или прогноз и сравнить несколько ИИ-движков для альтернативного взгляда."
+      },
+      {
+        "problem": "Не понимать, как изменятся шансы при изменении одного аргумента или добавлении личных факторов.",
+        "solution": "Интерактивные флажки «А что если» позволяют исключить любой факт от ИИ и добавить до трёх личных факторов, наблюдая обновление вероятности в реальном времени."
+      },
+      {
+        "problem": "ИИ-приложения, требующие сразу оформить подписку, зарегистрироваться или хранить ваши запросы в облаке.",
+        "solution": "100% бесплатно 90 дней после установки без карты, логина и профиля — последние 10 поисков хранятся приватно на вашем телефоне на 11 языках."
+      }
+    ],
+    "he": [
+      {
+        "problem": "קבלת החלטות קריירה, כסף או רכישות גדולות (מגמות שוק, משכנתאות, רכב חשמלי) על סמך תחושת בטן בלבד.",
+        "solution": "מציגה 10 עובדות AI מרכזיות בעד ונגד זו לצד זו והופכת אותן לאחוז סיכוי וציון ברור — בלי חישובים."
+      },
+      {
+        "problem": "הטעיה מכותרות חד-צדדיות, הייפ או תחזיות מוטות בחדשות, בטכנולוגיה ובספורט.",
+        "solution": "עוזרת לבדוק עובדתית כל כותרת או תחזית ולהשוות בין מספר מנועי AI כדי לראות זווית נוספת לפני שמחליטים."
+      },
+      {
+        "problem": "תהייה איך הסיכויים ישתנו אם הנחה אחת משתנה או אם מוסיפים שיקולים אישיים.",
+        "solution": "תיבות סימון אינטראקטיביות של 'מה אם' מאפשרות להוציא כל עובדה שהביאה ה-AI ולהוסיף עד שלושה גורמים אישיים — ולראות את הסיכויים מתעדכנים מיד."
+      },
+      {
+        "problem": "אפליקציות AI שדורשות מנוי מיידי, הרשמה כפויה או שומרות את השאלות שלכם בענן.",
+        "solution": "100% בחינם ל-90 ימים מההתקנה ללא כרטיס אשראי, ללא התחברות וללא פרופיל — 10 החיפושים האחרונים נשמרים בפרטיות במכשיר ב-11 שפות."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "직업 동향, 대출 금리, 전기차 가격 같은 커리어·재정·큰 구매 결정을 감에만 의존해 내리는 문제.",
+        "solution": "질문에 대한 핵심 AI 찬반 사실 10가지를 나란히 정리해 복잡한 계산 없이 한눈에 보는 확률과 배당 점수로 보여줍니다."
+      },
+      {
+        "problem": "뉴스·기술·스포츠 분야의 편향된 헤드라인, 과장, 한쪽 시각의 예측에 휘둘리는 문제.",
+        "solution": "모든 헤드라인이나 예측을 깔끔하게 팩트체크하고 여러 AI 엔진을 비교해 다른 관점을 확인할 수 있습니다."
+      },
+      {
+        "problem": "핵심 가정 하나가 달라지거나 개인적 요소를 넣으면 확률이 어떻게 바뀔지 궁금할 때.",
+        "solution": "인터랙티브 '만약(What If)' 체크박스로 AI가 가져온 사실을 제외하거나 개인 요소를 최대 3개까지 추가해 확률이 실시간으로 변하는 모습을 볼 수 있습니다."
+      },
+      {
+        "problem": "즉시 구독을 요구하거나 회원가입을 강요하고 질문을 클라우드에 저장하는 AI 앱.",
+        "solution": "설치 후 90일간 신용카드·로그인·프로필 없이 100% 무료이며, 최근 검색 10건은 11개 언어 지원과 함께 휴대폰에만 비공개 보관됩니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "キャリア・お金・大きな買い物（雇用動向、住宅ローン金利、EV価格など）を直感だけで判断してしまう。",
+        "solution": "AIが賛成・反対の主要ファクト10件を並べて提示し、計算不要でわかりやすい確率（％）とオッズスコアに変換します。"
+      },
+      {
+        "problem": "ニュース・テック・スポーツの偏った見出しや誇張、一方的な予測に惑わされる。",
+        "solution": "あらゆる見出しや予測を冷静にファクトチェックでき、複数のAIエンジンを比較して別視点も確認できます。"
+      },
+      {
+        "problem": "前提条件を1つ変えたり個人的要因を加えたりすると確率がどう動くか知りたい。",
+        "solution": "対話型「もしも（What If）」チェックボックスでAIのファクトを除外したり、個人的な要因を最大3つ追加してリアルタイムの確率変化を確認できます。"
+      },
+      {
+        "problem": "すぐ課金やアカウント登録を求めたり、質問履歴をクラウドに保存するAIアプリ。",
+        "solution": "インストール後90日間はカード不要・ログイン不要・プロフィール不要で100％無料。直近10件の検索履歴は11言語対応のまま端末内に非公開保存されます。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "面对职业趋势、房贷利率或电动车价格等职场、理财与大额消费决定时，只能凭直觉猜测。",
+        "solution": "并排生成正反双方前 10 条 AI 核心事实，并转化为直观的概率百分比和胜算评分，无需任何数学计算。"
+      },
+      {
+        "problem": "容易被新闻、科技或体育领域中片面的标题、炒作或有偏见的预测误导。",
+        "solution": "帮您清晰核查任何标题或预测，并对比多个 AI 引擎的不同观点，避免草率下结论。"
+      },
+      {
+        "problem": "想知道如果改变某个关键假设或加入个人因素，概率会发生怎样的变化。",
+        "solution": "交互式「假设（What If）」勾选框让您排除任意 AI 事实并加入最多三个个人因素，实时查看概率变化。"
+      },
+      {
+        "problem": "许多 AI 决策应用要求立刻付费订阅、强制注册账号或将您的提问上传云端。",
+        "solution": "安装后 90 天内 100% 免费，无需信用卡、无需登录、无个人档案——最近 10 条搜索私密保存在本地手机，支持 11 种语言。"
       }
     ]
   },
   "features": {
     "en": [
       "Simple Probability & Odds Calculator—turns complex facts into one clear percentage and odds score with no math needed",
-      "Pros and Cons Side by Side with the Top 10 AI Facts, plus interactive \"What If\" checkboxes that allow you to exclude an AI-fetched fact and include up to three personal factors",
+      "Pros and Cons Side by Side with the Top 10 AI Facts, plus interactive 'What If' checkboxes that allow you to exclude an AI-fetched fact and include up to three personal factors",
       "Compare Multiple AI Engines to check your question from another point of view",
       "Recent Searches History—saves your last 10 searches privately on your phone so you can track how the odds change over time",
       "11 Languages Supported: English, Spanish, French, German, Italian, Portuguese, Chinese, Japanese, Korean, Russian, and Hebrew",
       "Fast, Private & 100% Free for 90 Days—no account, no login, no credit card, and no subscription required"
+    ],
+    "es": [
+      "Calculador simple de probabilidad y cuotas: convierte hechos complejos en un porcentaje claro sin matemáticas",
+      "Pros y contras lado a lado con los 10 mejores hechos de IA, más casillas interactivas '¿Qué pasaría si...?' para excluir hechos de IA e incluir hasta tres factores personales",
+      "Compara múltiples motores de IA para revisar tu pregunta desde otro punto de vista",
+      "Historial de búsquedas recientes: guarda tus últimas 10 consultas en privado en tu teléfono para seguir cómo cambian las probabilidades",
+      "11 idiomas disponibles: inglés, español, francés, alemán, italiano, portugués, chino, japonés, coreano, ruso y hebreo",
+      "Rápido, privado y 100% gratis durante 90 días: sin cuenta, sin login, sin tarjeta ni suscripción"
+    ],
+    "fr": [
+      "Calculateur simple de probabilités et de cotes : transforme des faits complexes en un pourcentage clair sans mathématiques",
+      "Pour et contre côte à côte avec le Top 10 des faits IA, plus cases interactives 'Et si...' pour exclure un fait IA et ajouter jusqu'à trois facteurs personnels",
+      "Comparez plusieurs moteurs d'IA pour examiner votre question sous un autre angle",
+      "Historique des recherches récentes : conserve vos 10 dernières recherches en privé sur votre téléphone pour suivre l'évolution des chances",
+      "11 langues prises en charge : anglais, espagnol, français, allemand, italien, portugais, chinois, japonais, coréen, russe et hébreu",
+      "Rapide, privé et 100 % gratuit pendant 90 jours : sans compte, sans connexion, sans carte bancaire ni abonnement"
+    ],
+    "de": [
+      "Einfacher Wahrscheinlichkeits- & Quotenrechner—macht komplexe Fakten ohne Rechnen zu einer klaren Prozentzahl",
+      "Pro & Kontra nebeneinander mit den Top 10 KI-Fakten sowie interaktiven 'Was-wäre-wenn'-Checkboxen zum Ausschließen einzelner KI-Fakten und Hinzufügen von bis zu drei persönlichen Faktoren",
+      "Mehrere KI-Engines vergleichen, um Ihre Frage aus einer zweiten Perspektive zu prüfen",
+      "Verlauf der letzten Suchen—speichert die letzten 10 Abfragen privat auf Ihrem Gerät, um Veränderungen über die Zeit zu verfolgen",
+      "11 Sprachen unterstützt: Englisch, Spanisch, Französisch, Deutsch, Italienisch, Portugiesisch, Chinesisch, Japanisch, Koreanisch, Russisch und Hebräisch",
+      "Schnell, privat & 90 Tage 100 % kostenlos—kein Konto, kein Login, keine Kreditkarte, kein Abo"
+    ],
+    "pt": [
+      "Calculador simples de probabilidades e chances—transforma fatos complexos em uma porcentagem clara sem matemática",
+      "Prós e contras lado a lado com os 10 principais fatos de IA, além de caixas interativas 'E se' para excluir um fato da IA e incluir até três fatores pessoais",
+      "Compare múltiplos motores de IA para verificar sua pergunta sob outro ponto de vista",
+      "Histórico de buscas recentes—salva suas últimas 10 consultas privadamente no celular para acompanhar a evolução das chances",
+      "11 idiomas suportados: inglês, espanhol, francês, alemão, italiano, português, chinês, japonês, coreano, russo e hebraico",
+      "Rápido, privado e 100% grátis por 90 dias—sem conta, sem login, sem cartão de crédito e sem assinatura"
+    ],
+    "it": [
+      "Calcolatore semplice di probabilità e quote: trasforma fatti complessi in una percentuale chiara senza matematica",
+      "Pro e contro affiancati con i 10 migliori fatti IA, più caselle interattive 'E se...' per escludere un fatto IA e aggiungere fino a tre fattori personali",
+      "Confronta più motori IA per verificare la domanda da un'altra prospettiva",
+      "Cronologia ricerche recenti: salva privatamente le ultime 10 ricerche sul telefono per seguire come cambiano le probabilità nel tempo",
+      "11 lingue supportate: inglese, spagnolo, francese, tedesco, italiano, portoghese, cinese, giapponese, coreano, russo ed ebraico",
+      "Veloce, privato e 100% gratis per 90 giorni—nessun account, nessun login, nessuna carta e nessun abbonamento"
+    ],
+    "ru": [
+      "Простой калькулятор вероятностей и шансов — превращает сложные факты в понятный процент без вычислений",
+      "Аргументы «за» и «против» с топ-10 ИИ-фактами плюс интерактивные флажки «А что если», позволяющие исключить любой ИИ-факт и добавить до трёх личных факторов",
+      "Сравнение нескольких ИИ-движков для взгляда на вопрос с другой стороны",
+      "История недавних запросов — приватно хранит 10 последних проверок на телефоне, чтобы отслеживать изменение шансов со временем",
+      "Поддержка 11 языков: английский, испанский, французский, немецкий, итальянский, португальский, китайский, японский, корейский, русский и иврит",
+      "Быстро, приватно и 100% бесплатно 90 дней — без аккаунта, входа, карты и подписки"
+    ],
+    "he": [
+      "מחשבון הסתברויות וסיכויים פשוט — הופך עובדות מורכבות לאחוז וציון ברורים בלי מתמטיקה",
+      "בעד ונגד זה לצד זה עם 10 עובדות ה-AI המרכזיות, כולל תיבות 'מה אם' להוצאת עובדת AI והוספת עד שלושה גורמים אישיים",
+      "השוואה בין מספר מנועי AI לבחינת השאלה מנקודת מבט נוספת",
+      "היסטוריית חיפושים אחרונים — שומרת את 10 החיפושים האחרונים בפרטיות בטלפון למעקב אחר שינויים בסיכויים לאורך זמן",
+      "תמיכה ב-11 שפות: אנגלית, ספרדית, צרפתית, גרמנית, איטלקית, פורטוגזית, סינית, יפנית, קוריאנית, רוסית ועברית",
+      "מהיר, פרטי ו-100% חינם ל-90 ימים — ללא חשבון, ללא התחברות, ללא כרטיס אשראי וללא מנוי"
+    ],
+    "ko": [
+      "간편한 확률 및 배당 계산기—복잡한 사실을 계산 없이 명확한 퍼센트와 점수로 변환",
+      "핵심 AI 팩트 10가지 찬반 비교 및 AI 사실을 제외하고 개인 요소 최대 3개를 추가할 수 있는 인터랙티브 '만약(What If)' 체크박스",
+      "여러 AI 엔진을 비교해 다른 관점에서 질문 검증",
+      "최근 검색 기록—최근 10개 질문을 휴대폰에 비공개 저장해 시간 경과에 따른 확률 변화 추적",
+      "11개 언어 지원: 영어, 스페인어, 프랑스어, 독일어, 이탈리아어, 포르투갈어, 중국어, 일본어, 한국어, 러시아어, 히브리어",
+      "빠르고 안전하며 90일간 100% 무료—계정, 로그인, 신용카드, 구독 불필요"
+    ],
+    "ja": [
+      "シンプルな確率＆オッズ計算機—複雑な事実を計算不要でわかりやすいパーセントとスコアに変換",
+      "AIの主要ファクト10件の賛否比較＋AIファクトを除外し個人要因を最大3つ追加できる対話型「What If」チェックボックス",
+      "複数のAIエンジンを比較して別の視点から質問を検証",
+      "最近の検索履歴—直近10件を端末内に非公開保存し、時間経過による確率の変化を追跡",
+      "11言語対応：英語、スペイン語、フランス語、ドイツ語、イタリア語、ポルトガル語、中国語、日本語、韓国語、ロシア語、ヘブライ語",
+      "高速・プライバシー重視・90日間100％無料—アカウント・ログイン・クレジットカード・サブスク不要"
+    ],
+    "zh": [
+      "简洁的概率与胜算计算器——无需计算，将复杂事实转化为直观的百分比与胜算分",
+      "正反前 10 条 AI 事实并排对比，配合交互式「假设（What If）」勾选框，可排除任意 AI 事实并添加最多三个个人因素",
+      "支持对比多个 AI 引擎，从不同视角重新审视您的问题",
+      "最近搜索记录——在手机本地私密保存最近 10 次测算，随时追踪概率随时间的变化",
+      "支持 11 种语言：英语、西班牙语、法语、德语、意大利语、葡萄牙语、中文、日语、韩语、俄语和希伯来语",
+      "快速、私密且 90 天内 100% 免费——无需账号、无需登录、无需信用卡或订阅"
     ]
   },
   "instructions": {
@@ -59,12 +339,232 @@
         "details": "Tap once to generate the strongest pros (facts for) and cons (facts against) side by side, together with a clear percentage chance and odds score."
       },
       {
-        "title": "Step 3 — Test \"What If\" Ideas & Compare AI Engines",
-        "details": "Use the interactive \"What If\" checkboxes to exclude any AI-fetched fact and include up to three personal factors, watching the odds update live. You can also check the same question with another AI engine for a second perspective."
+        "title": "Step 3 — Test 'What If' Ideas & Compare AI Engines",
+        "details": "Use the interactive 'What If' checkboxes to exclude any AI-fetched fact and include up to three personal factors, watching the odds update live. You can also check the same question with another AI engine for a second perspective."
       },
       {
         "title": "Review Your Private Recent Searches History",
         "details": "Revisit your last 10 searches stored locally on your phone to track how the odds evolve over time—and delete any entry anytime inside the app."
+      }
+    ],
+    "es": [
+      {
+        "title": "Instala y comienza de inmediato (sin registro)",
+        "details": "Descarga Probbl: AI Chance Calculator desde Google Play y ábrela. Sin cuenta, inicio de sesión ni tarjeta: disfruta de cálculos ilimitados 100% gratis durante 90 días en cualquiera de los 11 idiomas."
+      },
+      {
+        "title": "Paso 1 — Escribe tu pregunta",
+        "details": "Pregunta en lenguaje sencillo sobre cualquier evento, tendencia, titular o decisión cotidiana—desde empleo y grandes compras hasta noticias, tecnología y deportes."
+      },
+      {
+        "title": "Paso 2 — Obtén los 10 hechos clave con IA",
+        "details": "Toca una vez para generar los argumentos más sólidos a favor y en contra lado a lado, junto con un porcentaje claro y puntuación de probabilidades."
+      },
+      {
+        "title": "Paso 3 — Prueba escenarios '¿Qué pasaría si...?' y compara motores IA",
+        "details": "Usa las casillas interactivas para excluir cualquier hecho de IA e incluir hasta tres factores personales viendo actualizarse las probabilidades en vivo, o consulta otro motor de IA para una segunda opinión."
+      },
+      {
+        "title": "Revisa tu historial privado de búsquedas recientes",
+        "details": "Consulta tus últimas 10 búsquedas guardadas localmente en tu teléfono para ver cómo evolucionan las probabilidades y borra cualquier registro cuando quieras."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Installez et utilisez immédiatement (sans inscription)",
+        "details": "Téléchargez Probbl: AI Chance Calculator sur Google Play et ouvrez-la. Aucun compte, connexion ni carte bancaire requis : profitez de calculs illimités 100 % gratuits pendant 90 jours en 11 langues."
+      },
+      {
+        "title": "Étape 1 — Saisissez votre question",
+        "details": "Posez simplement votre question sur un événement, une tendance, un titre d'actualité ou un choix personnel—carrière, grand achat, actualité, tech ou sport."
+      },
+      {
+        "title": "Étape 2 — Obtenez les 10 faits majeurs par IA",
+        "details": "Appuyez une fois pour générer les principaux faits pour et contre côte à côte, accompagnés d'un pourcentage clair et d'un score de probabilités."
+      },
+      {
+        "title": "Étape 3 — Testez vos scénarios 'Et si...' et comparez les moteurs IA",
+        "details": "Cochez ou décochez pour exclure un fait IA et ajouter jusqu'à trois facteurs personnels afin de voir les chances évoluer en direct. Vous pouvez aussi interroger un autre moteur IA."
+      },
+      {
+        "title": "Consultez votre historique privé des recherches récentes",
+        "details": "Retrouvez vos 10 dernières recherches enregistrées localement sur votre téléphone pour suivre l'évolution des cotes et supprimez n'importe quelle entrée à tout moment."
+      }
+    ],
+    "de": [
+      {
+        "title": "Installieren & sofort starten (ohne Anmeldung)",
+        "details": "Laden Sie Probbl: AI Chance Calculator bei Google Play herunter und öffnen Sie die App. Kein Konto, kein Login und keine Kreditkarte nötig—90 Tage 100 % kostenlos in 11 Sprachen."
+      },
+      {
+        "title": "Schritt 1 — Frage eingeben",
+        "details": "Stellen Sie Ihre Frage in normalen Worten zu jedem Ereignis, Trend, jeder Schlagzeile oder Alltagsentscheidung—von Karriere und großen Käufen bis zu News, Tech und Sport."
+      },
+      {
+        "title": "Schritt 2 — Top 10 Fakten per KI abrufen",
+        "details": "Tippen Sie einmal, um die stärksten Pro- und Kontra-Fakten nebeneinander samt klarer Prozentchance und Quotenwert zu erhalten."
+      },
+      {
+        "title": "Schritt 3 — 'Was-wäre-wenn' testen & KI-Engines vergleichen",
+        "details": "Nutzen Sie die interaktiven Checkboxen, um KI-Fakten auszuschließen und bis zu drei persönliche Faktoren einzubinden—die Chancen aktualisieren sich live. Prüfen Sie dieselbe Frage bei Bedarf auch mit einer anderen KI-Engine."
+      },
+      {
+        "title": "Privaten Suchverlauf ansehen",
+        "details": "Öffnen Sie Ihre letzten 10 lokal gespeicherten Suchen, um Veränderungen über die Zeit zu verfolgen, und löschen Sie Einträge jederzeit in der App."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Instale e comece imediatamente (sem cadastro)",
+        "details": "Baixe o Probbl: AI Chance Calculator no Google Play e abra o app. Sem conta, login ou cartão: aproveite cálculos ilimitados 100% grátis por 90 dias em qualquer um dos 11 idiomas."
+      },
+      {
+        "title": "Passo 1 — Digite sua pergunta",
+        "details": "Pergunte em palavras simples sobre qualquer evento, tendência, manchete ou escolha cotidiana—de carreira e grandes compras a notícias, tecnologia e esportes."
+      },
+      {
+        "title": "Passo 2 — Receba os 10 principais fatos com IA",
+        "details": "Toque uma vez para gerar os prós e contras mais relevantes lado a lado, junto com uma porcentagem clara e pontuação de chances."
+      },
+      {
+        "title": "Passo 3 — Teste cenários 'E se' e compare motores de IA",
+        "details": "Use as caixas interativas para excluir qualquer fato trazido pela IA e incluir até três fatores pessoais vendo as chances mudarem ao vivo, ou consulte outro motor de IA."
+      },
+      {
+        "title": "Revise seu histórico privado de buscas recentes",
+        "details": "Reabra suas últimas 10 buscas salvas localmente no celular para acompanhar como as chances evoluem ao longo do tempo e apague qualquer item quando quiser."
+      }
+    ],
+    "it": [
+      {
+        "title": "Installa e inizia subito (nessuna registrazione)",
+        "details": "Scarica Probbl: AI Chance Calculator da Google Play e apri l'app. Nessun account, login o carta richiesti: calcoli illimitati 100% gratis per 90 giorni in 11 lingue."
+      },
+      {
+        "title": "Passo 1 — Scrivi la tua domanda",
+        "details": "Chiedi con parole semplici di qualsiasi evento, tendenza, titolo o scelta quotidiana—da carriera e grandi acquisti a notizie, tecnologia e sport."
+      },
+      {
+        "title": "Passo 2 — Ottieni i 10 fatti principali con l'IA",
+        "details": "Tocca una volta per generare i pro e i contro più forti affiancati, insieme a una percentuale chiara e un punteggio di probabilità."
+      },
+      {
+        "title": "Passo 3 — Prova scenari 'E se...' e confronta motori IA",
+        "details": "Usa le caselle interattive per escludere qualsiasi fatto IA e includere fino a tre fattori personali guardando le probabilità aggiornarsi dal vivo, oppure verifica con un altro motore IA."
+      },
+      {
+        "title": "Consulta la cronologia privata delle ricerche recenti",
+        "details": "Rivedi le ultime 10 ricerche salvate in locale sul telefono per seguire come evolvono le probabilità nel tempo ed elimina qualsiasi voce quando vuoi."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Установите и запускайте сразу (без регистрации)",
+        "details": "Скачайте Probbl: AI Chance Calculator в Google Play и откройте приложение. Не нужны аккаунт, вход или карта — пользуйтесь безлимитными расчётами 100% бесплатно 90 дней на одном из 11 языков."
+      },
+      {
+        "title": "Шаг 1 — Введите ваш вопрос",
+        "details": "Задайте вопрос обычными словами о любом событии, тренде, заголовке или жизненном выборе — от карьеры и крупных покупок до новостей, технологий и спорта."
+      },
+      {
+        "title": "Шаг 2 — Получите топ-10 фактов от ИИ",
+        "details": "Нажмите один раз, чтобы увидеть главные аргументы «за» и «против» рядом с понятным процентом вероятности и оценкой шансов."
+      },
+      {
+        "title": "Шаг 3 — Проверьте сценарии «А что если» и сравните ИИ-движки",
+        "details": "Используйте интерактивные флажки «А что если», чтобы исключить любой ИИ-факт и добавить до трёх личных факторов, наблюдая обновление шансов в реальном времени. Также можно проверить вопрос в другом ИИ-движке."
+      },
+      {
+        "title": "Просматривайте приватную историю недавних запросов",
+        "details": "Возвращайтесь к 10 последним запросам, сохранённым локально на телефоне, чтобы следить за динамикой вероятностей, и удаляйте любую запись в любой момент."
+      }
+    ],
+    "he": [
+      {
+        "title": "התקינו והתחילו מיד (ללא הרשמה)",
+        "details": "הורידו את Probbl: AI Chance Calculator מ-Google Play ופתחו את האפליקציה. אין צורך בחשבון, התחברות או כרטיס אשראי — תהנו מחישובים ללא הגבלה 100% בחינם ל-90 ימים ב-11 שפות."
+      },
+      {
+        "title": "שלב 1 — הקלידו את השאלה שלכם",
+        "details": "שאלו במילים פשוטות על כל אירוע, מגמה, כותרת או החלטה יומיומית — מקריירה ורכישות גדולות ועד חדשות, טכנולוגיה וספורט."
+      },
+      {
+        "title": "שלב 2 — קבלו 10 עובדות מרכזיות עם AI",
+        "details": "לחצו פעם אחת לקבלת העובדות החזקות ביותר בעד ונגד זו לצד זו, יחד עם אחוז סיכוי ברור וציון הסתברות."
+      },
+      {
+        "title": "שלב 3 — בדקו תרחישי 'מה אם' והשוו מנועי AI",
+        "details": "השתמשו בתיבות הסימון האינטראקטיביות כדי להוציא כל עובדת AI ולהוסיף עד שלושה גורמים אישיים תוך צפייה בעדכון הסיכויים בזמן אמת, ובדקו את אותה שאלה גם במנוע AI נוסף."
+      },
+      {
+        "title": "עיינו בהיסטוריית החיפושים הפרטית שלכם",
+        "details": "חזרו ל-10 החיפושים האחרונים השמורים מקומית במכשיר כדי לעקוב אחר השינוי בסיכויים לאורך זמן — ומחקו כל רשומה בכל עת בתוך האפליקציה."
+      }
+    ],
+    "ko": [
+      {
+        "title": "설치 후 즉시 실행 (회원가입 불필요)",
+        "details": "Google Play에서 Probbl: AI Chance Calculator를 다운로드해 실행하세요. 계정, 로그인, 신용카드 없이 11개 지원 언어 중 선택해 90일간 100% 무료로 무제한 계산할 수 있습니다."
+      },
+      {
+        "title": "1단계 — 질문 입력",
+        "details": "커리어와 큰 지출부터 뉴스, 기술, 스포츠까지 궁금한 사건·트렌드·헤드라인·일상의 선택을 평범한 말로 입력하세요."
+      },
+      {
+        "title": "2단계 — AI 핵심 팩트 10가지 확인",
+        "details": "한 번 탭하면 가장 설득력 있는 찬성·반대 사실과 함께 명확한 확률(%)과 배당 점수가 나란히 표시됩니다."
+      },
+      {
+        "title": "3단계 — '만약(What If)' 시뮬레이션 및 AI 엔진 비교",
+        "details": "인터랙티브 체크박스로 AI가 제시한 사실을 제외하거나 개인 요소를 최대 3개까지 추가해 실시간 확률 변화를 확인하고, 다른 AI 엔진으로도 같은 질문을 비교해 보세요."
+      },
+      {
+        "title": "비공개 최근 검색 기록 확인",
+        "details": "휴대폰에 로컬 저장된 최근 10개 검색 기록을 다시 보며 시간에 따른 확률 변화를 확인하고 언제든 삭제할 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "インストールしてすぐ開始（登録不要）",
+        "details": "Google PlayからProbbl: AI Chance Calculatorをダウンロードして開きます。アカウント・ログイン・クレジットカード不要で、11言語から選んで90日間100％無料で無制限に利用できます。"
+      },
+      {
+        "title": "ステップ1 — 質問を入力",
+        "details": "キャリアや大きな買い物からニュース・テック・スポーツまで、気になる出来事や選択を普段の言葉で入力します。"
+      },
+      {
+        "title": "ステップ2 — AIで主要ファクト10件を取得",
+        "details": "ワンタップで有力な賛成・反対ファクトが並んで表示され、わかりやすい確率（％）とオッズスコアを確認できます。"
+      },
+      {
+        "title": "ステップ3 — 「What If」の検証とAIエンジン比較",
+        "details": "対話型チェックボックスでAIのファクトを除外したり個人的な要因を最大3つ追加して確率のリアルタイム変化を確認できます。別のAIエンジンで比較することも可能です。"
+      },
+      {
+        "title": "非公開の最近の検索履歴を確認",
+        "details": "端末内にローカル保存された直近10件の検索を見返して確率の変化を追跡でき、不要な履歴はいつでも削除できます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "安装并立即启动（无需注册）",
+        "details": "从 Google Play 下载并打开 Probbl: AI Chance Calculator。无需账号、登录或信用卡，支持 11 种语言，安装后 90 天内 100% 免费无限次计算。"
+      },
+      {
+        "title": "第 1 步 — 输入您的问题",
+        "details": "用日常语言提问任何事件、趋势、新闻标题或生活选择——从职业发展、大额消费到新闻、科技和体育皆可。"
+      },
+      {
+        "title": "第 2 步 — 用 AI 获取前 10 条核心事实",
+        "details": "轻点一次即可并排生成最有力的支持与反对事实，并给出直观的概率百分比与胜算评分。"
+      },
+      {
+        "title": "第 3 步 — 测试「假设（What If）」并对比 AI 引擎",
+        "details": "使用交互式「假设」勾选框排除任意 AI 事实并加入最多三个个人因素，实时观察概率变化；也可切换其他 AI 引擎获得第二种视角。"
+      },
+      {
+        "title": "查看私密的最近搜索记录",
+        "details": "随时回看本地保存在手机上的最近 10 条搜索，追踪概率随时间的演变，并可随时在应用内删除任意记录。"
       }
     ]
   }
