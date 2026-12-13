@@ -83,8 +83,8 @@ const INITIAL_VISIBLE = 5;
       <div class="eka-hero-copy">
         <div class="eka-eyebrow">{t.eyebrowHero}</div>
         <h1 class="eka-hero-title">
-          {lang === "en" ? (
-            <>Apps that make <strong class="eka-highlight">life easier...</strong></>
+          {t.headlineStart && t.headlineHighlight ? (
+            <>{t.headlineStart}<strong class="eka-highlight">{t.headlineHighlight}</strong></>
           ) : (
             t.headline
           )}
