@@ -3,6 +3,7 @@
   "name": "SecureYears — Finance Planner",
   "status": "in-development",
   "order": 1,
+  "icon": "",
   "playStoreUrl": "",
   "marketingVideoUrl": "",
   "instructionalVideoUrl": "",
@@ -269,7 +270,7 @@
     "pt": [
       "Planejamento familiar e expectativa de vida—1 a 4 membros com datas de aposentadoria, idade final editável, fases flexíveis de ajuste de gastos e continuidade para sobrevivente em pensões e previdência",
       "Contas de poupança e clareza pós-imposto—acompanhe Antes do Imposto (Lucro), Pós-Imposto/Caixa e Saque Total Tributável com saldos líquidos ao vivo e resumo completo",
-      "Todas as fontes de renda mensal—pensões, previdência, salários pluriannuais, trabalho parcial, aluguéis, dividendos e juros, negócios, benefícios, anuidades ou fluxos personalizados (fixos ou indexados à inflação)",
+      "Todas as fontes de renda mensal—pensões, previdência, salários plurianuais, trabalho parcial, aluguéis, dividendos e juros, negócios, benefícios, anuidades ou fluxos personalizados (fixos ou indexados à inflação)",
       "Inflação, rendimento e grandes eventos—defina crescimento anual e inflação (configuração rápida de 3 anos, preenchimento automático, proporcional do Ano 1 e edição anual) e agende despesas ou ganhos pontuais",
       "Projeções claras e controle mensal de gastos—curvas de saldo nominal e real, tabela anual de fluxo de caixa, indicadores-chave (saldo mínimo, risco de déficit, saldo final, saque líquido anual) e lançamentos mensais com lembretes",
       "Privado, offline e fácil de começar—funciona localmente com backups Salvar/Compartilhar/Restaurar, moeda personalizada, 11 idiomas e dados de exemplo integrados"
