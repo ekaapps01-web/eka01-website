@@ -66,7 +66,6 @@ const instructions = pickLocalizedArray<{ title?: string; details?: string }>(
 
 const overviewVideoId = extractYouTubeId(app.marketingVideoUrl);
 const instructionalVideoId = extractYouTubeId(app.instructionalVideoUrl);
-const packageId = extractPackageId(app.playStoreUrl);
 ---
 <Base lang={lang} title={app.name} activeNav="apps">
   <div class="eka-detail-canvas">
@@ -88,7 +87,6 @@ const packageId = extractPackageId(app.playStoreUrl);
             <div>
               <div class="eka-detail-meta">
                 <span class={`eka-status-pill ${statusInfo.cls}`}>{statusInfo.label}</span>
-                {packageId && <span class="eka-package-id">{packageId}</span>}
               </div>
               <h1 class="eka-detail-title">{app.name}</h1>
               {tagline && <p class="eka-detail-hook">{tagline}</p>}
@@ -96,15 +94,26 @@ const packageId = extractPackageId(app.playStoreUrl);
           </div>
 
           {app.playStoreUrl && (
-            <a
-              href={app.playStoreUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              class="eka-btn-play-lg"
-            >
-              <span>{t.download || "Get it on Google Play"}</span>
-              <span aria-hidden="true">&#8599;</span>
-            </a>
+            <div class="eka-detail-cta-stack">
+              <a
+                href={app.playStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="eka-btn-play-lg"
+              >
+                <span>{t.download || "Get it on Google Play"}</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+              <a
+                href={app.playStoreUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="eka-rating-callout"
+              >
+                <span aria-hidden="true">&#9733;</span>
+                <span>{t.ratingCallout || "We appreciate your feedback & rating"}</span>
+              </a>
+            </div>
           )}
         </div>
       </div>
@@ -112,8 +121,8 @@ const packageId = extractPackageId(app.playStoreUrl);
       <!-- 2. ABOUT THIS APPLICATION -->
       {descriptionParagraphs.length > 0 && (
         <div class="eka-card">
-          <div class="eka-card-eyebrow">ABOUT THIS APPLICATION</div>
-          <h2 class="eka-card-title">About This Application</h2>
+          <div class="eka-card-eyebrow">{t.aboutApp || "ABOUT THIS APPLICATION"}</div>
+          <h2 class="eka-card-title">{t.aboutApp || "About This Application"}</h2>
           <div class="eka-prose">
             {descriptionParagraphs.map((para) => (
               <p>{para}</p>
@@ -125,20 +134,20 @@ const packageId = extractPackageId(app.playStoreUrl);
       <!-- 3. PROBLEMS IT SOLVES -->
       {problemsSolved.length > 0 && (
         <div class="eka-card">
-          <div class="eka-card-eyebrow">PROBLEMS IT SOLVES</div>
-          <h2 class="eka-card-title">Everyday Problems Solved</h2>
+          <div class="eka-card-eyebrow">{t.problemsSolved || "PROBLEMS IT SOLVES"}</div>
+          <h2 class="eka-card-title">{t.everydayProblems || "Everyday Problems Solved"}</h2>
           <div class="eka-problems-list">
             {problemsSolved.map((item) => (
               <div class="eka-problem-item">
                 {item.problem && (
                   <div class="eka-problem-q">
-                    <span class="eka-tag-problem">Problem</span>
+                    <span class="eka-tag-problem">{t.problemLabel || "Problem"}</span>
                     <span>{item.problem}</span>
                   </div>
                 )}
                 {item.solution && (
                   <div class="eka-problem-a">
-                    <span class="eka-tag-solution">Solution</span>
+                    <span class="eka-tag-solution">{t.solutionLabel || "Solution"}</span>
                     <span>{item.solution}</span>
                   </div>
                 )}
@@ -153,8 +162,8 @@ const packageId = extractPackageId(app.playStoreUrl);
         <div class="eka-card">
           <div class="eka-card-header-split">
             <div>
-              <div class="eka-card-eyebrow">MARKETING HIGHLIGHTS</div>
-              <h2 class="eka-card-title">Why People Choose {app.name}</h2>
+              <div class="eka-card-eyebrow">{t.highlightsEyebrow || "MARKETING HIGHLIGHTS"}</div>
+              <h2 class="eka-card-title">{t.whyPeopleChoose || "Why People Choose"} {app.name}</h2>
             </div>
 
             {overviewVideoId && (
@@ -162,20 +171,20 @@ const packageId = extractPackageId(app.playStoreUrl);
                 type="button"
                 class="eka-video-thumb-btn"
                 data-youtube-id={overviewVideoId}
-                data-video-title={`${app.name} — Overview Video`}
-                data-video-kicker="OVERVIEW VIDEO"
+                data-video-title={`${app.name} — ${t.overviewVideo || "Overview Video"}`}
+                data-video-kicker={t.overviewVideo || "OVERVIEW VIDEO"}
               >
                 <span class="eka-video-thumb-frame">
                   <img
                     src={`https://img.youtube.com/vi/${overviewVideoId}/hqdefault.jpg`}
-                    alt="Overview Video"
+                    alt={t.overviewVideo || "Overview Video"}
                     loading="lazy"
                   />
                   <span class="eka-video-play-circle is-blue" aria-hidden="true">&#9654;</span>
                 </span>
                 <span class="eka-video-thumb-text">
-                  <strong>Overview Video</strong>
-                  <span>Tap to watch</span>
+                  <strong>{t.overviewVideo || "Overview Video"}</strong>
+                  <span>{t.tapToWatch || "Tap to watch"}</span>
                 </span>
               </button>
             )}
@@ -199,8 +208,8 @@ const packageId = extractPackageId(app.playStoreUrl);
         <div class="eka-card">
           <div class="eka-card-header-split">
             <div>
-              <div class="eka-card-eyebrow">USER GUIDE</div>
-              <h2 class="eka-card-title">Detailed Step-by-Step Instructions</h2>
+              <div class="eka-card-eyebrow">{t.userGuide || "USER GUIDE"}</div>
+              <h2 class="eka-card-title">{t.stepByStep || "Detailed Step-by-Step Instructions"}</h2>
             </div>
 
             {instructionalVideoId && (
@@ -208,20 +217,20 @@ const packageId = extractPackageId(app.playStoreUrl);
                 type="button"
                 class="eka-video-thumb-btn"
                 data-youtube-id={instructionalVideoId}
-                data-video-title={`${app.name} — Instructional Video`}
-                data-video-kicker="INSTRUCTIONAL VIDEO"
+                data-video-title={`${app.name} — ${t.instructionalVideo || "Instructional Video"}`}
+                data-video-kicker={t.instructionalVideo || "INSTRUCTIONAL VIDEO"}
               >
                 <span class="eka-video-thumb-frame">
                   <img
                     src={`https://img.youtube.com/vi/${instructionalVideoId}/hqdefault.jpg`}
-                    alt="Instructional Video"
+                    alt={t.instructionalVideo || "Instructional Video"}
                     loading="lazy"
                   />
                   <span class="eka-video-play-circle is-teal" aria-hidden="true">&#9654;</span>
                 </span>
                 <span class="eka-video-thumb-text">
-                  <strong>Instructional Video</strong>
-                  <span>Tap to watch</span>
+                  <strong>{t.instructionalVideo || "Instructional Video"}</strong>
+                  <span>{t.tapToWatch || "Tap to watch"}</span>
                 </span>
               </button>
             )}
@@ -306,4 +315,3 @@ const packageId = extractPackageId(app.playStoreUrl);
     })();
   </script>
 </Base>
-
