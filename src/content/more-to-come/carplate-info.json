@@ -1,0 +1,33 @@
+{
+  "slug": "carplate-info",
+  "name": "CarPlate Info — Public Plate Lookup",
+  "icon": "",
+  "tagline": {
+    "en": "Snap a license plate to check freely available public vehicle specifications.",
+    "es": "Fotografía una matrícula para consultar datos públicos disponibles del vehículo.",
+    "fr": "Photographiez une plaque pour consulter les données publiques disponibles du véhicule.",
+    "de": "Kennzeichen fotografieren und frei verfügbare öffentliche Fahrzeugdaten abrufen.",
+    "pt": "Fotografe uma placa para consultar dados públicos disponíveis do veículo.",
+    "it": "Scatta una foto alla targa per consultare le informazioni pubbliche del veicolo.",
+    "ru": "Сфотографируйте номерной знак, чтобы получить открытые публичные данные об авто.",
+    "he": "צלמו לוחית רישוי כדי לקבל מידע ציבורי פתוח וזמין על הרכב.",
+    "ko": "차량 번호판을 촬영해 공개된 무료 차량 기본 정보를 간편하게 확인하세요.",
+    "ja": "ナンバープレートを撮影して、公開されている車両の基本情報を手軽に確認。",
+    "zh": "拍摄车牌照片，快速查询公开免费的车辆基本参数与检验信息。"
+  },
+  "description": {
+    "en": "Point your camera at a license plate to fetch freely available public vehicle information (such as make, model, year, and open inspection data) in regions with official open-data APIs—with zero personal owner details and clear source attribution.",
+    "es": "Apunta la cámara a una matrícula para consultar información pública gratuita del vehículo (marca, modelo, año y datos abiertos de inspección) en países con APIs públicas oficiales, sin datos personales del propietario.",
+    "fr": "Pointez votre caméra sur une plaque d’immatriculation pour récupérer les informations publiques gratuites du véhicule (marque, modèle, année et données ouvertes) dans les pays disposant d’API publiques officielles, sans aucune donnée personnelle.",
+    "de": "Richten Sie die Kamera auf ein Kennzeichen, um in Regionen mit offiziellen Open-Data-Schnittstellen frei verfügbare öffentliche Fahrzeugdaten (Marke, Modell, Baujahr und Prüfdaten) abzurufen – ohne personenbezogene Halterdaten.",
+    "pt": "Aponte a câmera para uma placa de carro para consultar informações públicas gratuitas do veículo (marca, modelo, ano e dados abertos) em países com APIs oficiais de dados abertos — sem dados pessoais do proprietário.",
+    "it": "Inquadra una targa con la fotocamera per recuperare informazioni pubbliche gratuite del veicolo (marca, modello, anno e dati aperti) nei paesi con API ufficiali open data, senza alcun dato personale del proprietario.",
+    "ru": "Наведите камеру на номерной знак, чтобы получить открытые публичные сведения об автомобиле (марка, модель, год выпуска и открытые данные техосмотра) в странах с официальными открытыми базами — без личных данных владельца.",
+    "he": "כוונו את המצלמה אל לוחית הרישוי כדי לשלוף מידע ציבורי פתוח וחינמי על הרכב (יצרן, דגם, שנת ייצור ונתוני בדיקה פתוחים) במדינות עם מאגרי מידע ממשלתיים פתוחים — ללא שום פרטים אישיים על בעל הרכב.",
+    "ko": "번호판을 촬영하면 공식 공공데이터 API가 제공되는 지역에서 무료로 공개된 차량 정보(제조사, 모델, 연식 및 공개 검사 정보)를 빠르게 불러옵니다. 소유자 개인정보는 전혀 수집하거나 표시하지 않습니다.",
+    "ja": "カメラをナンバープレートに向けるだけで、公式オープンデータAPIが提供されている地域の公開車両情報（メーカー・車種・年式・公開検査情報など）を取得。所有者の個人情報は一切扱いません。",
+    "zh": "用相机对准车牌，即可在支持官方开放数据接口的地区查询免费公开的车辆信息（如品牌、车型、年份及公开检验状态），绝不涉及车主个人隐私，并清晰标注官方数据来源。"
+  },
+  "order": 11,
+  "visible": true
+}
