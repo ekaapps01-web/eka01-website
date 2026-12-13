@@ -1,8 +1,16 @@
 {
   "name": "eka01-website",
-  "compatibility_date": "2026-12-10",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-04-01",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  "kv_namespaces": [
+    {
+      "binding": "EKA01_VOTES",
+      "id": "0ba4eba5b9ca4d7ba9c044b943ee59ea"
+    }
+  ]
 }
