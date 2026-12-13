@@ -110,22 +110,41 @@ img {
   color: #38a8ff;
 }
 
+.eka-lang-wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.eka-lang-globe {
+  position: absolute;
+  inset-inline-start: 10px;
+  width: 18px;
+  height: 18px;
+  color: #16a34a;
+  pointer-events: none;
+}
+
 .eka-lang-select {
   appearance: none;
-  background: #fdba74;
+  background: #ffffff;
   color: #0c1e38;
-  border: 1px solid rgba(255, 237, 213, 0.85);
+  border: 1.5px solid #16a34a;
   border-radius: 10px;
-  padding: 6px 14px;
+  padding-block: 6px;
+  padding-inline-start: 34px;
+  padding-inline-end: 14px;
   font-family: inherit;
   font-size: 13px;
   font-weight: 700;
+  box-shadow: 0 2px 10px rgba(22, 163, 74, 0.28);
   cursor: pointer;
-  transition: background 0.15s ease;
+  transition: background 0.15s ease, box-shadow 0.15s ease;
 }
 
 .eka-lang-select:hover {
-  background: #fed7aa;
+  background: #f0fdf4;
+  box-shadow: 0 3px 14px rgba(22, 163, 74, 0.38);
 }
 
 .eka-lang-select option {
