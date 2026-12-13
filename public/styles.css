@@ -1016,21 +1016,30 @@ img {
 .eka-rating-callout {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 12px;
-  border-radius: 10px;
-  background: rgba(255, 179, 71, 0.16);
-  border: 1px solid rgba(253, 186, 116, 0.55);
-  color: #fdba74;
-  font-size: 12px;
-  font-weight: 600;
+  gap: 7px;
+  padding: 9px 15px;
+  border-radius: 13px;
+  background: linear-gradient(180deg, #ffdf8e 0%, #fb923c 100%);
+  border: 1px solid #fef08a;
+  border-bottom: 3px solid #c2410c;
+  color: #0c1e38;
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
   white-space: nowrap;
-  transition: background 0.15s ease, color 0.15s ease;
+  box-shadow: 0 8px 18px rgba(249, 115, 22, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
 }
 
 .eka-rating-callout:hover {
-  background: rgba(255, 179, 71, 0.25);
-  color: #fed7aa;
+  transform: translateY(-2px);
+  filter: brightness(1.04);
+  box-shadow: 0 12px 24px rgba(249, 115, 22, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+
+.eka-rating-callout:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 8px rgba(249, 115, 22, 0.35), inset 0 1px 2px rgba(154, 52, 18, 0.3);
 }
 
 @media (max-width: 720px) {
