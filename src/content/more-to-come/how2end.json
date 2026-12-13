@@ -1,0 +1,33 @@
+{
+  "slug": "how2end",
+  "name": "How2End — Story Ending Game",
+  "icon": "",
+  "tagline": {
+    "en": "Write a story in any language and co-create 3–5 surprise endings worldwide.",
+    "es": "Escribe una historia en cualquier idioma y crea de 3 a 5 finales en comunidad.",
+    "fr": "Écrivez une histoire dans n’importe quelle langue et imaginez 3 à 5 fins ensemble.",
+    "de": "Schreiben Sie eine Geschichte in jeder Sprache und entwickeln Sie gemeinsam 3–5 Enden.",
+    "pt": "Escreva uma história em qualquer idioma e crie de 3 a 5 finais colaborativos.",
+    "it": "Scrivi una storia in qualsiasi lingua e crea insieme da 3 a 5 finali alternativi.",
+    "ru": "Начните историю на любом языке и создайте вместе с игроками 3–5 разных финалов.",
+    "he": "כתבו סיפור בכל שפה וצרו יחד עם שחקנים מהעולם 3 עד 5 סופים מפתיעים.",
+    "ko": "어떤 언어로든 이야기를 시작하고 전 세계 유저와 3~5가지 결말을 만들어 보세요.",
+    "ja": "好きな言語で物語を始め、世界中のプレイヤーと3〜5通りの結末を共作。",
+    "zh": "用任意语言开启故事，与全球玩家共创3至5种精彩结局。"
+  },
+  "description": {
+    "en": "A global collaborative storytelling game. One player starts a short story in any language, AI translates it into English, and players around the world branch the plot into 3 to 5 unique endings—while everyone reads the complete stories in their preferred language.",
+    "es": "Un juego colaborativo global de relatos. Un jugador empieza una historia corta en cualquier idioma, la IA la traduce al inglés y jugadores de todo el mundo continúan la trama creando de 3 a 5 finales únicos, legibles en el idioma de cada usuario.",
+    "fr": "Un jeu narratif collaboratif mondial. Un joueur commence une courte histoire dans sa langue, l’IA la traduit en anglais et des joueurs du monde entier poursuivent l’intrigue vers 3 à 5 fins originales, lisibles dans la langue de chacun.",
+    "de": "Ein weltweites kooperatives Erzählspiel. Ein Spieler startet eine Kurzgeschichte in beliebiger Sprache, KI übersetzt sie ins Englische und andere Spieler entwickeln 3 bis 5 verschiedene Enden – jeder liest die Geschichten in seiner Wunschsprache.",
+    "pt": "Um jogo colaborativo global de histórias. Um jogador inicia um conto em qualquer idioma, a IA traduz para o inglês e jogadores do mundo todo criam de 3 a 5 finais diferentes — com leitura no idioma preferido de cada pessoa.",
+    "it": "Un gioco narrativo collaborativo globale. Un giocatore inizia un breve racconto in qualsiasi lingua, l’IA lo traduce in inglese e giocatori di tutto il mondo sviluppano da 3 a 5 finali diversi, leggibili nella propria lingua preferita.",
+    "ru": "Международная игра совместного сочинения историй. Первый игрок пишет начало на любом языке, ИИ переводит его на английский, а другие участники развивают сюжет в 3–5 разных финалов — при этом каждый читает историю на своём языке.",
+    "he": "משחק סיפורים שיתופי עולמי: משתמש אחד מתחיל סיפור קצר בכל שפה, בינה מלאכותית מתרגמת אותו לאנגלית, ושחקנים אחרים ממשיכים את העלילה ויוצרים 3 עד 5 סופים שונים — כשכל אחד קורא את הסיפור בשפה המועדפת עליו.",
+    "ko": "글로벌 협동 스토리텔링 게임입니다. 한 플레이어가 원하는 언어로 짧은 이야기를 시작하면 AI가 영어로 번역하고, 다른 사용자들이 줄거리를 이어가 3~5개의 결말을 완성하며 누구나 자신의 언어로 읽을 수 있습니다.",
+    "ja": "世界中で楽しめる共同ストーリー創作ゲーム。誰かが好きな言語で物語を始めるとAIが英語へ翻訳し、他のプレイヤーが続きを書いて3〜5通りの結末を作成。すべての物語を自分の好みの言語で読めます。",
+    "zh": "全球协作故事创作游戏。一位玩家用任意语言写下故事开头，AI 将其翻译为英文，世界各地的玩家继续接龙，最终发展出 3 至 5 种不同结局——每位读者都能用自己偏好的语言畅读。"
+  },
+  "order": 9,
+  "visible": true
+}
