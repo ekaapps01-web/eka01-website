@@ -9,10 +9,30 @@
   "instructionalVideoUrl": "https://youtu.be/9H4Hm3VrhNs",
   "featured": true,
   "tagline": {
-    "en": "Automatic Bluetooth car companion with spoken backseat safety alerts, parking shortcuts, and 1-tap navigation."
+    "en": "Automatic Bluetooth car companion with spoken backseat safety alerts, parking shortcuts, and 1-tap navigation.",
+    "es": "Asistente automático Bluetooth para el coche con alertas habladas de seguridad, accesos de aparcamiento y navegación en 1 toque.",
+    "fr": "Compagnon Bluetooth automatique pour voiture avec alertes vocales de sécurité, raccourcis parking et navigation en 1 clic.",
+    "de": "Automatischer Bluetooth-Fahrbegleiter mit gesprochenen Rücksitz-Warnungen, Park-Shortcuts und 1-Tap-Navigation.",
+    "pt": "Assistente Bluetooth automático para carro com alertas de voz de segurança, atalhos de estacionamento e navegação em 1 toque.",
+    "it": "Assistente Bluetooth automatico per auto con avvisi vocali di sicurezza, scorciatoie parcheggio e navigazione in 1 tocco.",
+    "ru": "Автоматический Bluetooth-помощник в авто с голосовыми напоминаниями о безопасности, парковкой и навигацией в 1 касание.",
+    "he": "עוזר נהיגה אוטומטי ב-Bluetooth עם התראות קוליות לבטיחות במושב האחורי, קיצורי דרך לחניה וניווט בנגיעה אחת.",
+    "ko": "음성 뒷좌석 안전 알림, 주차 바로가기, 원탭 내비게이션을 제공하는 자동 블루투스 차량 동반자.",
+    "ja": "音声の後部座席安全アラート、駐車アプリ連携、ワンタップナビを備えた自動Bluetoothドライブパートナー。",
+    "zh": "支持蓝牙自动启动、语音后座安全提醒、停车快捷入口和一键导航的车载助手。"
   },
   "description": {
-    "en": "CarDrive Auto: Help Drivers Remember What Matters is a lightweight, zero-touch Android driving assistant and Bluetooth car launcher built to work in any vehicle—no official Android Auto system required.\n\nThe moment your phone connects to your car's Bluetooth during your preset operating hours, CarDrive Auto wakes up automatically: playing a reminder not to forget to pay for parking, boosting screen brightness for clear daytime visibility, and putting Waze or Google Maps one tap away. When you arrive and turn off the engine (Bluetooth disconnect), it speaks essential safety alerts helping you never leave children, pets, belongings, or important items behind—while instantly offering shortcuts to parking apps (such as EasyPark, PayByPhone, or ParkMobile) and reminding you to take a picture of the parking spot or save your GPS parking spot in one tap."
+    "en": "CarDrive Auto: Help Drivers Remember What Matters is a lightweight, zero-touch Android driving assistant and Bluetooth car launcher built to work in any vehicle—no official Android Auto system required.\n\nThe moment your phone connects to your car's Bluetooth during your preset operating hours, CarDrive Auto wakes up automatically: playing a reminder not to forget to pay for parking, boosting screen brightness for clear daytime visibility, and putting Waze or Google Maps one tap away. When you arrive and turn off the engine (Bluetooth disconnect), it speaks essential safety alerts helping you never leave children, pets, belongings, or important items behind—while instantly offering shortcuts to parking apps (such as EasyPark, PayByPhone, or ParkMobile) and reminding you to take a picture of the parking spot or save your GPS parking spot in one tap.",
+    "es": "CarDrive Auto: Help Drivers Remember What Matters es un asistente de conducción Android ligero y sin contacto que funciona en cualquier vehículo mediante Bluetooth, sin necesidad de Android Auto integrado.\n\nEn cuanto tu teléfono se conecta al Bluetooth del coche dentro del horario configurado, CarDrive Auto se activa automáticamente: reproduce recordatorios (como no olvidar pagar el aparcamiento), aumenta el brillo de la pantalla para ver claramente de día y deja Waze o Google Maps a un toque. Al apagar el motor (desconexión Bluetooth), reproduce alertas habladas esenciales para no olvidar nunca a niños, mascotas ni pertenencias, ofrece accesos directos a apps de aparcamiento (como EasyPark, PayByPhone o ParkMobile) y te recuerda hacer una foto o guardar la ubicación GPS con un toque.",
+    "fr": "CarDrive Auto: Help Drivers Remember What Matters est un assistant de conduite Android léger et entièrement automatique fonctionnant dans tout véhicule équipé du Bluetooth, sans nécessiter Android Auto.\n\nDès que votre téléphone se connecte au Bluetooth de la voiture durant vos horaires définis, CarDrive Auto s'active automatiquement : rappel de paiement de stationnement, luminosité augmentée pour une lisibilité parfaite en journée et accès en un clic à Waze ou Google Maps. À l'arrêt du moteur (déconnexion Bluetooth), il énonce des alertes de sécurité essentielles pour ne jamais oublier enfants, animaux ou effets personnels, propose des raccourcis vers vos apps de stationnement (EasyPark, PayByPhone, ParkMobile) et vous rappelle de photographier la place ou d'enregistrer votre position GPS en un geste.",
+    "de": "CarDrive Auto: Help Drivers Remember What Matters ist ein schlanker, berührungsloser Android-Fahrassistent und Bluetooth-Car-Launcher für jedes Fahrzeug—ganz ohne eingebautes Android Auto.\n\nSobald sich Ihr Smartphone innerhalb Ihrer festgelegten Betriebszeiten mit dem Auto-Bluetooth verbindet, wacht CarDrive Auto automatisch auf: erinnert ans Parkbezahlen, erhöht die Displayhelligkeit für beste Tagessichtbarkeit und bringt Waze oder Google Maps auf einen Tipp. Beim Ausschalten des Motors (Bluetooth-Trennung) spricht die App wichtige Sicherheitswarnungen aus, damit Kinder, Haustiere oder Wertsachen nie vergessen werden—und zeigt sofort Shortcuts zu Park-Apps (wie EasyPark, PayByPhone oder ParkMobile) sowie eine Erinnerung für ein Parkplatzfoto oder 1-Tap-GPS-Speicherung.",
+    "pt": "CarDrive Auto: Help Drivers Remember What Matters é um assistente de direção Android leve e automático via Bluetooth que funciona em qualquer veículo—sem precisar de Android Auto nativo.\n\nAssim que o celular conecta ao Bluetooth do carro nos horários definidos, o CarDrive Auto desperta automaticamente: reproduz um lembrete para não esquecer o pagamento do estacionamento, aumenta o brilho da tela para visibilidade diurna e deixa Waze ou Google Maps a um toque. Ao desligar o motor (desconexão Bluetooth), emite alertas falados essenciais para nunca esquecer crianças, pets ou pertences—oferecendo atalhos imediatos para apps de estacionamento (como EasyPark, PayByPhone ou ParkMobile) e lembrando você de fotografar a vaga ou salvar a localização GPS em um toque.",
+    "it": "CarDrive Auto: Help Drivers Remember What Matters è un assistente di guida Android leggero e automatico via Bluetooth progettato per funzionare su qualsiasi veicolo, senza bisogno di Android Auto integrato.\n\nAppena lo smartphone si collega al Bluetooth dell'auto negli orari impostati, CarDrive Auto si avvia da solo: ricorda di non dimenticare il pagamento del parcheggio, aumenta la luminosità dello schermo per la guida diurna e mette Waze o Google Maps a un tocco. Quando spegni il motore (disconnessione Bluetooth), pronuncia avvisi di sicurezza essenziali per non dimenticare mai bambini, animali o oggetti personali, offrendo scorciatoie rapide alle app di parcheggio (EasyPark, PayByPhone, ParkMobile) e ricordandoti di fotografare il posto auto o salvare la posizione GPS in un tocco.",
+    "ru": "CarDrive Auto: Help Drivers Remember What Matters — лёгкий автоматический Android-помощник и Bluetooth-лаунчер для любого автомобиля, не требующий встроенного Android Auto.\n\nКак только телефон подключается к Bluetooth автомобиля в заданные вами часы, CarDrive Auto запускается сам: напоминает не забыть оплатить парковку, повышает яркость экрана для отличной видимости днём и выводит Waze или Google Maps в одно касание. Когда вы глушите двигатель (отключение Bluetooth), приложение озвучивает важные напоминания, чтобы никогда не забыть в салоне детей, питомцев или вещи, сразу предлагает ярлыки парковочных приложений (EasyPark, PayByPhone, ParkMobile) и напоминает сфотографировать место или сохранить GPS-точку парковки одним нажатием.",
+    "he": "CarDrive Auto: Help Drivers Remember What Matters היא אפליקציית עזר קלה ואוטומטית לנהיגה באנדרואיד הפועלת בכל רכב באמצעות Bluetooth — ללא צורך במערכת Android Auto מובנית.\n\nברגע שהטלפון מתחבר ל-Bluetooth של הרכב בשעות הפעילות שהגדרתם, CarDrive Auto מופעלת אוטומטית: משמיעה תזכורת לא לשכוח לשלם על חניה, מגבירה את בהירות המסך לראייה ברורה ביום ומציבה את Waze או Google Maps במרחק נגיעה אחת. בכיבוי המנוע (ניתוק Bluetooth), האפליקציה משמיעה התראות בטיחות חיוניות כדי שלעולם לא תשכחו ילדים, חיות מחמד או חפצים חשובים — ומציגה מיד קיצורי דרך לאפליקציות חניה (כגון EasyPark, PayByPhone או ParkMobile) ותזכורת לצלם את מקום החניה או לשמור מיקום GPS בנגיעה אחת.",
+    "ko": "CarDrive Auto: Help Drivers Remember What Matters는 Android Auto가 없는 모든 차량에서 블루투스만으로 자동 작동하는 가벼운 운전 도우미 앱입니다.\n\n설정한 운영 시간 동안 휴대폰이 차량 블루투스에 연결되면 CarDrive Auto가 자동으로 깨어나 주차 결제 알림을 안내하고, 주간 시인성을 위해 화면 밝기를 높이며, Waze나 Google 지도를 원탭으로 실행할 수 있게 해줍니다. 도착해 시동을 끄면(블루투스 해제) 아이, 반려동물, 소지품을 차에 두고 내리지 않도록 음성 안전 알림을 들려주며 EasyPark·PayByPhone·ParkMobile 같은 주차 앱 바로가기와 주차 위치 사진 촬영·원탭 GPS 저장 알림을 즉시 제공합니다.",
+    "ja": "CarDrive Auto: Help Drivers Remember What Matters は、Android Auto 非搭載の車でもBluetooth接続だけで自動起動する軽量なAndroidドライブアシスタントです。\n\n設定した稼働時間帯に車のBluetoothへ接続すると自動で起動し、駐車料金の支払い忘れ防止リマインダーを再生、日中でも見やすいよう画面輝度を上げ、WazeやGoogleマップをワンタップで開ける状態にします。到着してエンジンを切る（Bluetooth切断）と、子ども・ペット・荷物の置き忘れを防ぐ音声安全アラートを流し、EasyPark・PayByPhone・ParkMobileなどの駐車アプリへのショートカットや、駐車場所の写真撮影・ワンタップGPS保存を案内します。",
+    "zh": "CarDrive Auto: Help Drivers Remember What Matters 是一款轻量级、零手动操作的 Android 蓝牙车载助手，适用于任何带蓝牙的车辆，无需内置 Android Auto。\n\n在您预设的运行时间内，手机一连接车载蓝牙，CarDrive Auto 就会自动唤醒：语音提醒勿忘支付停车费、调高屏幕亮度以保证白天清晰可见，并将 Waze 或 Google 地图置于一键可达位置。抵达熄火（蓝牙断开）时，它会立即播报安全语音提醒，帮助您绝不遗忘儿童、宠物或重要物品，同时弹出停车应用快捷入口（如 EasyPark、PayByPhone、ParkMobile），并提醒您拍照记录车位或一键保存 GPS 停车位置。"
   },
   "problemsSolved": {
     "en": [
@@ -32,6 +52,186 @@
         "problem": "Driving a car that does not have built-in Android Auto—or wanting a simpler, faster driving routine.",
         "solution": "Works independently of Android Auto in any vehicle with Bluetooth, running cleanly on-device with zero clutter."
       }
+    ],
+    "es": [
+      {
+        "problem": "Olvidar niños, mascotas, bolsos, teléfonos o documentos importantes en el coche en días ajetreados, o olvidar tareas pendientes durante el trayecto.",
+        "solution": "Reproduce advertencias habladas inmediatas y alertas de voz personalizadas al desconectarse el Bluetooth del coche, y además reproduce los recordatorios personales grabados antes de conducir."
+      },
+      {
+        "problem": "Manipular el teléfono antes de cada viaje para subir el brillo y abrir Waze o Google Maps.",
+        "solution": "Se activa automáticamente al conectarse al Bluetooth del coche en tu horario elegido, aumenta el brillo de pantalla y deja tus apps de navegación a un solo toque."
+      },
+      {
+        "problem": "Olvidar activar apps de pago de aparcamiento o no recordar en qué calle o planta aparcaste.",
+        "solution": "Muestra accesos directos a tus apps de aparcamiento (EasyPark, PayByPhone, ParkMobile y más) al desconectar y te recuerda hacer una foto o guardar tu ubicación GPS exacta con un toque."
+      },
+      {
+        "problem": "Conducir un vehículo sin Android Auto integrado o buscar una rutina de conducción más rápida y sencilla.",
+        "solution": "Funciona de forma independiente de Android Auto en cualquier coche con Bluetooth, sin complicaciones."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Oublier des enfants, animaux, sacs, téléphones ou documents dans la voiture lors de journées chargées, ou oublier ce que l'on devait faire pendant le trajet.",
+        "solution": "Diffuse immédiatement des alertes vocales de sécurité et des rappels personnalisés dès la déconnexion Bluetooth, et lit aussi les mémos personnels enregistrés avant le départ."
+      },
+      {
+        "problem": "Manipuler son téléphone avant chaque trajet pour augmenter la luminosité et lancer Waze ou Google Maps.",
+        "solution": "S'active automatiquement à la connexion Bluetooth dans vos horaires définis, booste la luminosité et place vos apps de navigation à un clic."
+      },
+      {
+        "problem": "Oublier d'activer son application de stationnement ou oublier la rue ou le niveau du parking.",
+        "solution": "Affiche automatiquement vos raccourcis parking (EasyPark, PayByPhone, ParkMobile, etc.) à la déconnexion et vous rappelle de photographier votre place ou d'enregistrer le point GPS en un tap."
+      },
+      {
+        "problem": "Conduire un véhicule dépourvu d'Android Auto intégré ou souhaiter une routine plus simple et rapide.",
+        "solution": "Fonctionne indépendamment d'Android Auto dans tout véhicule doté du Bluetooth, directement sur votre appareil."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Kinder, Haustiere, Taschen, Handys oder wichtige Unterlagen im hektischen Alltag im Auto zu vergessen—oder Dinge, die man während der Fahrt erledigen wollte.",
+        "solution": "Spielt sofort gesprochene Sicherheitswarnungen und eigene Sprachhinweise beim Trennen des Auto-Bluetooths ab und liest zudem persönliche Memos vor, die vor der Fahrt aufgenommen wurden."
+      },
+      {
+        "problem": "Vor jeder Fahrt am Handy herumzutippen, um die Helligkeit zu erhöhen und Waze oder Google Maps zu öffnen.",
+        "solution": "Aktiviert sich innerhalb Ihrer Betriebszeiten automatisch per Auto-Bluetooth, erhöht die Displayhelligkeit und legt Ihre Navigations-Apps auf einen Tipp bereit."
+      },
+      {
+        "problem": "Zu vergessen, die Park-App zu starten—oder nicht mehr zu wissen, in welcher Straße oder Parkhaus-Ebene man geparkt hat.",
+        "solution": "Zeigt beim Trennen automatisch Shortcuts zu Park-Apps (EasyPark, PayByPhone, ParkMobile u. a.) an und erinnert an ein Parkplatzfoto oder das 1-Tap-Speichern der GPS-Position."
+      },
+      {
+        "problem": "Ein Auto ohne eingebautes Android Auto zu fahren oder sich eine einfachere, schnellere Routine zu wünschen.",
+        "solution": "Funktioniert unabhängig von Android Auto in jedem Fahrzeug mit Bluetooth—schnell, übersichtlich und direkt auf dem Gerät."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Esquecer crianças, pets, bolsas, celulares ou documentos importantes no carro na correria—ou esquecer compromissos durante o trajeto.",
+        "solution": "Reproduz avisos falados imediatos e alertas personalizados assim que o Bluetooth do carro desconecta, além de reproduzir recados pessoais gravados antes de sair."
+      },
+      {
+        "problem": "Mexer no celular antes de cada viagem para aumentar o brilho e abrir Waze ou Google Maps.",
+        "solution": "Ativa automaticamente ao conectar no Bluetooth do carro nos horários escolhidos, aumenta o brilho da tela e deixa os apps de navegação a um toque."
+      },
+      {
+        "problem": "Esquecer de ativar apps de estacionamento pago ou esquecer a rua ou o andar da garagem onde estacionou.",
+        "solution": "Mostra atalhos rápidos para seus apps de estacionamento (EasyPark, PayByPhone, ParkMobile e outros) ao desconectar e lembra de tirar foto da vaga ou salvar o ponto GPS com um toque."
+      },
+      {
+        "problem": "Dirigir um carro sem Android Auto integrado ou querer uma rotina de direção mais simples e rápida.",
+        "solution": "Funciona de forma independente do Android Auto em qualquer veículo com Bluetooth, de forma limpa e direta no aparelho."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Dimenticare bambini, animali, borse, telefoni o documenti in auto nelle giornate frenetiche—o scordare cose da fare durante il tragitto.",
+        "solution": "Riproduce subito avvisi vocali di sicurezza e promemoria personalizzati appena il Bluetooth dell'auto si disconnette, oltre a leggere i promemoria vocali registrati prima della partenza."
+      },
+      {
+        "problem": "Armeggiare col telefono prima di ogni guida per alzare la luminosità e aprire Waze o Google Maps.",
+        "solution": "Si attiva automaticamente alla connessione Bluetooth negli orari impostati, alza la luminosità dello schermo e rende le app di navigazione accessibili con un tocco."
+      },
+      {
+        "problem": "Dimenticare di avviare le app di pagamento parcheggio o non ricordare strada o piano del garage.",
+        "solution": "Mostra scorciatoie rapide per le app di parcheggio (EasyPark, PayByPhone, ParkMobile e altre) alla disconnessione e ricorda di scattare una foto o salvare il punto GPS in un tocco."
+      },
+      {
+        "problem": "Guidare un'auto senza Android Auto integrato o desiderare una routine di guida più semplice e veloce.",
+        "solution": "Funziona in modo indipendente da Android Auto su qualsiasi veicolo con Bluetooth, in modo pulito e immediato."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Забыть в машине детей, питомцев, сумки, телефон или важные документы в спешке — или забыть дела, которые планировали на поездку.",
+        "solution": "Мгновенно озвучивает предупреждения о безопасности и ваши голосовые напоминания при отключении Bluetooth автомобиля, а также воспроизводит личные заметки, записанные перед поездкой."
+      },
+      {
+        "problem": "Перед каждой поездкой вручную повышать яркость экрана и искать Waze или Google Maps.",
+        "solution": "Автоматически активируется при подключении к Bluetooth авто в заданные часы, повышает яркость и выводит навигаторы на один тап."
+      },
+      {
+        "problem": "Забыть оплатить парковку через приложение или забыть улицу и уровень паркинга.",
+        "solution": "При отключении сразу показывает ярлыки парковочных приложений (EasyPark, PayByPhone, ParkMobile и др.) и напоминает сфотографировать место или сохранить точную GPS-точку одним нажатием."
+      },
+      {
+        "problem": "Водить автомобиль без встроенного Android Auto или хотеть более простой и быстрый режим поездки.",
+        "solution": "Работает независимо от Android Auto в любом автомобиле с Bluetooth — чисто и без лишнего."
+      }
+    ],
+    "he": [
+      {
+        "problem": "לשכוח ילדים, חיות מחמד, תיקים, טלפונים או מסמכים חשובים ברכב בשגרה עמוסה — או לשכוח דברים שצריך לעשות במהלך הנסיעה.",
+        "solution": "משמיעה מיד אזהרות בטיחות קוליות והתראות מותאמות אישית ברגע שה-Bluetooth מתנתק, ובנוסף מזכירה מה שרציתם לזכור בנסיעה על ידי השמעת תזכורות אישיות שהקלטתם מראש."
+      },
+      {
+        "problem": "להתעסק בטלפון לפני כל נסיעה כדי להגביר בהירות ולפתוח את Waze או Google Maps.",
+        "solution": "מופעלת אוטומטית בחיבור ל-Bluetooth של הרכב בשעות שבחרתם, מגבירה את בהירות המסך ומנגישה את אפליקציות הניווט בנגיעה אחת."
+      },
+      {
+        "problem": "לשכוח להפעיל אפליקציית תשלום חניה — או לשכוח באיזה רחוב או קומה בחניון חניתם.",
+        "solution": "מציגה אוטומטית קיצורי דרך לאפליקציות חניה (EasyPark, PayByPhone, ParkMobile ועוד) עם הניתוק ומזכירה לצלם את מקום החניה או לשמור מיקום GPS מדויק בנגיעה אחת."
+      },
+      {
+        "problem": "לנהוג ברכב שאין בו Android Auto מובנה — או לרצות שגרת נהיגה פשוטה ומהירה יותר.",
+        "solution": "פועלת באופן עצמאי לחלוטין מ-Android Auto בכל רכב עם Bluetooth, בצורה נקייה ומהירה על המכשיר."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "바쁜 일상 속에서 차 안에 아이, 반려동물, 가방, 휴대폰, 중요 서류를 두고 내리거나 운전 중 처리할 일을 잊어버립니다.",
+        "solution": "차량 블루투스 연결이 끊어지는 즉시 음성 안전 경고와 맞춤 알림을 재생하며, 출발 전에 녹음해 둔 개인 메모도 운전 중 들려줘 중요한 일을 기억하도록 돕습니다."
+      },
+      {
+        "problem": "매번 출발 전 화면 밝기를 높이고 Waze나 Google 지도를 여는 번거로움.",
+        "solution": "설정한 시간대에 차량 블루투스가 연결되면 자동 활성화되어 화면 밝기를 높이고 내비게이션 앱을 원탭으로 띄워줍니다."
+      },
+      {
+        "problem": "주차 결제 앱 실행을 깜빡하거나 어느 거리·주차장 층에 주차했는지 잊어버립니다.",
+        "solution": "블루투스 해제 시 EasyPark·PayByPhone·ParkMobile 등 주차 앱 바로가기를 자동으로 띄우고 주차 공간 사진 촬영이나 원탭 GPS 위치 저장을 안내합니다."
+      },
+      {
+        "problem": "내장 Android Auto가 없는 차량을 운전하거나 더 간편하고 빠른 주행 루틴을 원합니다.",
+        "solution": "Android Auto와 무관하게 블루투스가 있는 모든 차량에서 기기 내 단독으로 깔끔하게 작동합니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "忙しい日常の中で子ども・ペット・バッグ・スマホ・重要書類を車内に置き忘れたり、運転中にやりたかった用事を忘れたりします。",
+        "solution": "車のBluetooth切断と同時に音声安全アラートやカスタム通知を再生し、出発前に録音した個人メモも再生して大切な用事を思い出させてくれます。"
+      },
+      {
+        "problem": "毎回出発前に画面の明るさを上げてWazeやGoogleマップを開く手間。",
+        "solution": "設定時間帯に車のBluetoothへ接続すると自動で起動し、輝度を上げてナビアプリをワンタップで使えるようにします。"
+      },
+      {
+        "problem": "駐車料金アプリの起動を忘れたり、停めた通りや駐車場の階を忘れてしまいます。",
+        "solution": "切断時にEasyPark・PayByPhone・ParkMobileなどのショートカットを自動表示し、駐車場所の写真撮影やワンタップGPS保存をリマインドします。"
+      },
+      {
+        "problem": "Android Auto非搭載の車に乗っている、またはもっとシンプルで速いドライブ習慣が欲しい。",
+        "solution": "Android Autoに依存せず、Bluetooth搭載のあらゆる車ですっきり快適に動作します。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "忙碌分心时容易把孩子、宠物、包、手机或重要文件忘在车里，或者在开车途中忘记原本要办的事。",
+        "solution": "车载蓝牙断开瞬间立即播报语音安全警告和自定义提醒，并可播放行前录制的个人备忘录，帮您记起驾驶途中需要处理的事项。"
+      },
+      {
+        "problem": "每次开车前都要手动调高屏幕亮度、再找 Waze 或 Google 地图。",
+        "solution": "在设定的运行时间内连接车载蓝牙即可自动唤醒，调高白天屏幕亮度，让导航应用一键直达。"
+      },
+      {
+        "problem": "忘记打开停车缴费应用，或者忘记车停在哪条街或车库第几层。",
+        "solution": "蓝牙断开后自动弹出常用停车应用快捷方式（EasyPark、PayByPhone、ParkMobile 等），并提醒您拍照记录车位或一键保存精准 GPS 位置。"
+      },
+      {
+        "problem": "车辆没有内置 Android Auto，或希望拥有更简洁快速的用车体验。",
+        "solution": "完全不依赖 Android Auto，在任何带蓝牙的车辆上均可干净流畅地本地运行。"
+      }
     ]
   },
   "features": {
@@ -42,6 +242,86 @@
       "1-tap quick launch for Waze, Google Maps, and other navigation apps plus automatic daytime brightness boost",
       "Instant Parking Assistant on disconnect with shortcuts to EasyPark, PayByPhone, ParkMobile, parking photo reminder, and 1-tap GPS parking location saving",
       "Works in any Bluetooth-equipped vehicle—completely independent of Google Android Auto"
+    ],
+    "es": [
+      "Detección automática por Bluetooth dentro del horario configurado, sin inicio manual",
+      "Alertas habladas y recordatorios al iniciar, durante o al finalizar tu trayecto",
+      "Avisos de seguridad para el asiento trasero y notas de voz personales al desconectar para no olvidar niños, mascotas ni pertenencias",
+      "Inicio rápido en 1 toque para Waze, Google Maps y otros navegadores, más aumento automático de brillo diurno",
+      "Asistente de aparcamiento instantáneo al desconectar con accesos a EasyPark, PayByPhone, ParkMobile, recordatorio de foto y guardado GPS en 1 toque",
+      "Funciona en cualquier vehículo con Bluetooth, completamente independiente de Google Android Auto"
+    ],
+    "fr": [
+      "Détection Bluetooth automatique selon vos horaires prédéfinis—aucun lancement manuel",
+      "Alertes vocales et rappels au départ, pendant le trajet et à l'arrivée",
+      "Alertes de sécurité banquette arrière et mémos vocaux personnels à la déconnexion pour ne jamais oublier enfants, animaux ou objets",
+      "Lancement en 1 clic de Waze, Google Maps et autres GPS, avec hausse automatique de la luminosité de jour",
+      "Assistant parking instantané à la déconnexion : raccourcis EasyPark, PayByPhone, ParkMobile, rappel photo et sauvegarde GPS en 1 tap",
+      "Compatible avec tout véhicule équipé du Bluetooth, totalement indépendant de Google Android Auto"
+    ],
+    "de": [
+      "Automatische Bluetooth-Erkennung innerhalb festgelegter Betriebszeiten—kein manuelles Starten nötig",
+      "Gesprochene Hinweise und Erinnerungen zu Beginn, während und am Ende der Fahrt",
+      "Rücksitz-Sicherheitswarnungen und persönliche Sprachmemos beim Trennen, damit Kinder, Haustiere und Gegenstände nie zurückbleiben",
+      "1-Tap-Schnellstart für Waze, Google Maps und weitere Navigations-Apps plus automatische Tageshelligkeit",
+      "Sofortiger Parkassistent beim Trennen mit Shortcuts zu EasyPark, PayByPhone, ParkMobile, Parkfoto-Hinweis und 1-Tap-GPS-Speicherung",
+      "Funktioniert in jedem Fahrzeug mit Bluetooth—völlig unabhängig von Google Android Auto"
+    ],
+    "pt": [
+      "Detecção automática via Bluetooth dentro dos horários definidos—sem abertura manual",
+      "Alertas falados e lembretes ao iniciar, durante ou ao encerrar sua viagem",
+      "Avisos de segurança do banco traseiro e recados pessoais ao desconectar para nunca deixar crianças, pets ou pertences para trás",
+      "Abertura rápida em 1 toque para Waze, Google Maps e outros navegadores, mais brilho diurno automático",
+      "Assistente de estacionamento instantâneo ao desconectar com atalhos para EasyPark, PayByPhone, ParkMobile, lembrete de foto e GPS em 1 toque",
+      "Funciona em qualquer veículo com Bluetooth—totalmente independente do Google Android Auto"
+    ],
+    "it": [
+      "Rilevamento Bluetooth automatico negli orari prestabiliti—nessun avvio manuale richiesto",
+      "Avvisi vocali e promemoria all'inizio, durante e al termine della guida",
+      "Avvisi di sicurezza sedile posteriore e memo vocali personali alla disconnessione per non dimenticare bambini, animali o oggetti",
+      "Avvio rapido in 1 tocco per Waze, Google Maps e altri navigatori, più aumento automatico della luminosità diurna",
+      "Assistente parcheggio istantaneo alla disconnessione con scorciatoie per EasyPark, PayByPhone, ParkMobile, promemoria foto e salvataggio GPS in 1 tocco",
+      "Funziona su qualsiasi veicolo con Bluetooth—del tutto indipendente da Google Android Auto"
+    ],
+    "ru": [
+      "Автоматическое определение Bluetooth автомобиля в заданные часы — без ручного запуска",
+      "Голосовые оповещения и напоминания в начале, во время и в конце поездки",
+      "Предупреждения о безопасности на заднем сиденье и личные голосовые заметки при отключении, чтобы не забыть детей, питомцев и вещи",
+      "Запуск Waze, Google Maps и других навигаторов в 1 касание плюс автоматическое повышение дневной яркости",
+      "Мгновенный помощник парковки при отключении: ярлыки EasyPark, PayByPhone, ParkMobile, напоминание о фото и сохранение GPS в 1 касание",
+      "Работает в любом автомобиле с Bluetooth — полностью независимо от Google Android Auto"
+    ],
+    "he": [
+      "זיהוי Bluetooth אוטומטי בשעות פעילות מוגדרות מראש — ללא הפעלה ידנית",
+      "התראות קוליות ותזכורות בתחילת הנסיעה, במהלכה ובסיומה",
+      "אזהרות בטיחות למושב האחורי ותזכורות קוליות אישיות בניתוק כדי שלעולם לא יישכחו ילדים, חיות מחמד או חפצים",
+      "הפעלה מהירה בנגיעה אחת ל-Waze, Google Maps ואפליקציות ניווט נוספות עם הגברת בהירות אוטומטית ביום",
+      "עוזר חניה מיידי בניתוק עם קיצורי דרך ל-EasyPark, PayByPhone ו-ParkMobile, תזכורת לצילום ושמירת מיקום GPS בנגיעה",
+      "עובדת בכל רכב עם Bluetooth — באופן עצמאי לחלוטין מ-Google Android Auto"
+    ],
+    "ko": [
+      "설정한 운영 시간 내 자동 블루투스 감지—수동 실행 불필요",
+      "주행 시작·주행 중·종료 시 음성 알림 및 리마인더 제공",
+      "연결 해제 시 뒷좌석 안전 경고 및 개인 음성 메모로 아이·반려동물·소지품 방치 예방",
+      "Waze·Google 지도 등 내비게이션 원탭 실행 및 주간 자동 화면 밝기 향상",
+      "연결 해제 시 EasyPark·PayByPhone·ParkMobile 바로가기, 주차 사진 알림, 원탭 GPS 저장을 제공하는 즉시 주차 도우미",
+      "Google Android Auto와 무관하게 블루투스가 있는 모든 차량에서 작동"
+    ],
+    "ja": [
+      "設定した時間帯での自動Bluetooth検出—手動起動不要",
+      "出発時・運転中・到着時の音声アラートとリマインダー",
+      "切断時の後部座席安全警告と個人ボイスメモで、子ども・ペット・荷物の置き忘れを防止",
+      "Waze・Googleマップなどナビアプリのワンタップ起動と日中自動輝度アップ",
+      "切断時にEasyPark・PayByPhone・ParkMobile連携、駐車写真リマインダー、ワンタップGPS保存を表示する駐車アシスタント",
+      "Google Android Autoに依存せず、Bluetooth搭載のあらゆる車で動作"
+    ],
+    "zh": [
+      "在预设运行时间内自动检测车载蓝牙，无需手动启动",
+      "出发、驾驶途中及行程结束时的语音提醒与播报",
+      "断开蓝牙时触发后座安全警示与个人语音备忘，防止遗落儿童、宠物或随身物品",
+      "一键快速启动 Waze、Google 地图等导航应用，并自动提升白天屏幕亮度",
+      "熄火断开即弹出停车助手：集成 EasyPark、PayByPhone、ParkMobile 快捷入口、拍照提醒与一键 GPS 车位保存",
+      "适用于任何配备蓝牙的车辆，完全独立于 Google Android Auto"
     ]
   },
   "instructions": {
@@ -65,6 +345,226 @@
       {
         "title": "Drive Hands-Free & Remember Your Parking Spot",
         "details": "From then on, everything runs automatically: connect to start driving mode with bright display and quick navigation, and upon parking, hear your safety reminders, launch your parking app, snap a photo of your parking spot, or tap once to save your GPS location."
+      }
+    ],
+    "es": [
+      {
+        "title": "Instala y selecciona el Bluetooth de tu coche",
+        "details": "Descarga CarDrive Auto desde Google Play, ábrela, concede los permisos de Bluetooth y Ubicación necesarios y elige el Bluetooth de tu coche de la lista de dispositivos emparejados."
+      },
+      {
+        "title": "Configura tu horario y recordatorios de voz",
+        "details": "Elige los días y horas en que CarDrive Auto debe activarse automáticamente y personaliza los recordatorios hablados para el inicio, el trayecto o el final del viaje."
+      },
+      {
+        "title": "Elige tus apps de navegación y aparcamiento",
+        "details": "Selecciona tu navegador preferido (como Waze o Google Maps) para abrirlo con un toque y elige tus apps locales de aparcamiento (EasyPark, PayByPhone o ParkMobile) para que aparezcan al aparcar."
+      },
+      {
+        "title": "Activa las alertas de seguridad y notas personales",
+        "details": "Activa los avisos al desconectar (para niños, mascotas o pertenencias) y graba notas personales antes de salir para escucharlas cuando las necesites."
+      },
+      {
+        "title": "Conduce sin distracciones y recuerda dónde aparcaste",
+        "details": "A partir de ahí todo es automático: al conectar se inicia el modo conducción con pantalla brillante y navegación rápida; al aparcar escuchas tus avisos, abres tu app de aparcamiento, haces una foto o guardas la ubicación GPS con un toque."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Installez et sélectionnez le Bluetooth de votre voiture",
+        "details": "Téléchargez CarDrive Auto sur Google Play, ouvrez l'app, accordez les autorisations Bluetooth et Localisation requises et sélectionnez votre voiture dans la liste des appareils jumelés."
+      },
+      {
+        "title": "Définissez vos horaires et rappels vocaux",
+        "details": "Choisissez les jours et heures d'activation automatique et personnalisez les rappels vocaux au départ, pendant la conduite ou à l'arrivée."
+      },
+      {
+        "title": "Choisissez vos apps de navigation et de stationnement",
+        "details": "Sélectionnez votre GPS favori (Waze ou Google Maps) pour un lancement en 1 clic et choisissez vos apps locales de stationnement (EasyPark, PayByPhone, ParkMobile) qui s'afficheront au moment de vous garer."
+      },
+      {
+        "title": "Activez les alertes banquette arrière et mémos personnels",
+        "details": "Activez les rappels de sécurité à la déconnexion (enfants, animaux, effets personnels) et enregistrez vos mémos avant le départ afin que CarDrive Auto les lise au bon moment."
+      },
+      {
+        "title": "Conduisez sereinement et retenez votre place de parking",
+        "details": "Tout devient automatique : la connexion lance le mode conduite avec écran lumineux et GPS rapide ; à l'arrêt, écoutez vos alertes, ouvrez votre app de parking, prenez une photo ou enregistrez la position GPS en un geste."
+      }
+    ],
+    "de": [
+      {
+        "title": "Installieren & Auto-Bluetooth auswählen",
+        "details": "Laden Sie CarDrive Auto bei Google Play herunter, öffnen Sie die App, erteilen Sie die erforderlichen Bluetooth- und Standortberechtigungen und wählen Sie Ihr Fahrzeug aus den gekoppelten Geräten."
+      },
+      {
+        "title": "Betriebszeiten & Begrüßungs-Erinnerungen festlegen",
+        "details": "Wählen Sie Tage und Uhrzeiten für die automatische Aktivierung und passen Sie gesprochene Hinweise für Start, Fahrt und Ankunft an."
+      },
+      {
+        "title": "Navigations- & Park-Apps festlegen",
+        "details": "Wählen Sie Ihre bevorzugte Navigations-App (z. B. Waze oder Google Maps) für den 1-Tap-Start sowie Ihre lokalen Park-Apps (EasyPark, PayByPhone oder ParkMobile) für die automatische Anzeige nach dem Parken."
+      },
+      {
+        "title": "Rücksitz-Warnungen & persönliche Memos aktivieren",
+        "details": "Schalten Sie Sicherheitswarnungen beim Trennen ein (für Kinder, Haustiere oder Wertsachen) und nehmen Sie vor Fahrtantritt persönliche Sprachmemos auf."
+      },
+      {
+        "title": "Freihändig fahren & Parkplatz einfach merken",
+        "details": "Ab sofort läuft alles automatisch: Beim Verbinden starten helles Display und Schnell-Navigation; beim Parken hören Sie Ihre Hinweise, öffnen Ihre Park-App, machen ein Foto oder speichern den GPS-Standort mit einem Tipp."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Instale e selecione o Bluetooth do seu carro",
+        "details": "Baixe o CarDrive Auto no Google Play, abra o app, conceda as permissões de Bluetooth e Localização necessárias e escolha o Bluetooth do seu carro na lista de dispositivos pareados."
+      },
+      {
+        "title": "Defina horários de funcionamento e lembretes",
+        "details": "Escolha os dias e horários para ativação automática e personalize os lembretes falados para o início, durante e o fim do trajeto."
+      },
+      {
+        "title": "Escolha seus apps de navegação e estacionamento",
+        "details": "Selecione seu app de navegação preferido (como Waze ou Google Maps) para abertura em 1 toque e escolha seus apps locais de estacionamento (EasyPark, PayByPhone ou ParkMobile) para aparecerem ao estacionar."
+      },
+      {
+        "title": "Ative alertas de segurança e recados pessoais",
+        "details": "Ligue os alertas ao desconectar (crianças, pets ou pertences pessoais) e grave recados pessoais antes de sair para ouvi-los quando precisar."
+      },
+      {
+        "title": "Dirija sem distrações e lembre onde estacionou",
+        "details": "A partir daí tudo roda automaticamente: ao conectar inicia o modo direção com tela brilhante e navegação rápida; ao estacionar, ouça seus lembretes, abra o app de estacionamento, tire uma foto da vaga ou salve o GPS com um toque."
+      }
+    ],
+    "it": [
+      {
+        "title": "Installa e seleziona il Bluetooth della tua auto",
+        "details": "Scarica CarDrive Auto da Google Play, apri l'app, concedi i permessi Bluetooth e Posizione richiesti e seleziona il sistema Bluetooth dell'auto tra i dispositivi associati."
+      },
+      {
+        "title": "Imposta orari operativi e promemoria vocali",
+        "details": "Scegli giorni e fasce orarie di attivazione automatica e personalizza i promemoria parlati per partenza, viaggio e arrivo."
+      },
+      {
+        "title": "Scegli le app di navigazione e parcheggio",
+        "details": "Seleziona l'app di navigazione preferita (come Waze o Google Maps) per l'avvio in 1 tocco e le app locali di parcheggio (EasyPark, PayByPhone o ParkMobile) da mostrare automaticamente quando parcheggi."
+      },
+      {
+        "title": "Attiva avvisi sedile posteriore e memo personali",
+        "details": "Attiva i promemoria di sicurezza alla disconnessione (bambini, animali o oggetti personali) e registra memo personali prima della guida per ascoltarli al momento giusto."
+      },
+      {
+        "title": "Guida senza distrazioni e ricorda il parcheggio",
+        "details": "Da quel momento è tutto automatico: alla connessione si attiva la modalità guida con schermo luminoso e navigazione rapida; al parcheggio ascolti gli avvisi, apri l'app di parcheggio, scatti una foto o salvi la posizione GPS con un tocco."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Установите приложение и выберите Bluetooth автомобиля",
+        "details": "Скачайте CarDrive Auto из Google Play, откройте приложение, выдайте разрешения Bluetooth и геолокации и выберите аудиосистему автомобиля из списка сопряжённых устройств."
+      },
+      {
+        "title": "Настройте часы работы и голосовые напоминания",
+        "details": "Выберите дни и часы автоматического запуска и настройте голосовые напоминания для старта, поездки и завершения маршрута."
+      },
+      {
+        "title": "Выберите приложения навигации и парковки",
+        "details": "Укажите любимый навигатор (например, Waze или Google Maps) для запуска в 1 касание и выберите местные приложения оплаты парковки (EasyPark, PayByPhone, ParkMobile), которые появятся при парковке."
+      },
+      {
+        "title": "Включите предупреждения безопасности и личные заметки",
+        "details": "Активируйте напоминания при отключении (о детях, питомцах и личных вещах) и записывайте голосовые заметки перед поездкой, чтобы приложение воспроизвело их в нужный момент."
+      },
+      {
+        "title": "Водите свободно и не теряйте место парковки",
+        "details": "Дальше всё работает само: при подключении включается режим вождения с ярким экраном и быстрым навигатором, а после парковки вы слышите напоминания, открываете приложение парковки, делаете фото места или сохраняете GPS-точку одним нажатием."
+      }
+    ],
+    "he": [
+      {
+        "title": "התקינו ובחרו את ה-Bluetooth של הרכב",
+        "details": "הורידו את CarDrive Auto מ-Google Play, פתחו את האפליקציה, אשרו את הרשאות ה-Bluetooth והמיקום ובחרו את מערכת ה-Bluetooth של הרכב מרשימת ההתקנים המשויכים."
+      },
+      {
+        "title": "הגדירו שעות פעילות ותזכורות קוליות",
+        "details": "בחרו את הימים והשעות שבהם CarDrive Auto תופעל אוטומטית והתאימו תזכורות קוליות לתחילת הנסיעה, למהלכה ולסיומה."
+      },
+      {
+        "title": "בחרו אפליקציות ניווט וחניה",
+        "details": "בחרו את אפליקציית הניווט המועדפת (כגון Waze או Google Maps) להפעלה בנגיעה אחת, ואת אפליקציות החניה המקומיות (כגון EasyPark, PayByPhone או ParkMobile) שיופיעו אוטומטית בעת החניה."
+      },
+      {
+        "title": "הפעילו אזהרות בטיחות למושב האחורי ותזכורות אישיות",
+        "details": "הפעילו התראות ניתוק (לילדים, חיות מחמד או חפצים אישיים) והקליטו תזכורות אישיות לפני הנסיעה כדי ש-CarDrive Auto תשמיע אותן בזמן הנכון."
+      },
+      {
+        "title": "סעו ללא התעסקות וזכרו היכן חניתם",
+        "details": "מכאן הכול אוטומטי: בחיבור מתחיל מצב נהיגה עם מסך בהיר וניווט מהיר, ובחניה תשמעו את תזכורות הבטיחות, תפתחו את אפליקציית החניה, תצלמו את מקום החניה או תשמרו מיקום GPS בנגיעה אחת."
+      }
+    ],
+    "ko": [
+      {
+        "title": "설치 및 차량 블루투스 기기 선택",
+        "details": "Google Play에서 CarDrive Auto를 다운로드해 실행하고 필요한 블루투스·위치 권한을 허용한 뒤 페어링된 목록에서 차량 블루투스를 선택하세요."
+      },
+      {
+        "title": "운영 시간 및 안내 리마인더 설정",
+        "details": "CarDrive Auto가 자동 활성화될 요일과 시간대를 지정하고, 출발·주행·도착 시 재생할 음성 알림을 맞춤 설정합니다."
+      },
+      {
+        "title": "내비게이션 및 주차 앱 선택",
+        "details": "원탭 실행할 내비게이션 앱(Waze, Google 지도 등)과 주차 시 자동으로 표시할 현지 주차 결제 앱(EasyPark, PayByPhone, ParkMobile 등)을 선택하세요."
+      },
+      {
+        "title": "뒷좌석 안전 경고 및 개인 메모 활성화",
+        "details": "연결 해제 안전 알림(아이, 반려동물, 소지품)을 켜고, 운전 전 개인 메모를 녹음해 필요할 때 자동으로 재생되도록 합니다."
+      },
+      {
+        "title": "핸즈프리 주행 및 주차 위치 기억하기",
+        "details": "이제 모든 과정이 자동입니다. 연결되면 밝은 화면과 빠른 내비게이션이 켜지고, 주차 시 안전 알림을 들은 뒤 주차 앱 실행·주차 공간 사진 촬영·원탭 GPS 저장을 바로 이용할 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "インストールして車のBluetoothを選択",
+        "details": "Google PlayからCarDrive Autoをダウンロードして開き、必要なBluetoothと位置情報の権限を許可したうえ、ペアリング済み機器から車のBluetoothを選びます。"
+      },
+      {
+        "title": "稼働時間帯と音声リマインダーを設定",
+        "details": "自動起動する曜日と時間帯を選び、出発時・運転中・到着時の音声リマインダーをカスタマイズします。"
+      },
+      {
+        "title": "ナビアプリと駐車アプリを選択",
+        "details": "ワンタップ起動したいナビアプリ（WazeやGoogleマップなど）と、駐車時に自動表示する地域の駐車アプリ（EasyPark、PayByPhone、ParkMobileなど）を選びます。"
+      },
+      {
+        "title": "後部座席安全警告と個人メモを有効化",
+        "details": "切断時の安全リマインダー（子ども・ペット・荷物）をオンにし、出発前に個人メモを録音しておけば必要なタイミングで再生されます。"
+      },
+      {
+        "title": "ハンズフリーで運転し、駐車場所もしっかり記録",
+        "details": "あとはすべて自動です。接続すると明るい画面とクイックナビが起動し、駐車後は安全通知を聞いたうえで駐車アプリの起動、写真撮影、ワンタップGPS保存が行えます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "安装并选择车辆蓝牙设备",
+        "details": "从 Google Play 下载并打开 CarDrive Auto，授予所需的蓝牙和位置权限，然后从已配对设备列表中选择您的车载蓝牙系统。"
+      },
+      {
+        "title": "设置运行时间与语音提醒",
+        "details": "选择 CarDrive Auto 自动唤醒的星期与时间段，并自定义出发、驾驶途中及行程结束时的语音提醒。"
+      },
+      {
+        "title": "选择导航与停车应用",
+        "details": "挑选常用导航应用（如 Waze 或 Google 地图）以便一键启动，并选择本地停车缴费应用（如 EasyPark、PayByPhone 或 ParkMobile），停车时自动弹出。"
+      },
+      {
+        "title": "开启后座安全警示与个人备忘",
+        "details": "打开蓝牙断开安全提醒（儿童、宠物或随身物品），并在出发前录制个人备忘录，让 CarDrive Auto 在需要时自动为您播放。"
+      },
+      {
+        "title": "免手操作驾驶并牢记停车位置",
+        "details": "此后全程自动运行：连接蓝牙即进入高亮度驾驶模式与快捷导航；停车后立即播报安全提醒，方便您打开停车应用、拍照记录车位或一键保存 GPS 位置。"
       }
     ]
   }
