@@ -7,18 +7,38 @@
   "playStoreUrl": "https://play.google.com/store/apps/details?id=app.pointto.georange",
   "marketingVideoUrl": "",
   "instructionalVideoUrl": "https://youtu.be/TGGWK6unKeo",
-  "featured": false,
+  "featured": true,
   "tagline": {
-    "en": "Smart photo landmark identifier, straight-line GPS air distance calculator, compass bearing finder, and 3-point map tool."
+    "en": "Smart photo landmark identifier, straight-line GPS air distance calculator, compass bearing finder, and 3-point map tool.",
+    "es": "Identificador inteligente de lugares por foto, calculador de distancia GPS en línea recta, rumbo de brújula y mapa de 3 puntos.",
+    "fr": "Identificateur de monuments par photo, calculateur de distance GPS à vol d'oiseau, azimut boussole et carte à 3 points.",
+    "de": "Smarte Foto-Sehenswürdigkeiten-Erkennung, Luftlinien-GPS-Entfernungsrechner, Kompasspeilung und 3-Punkte-Karten-Tool.",
+    "pt": "Identificador inteligente de pontos turísticos por foto, distância GPS em linha reta, rumo de bússola e mapa de 3 pontos.",
+    "it": "Identificatore di luoghi da foto, calcolatore distanza GPS in linea d'aria, rilevamento bussola e mappa a 3 punti.",
+    "ru": "Определение ориентиров по фото, расчёт GPS-расстояния по прямой, азимут компаса и карта с 3 точками.",
+    "he": "זיהוי חכם של אתרים מתמונה, חישוב מרחק אווירי מדויק ב-GPS, כיוון מצפן וכלי מפה של 3 נקודות.",
+    "ko": "사진 기반 스마트 랜드마크 식별, 직선 GPS 거리 계산기, 나침반 방위각 및 3지점 지도 도구.",
+    "ja": "写真からのランドマーク識別、直線GPS距離計算、コンパス方位計測、3地点マップツール。",
+    "zh": "智能拍照地标识别、直线 GPS 空中距离计算、罗盘方位测量与三点地图工具。"
   },
   "description": {
-    "en": "PointTo (GeoRange Lens) is a smart landmark identifier, GPS distance calculator, and compass bearing finder. It helps you identify buildings, monuments, mountains, and outdoor objects from photos, pinpoint their exact GPS coordinates on a map, and measure real-world straight-line air distance and view the route on map in seconds.\n\nBuilt around 3 simple points—Where am I?, Where is it?, and What is it?—PointTo is 100% ad-free, requires no account, and keeps your photos, custom wallpaper, and recent history locally on your device. Location is accessed strictly in the foreground only when you tap \"Where am I?\" and is never tracked in the background."
+    "en": "PointTo (GeoRange Lens) is a smart landmark identifier, GPS distance calculator, and compass bearing finder. It helps you identify buildings, monuments, mountains, and outdoor objects from photos, pinpoint their exact GPS coordinates on a map, and measure real-world straight-line air distance and view the route on map in seconds.\n\nBuilt around 3 simple points—Where am I?, Where is it?, and What is it?—PointTo is 100% ad-free, requires no account, and keeps your photos, custom wallpaper, and recent history locally on your device. Location is accessed strictly in the foreground only when you tap 'Where am I?' and is never tracked in the background.",
+    "es": "PointTo (GeoRange Lens) es un identificador inteligente de lugares, calculador de distancia GPS y buscador de rumbo por brújula. Te ayuda a identificar edificios, monumentos, montañas y objetos exteriores a partir de fotos, ubicar sus coordenadas GPS exactas en el mapa, medir la distancia real en línea recta y ver la ruta en segundos.\n\nConstruida alrededor de 3 puntos simples—¿Dónde estoy?, ¿Dónde está? y ¿Qué es?—PointTo es 100% sin anuncios, no requiere cuenta y guarda tus fotos, fondo personalizado e historial reciente localmente en tu dispositivo. La ubicación solo se consulta en primer plano cuando tocas '¿Dónde estoy?' y nunca se rastrea en segundo plano.",
+    "fr": "PointTo (GeoRange Lens) est un outil intelligent d'identification de sites, calculateur de distance GPS et capteur d'azimut boussole. Il identifie bâtiments, monuments, montagnes et éléments extérieurs à partir de photos, affiche leurs coordonnées GPS exactes sur une carte et calcule en quelques secondes la distance à vol d'oiseau et l'itinéraire.\n\nStructuré autour de 3 points simples—Où suis-je ?, Où est-ce ? et Qu'est-ce que c'est ?—PointTo est 100 % sans publicité, sans compte et conserve vos photos, fonds personnalisés et historique localement sur votre appareil. La position est lue uniquement au premier plan lorsque vous appuyez sur 'Où suis-je ?'.",
+    "de": "PointTo (GeoRange Lens) ist eine smarte Wahrzeichen-Erkennung, ein GPS-Entfernungsrechner und ein Kompass-Peilungsfinder. Er erkennt Gebäude, Denkmäler, Berge und Objekte im Freien anhand von Fotos, bestimmt deren genaue GPS-Koordinaten auf der Karte und zeigt in Sekunden Luftlinie und Route.\n\nAufgebaut um 3 einfache Punkte—Wo bin ich?, Wo ist es? und Was ist es?—ist PointTo 100 % werbefrei, benötigt kein Konto und speichert Fotos, Hintergrundbild und Verlauf lokal auf Ihrem Gerät. Der Standort wird ausschließlich im Vordergrund abgerufen, wenn Sie auf 'Wo bin ich?' tippen.",
+    "pt": "PointTo (GeoRange Lens) é um identificador inteligente de pontos de interesse, calculador de distância GPS e medidor de rumo por bússola. Ele ajuda a identificar edifícios, monumentos, montanhas e objetos ao ar livre por fotos, localizar suas coordenadas GPS exatas no mapa e medir a distância em linha reta e a rota em segundos.\n\nCriado em torno de 3 pontos simples—Onde estou?, Onde fica? e O que é?—o PointTo é 100% sem anúncios, não exige conta e mantém fotos, papel de parede e histórico localmente no aparelho. A localização é acessada apenas em primeiro plano quando você toca em 'Onde estou?'.",
+    "it": "PointTo (GeoRange Lens) è un identificatore intelligente di luoghi, calcolatore di distanza GPS e strumento di rilevamento bussola. Ti aiuta a riconoscere edifici, monumenti, montagne e oggetti all'aperto dalle foto, individuarne le coordinate GPS esatte su mappa e misurare distanza in linea d'aria e percorso in pochi secondi.\n\nCostruito intorno a 3 semplici punti—Dove sono?, Dov'è? e Cos'è?—PointTo è 100% senza pubblicità, senza account e conserva foto, sfondo personalizzato e cronologia solo sul dispositivo. La posizione viene letta esclusivamente in primo piano quando tocchi 'Dove sono?'.",
+    "ru": "PointTo (GeoRange Lens) — умный определитель ориентиров, GPS-калькулятор расстояния и измеритель азимута. Помогает распознавать здания, памятники, горы и объекты на открытом воздухе по фото, находить их точные GPS-координаты на карте, измерять расстояние по прямой и смотреть маршрут за секунды.\n\nПостроенное вокруг 3 простых точек — «Где я?», «Где это?» и «Что это?» — приложение PointTo на 100% без рекламы, не требует аккаунта и хранит фото, обои и историю локально на устройстве. Геолокация запрашивается только на переднем плане при нажатии «Где я?» и никогда не отслеживается в фоне.",
+    "he": "PointTo (GeoRange Lens) היא אפליקציה חכמה לזיהוי אתרים, חישוב מרחקי GPS ומציאת כיוון מצפן. היא מסייעת לזהות מבנים, אנדרטאות, הרים ועצמים בטבע מתוך תמונות, לאתר את קואורדינטות ה-GPS המדויקות שלהם על המפה, למדוד מרחק אווירי ישר ולצפות במסלול בתוך שניות.\n\nהאפליקציה בנויה סביב 3 נקודות פשוטות — איפה אני?, איפה זה? ומה זה? — היא 100% ללא פרסומות, אינה דורשת חשבון ושומרת את התמונות, הרקע וההיסטוריה האחרונה מקומית על המכשיר. הגישה למיקום מתבצעת אך ורק בחזית בעת לחיצה על 'איפה אני?' ולעולם לא ברקע.",
+    "ko": "PointTo (GeoRange Lens)는 스마트 랜드마크 식별기, GPS 거리 계산기, 나침반 방위각 측정 도구입니다. 사진으로 건물, 기념물, 산, 야외 지형지물을 식별하고 지도에서 정확한 GPS 좌표를 찾아 직선 공중 거리와 경로를 몇 초 만에 확인할 수 있습니다.\n\n'나는 어디에?', '그것은 어디에?', '그것은 무엇인가?'의 3가지 간단한 지점을 중심으로 설계된 PointTo는 100% 무광고이며 계정이 필요 없고 사진, 배경화면, 최근 기록을 기기에만 보관합니다. 위치는 '나는 어디에?'를 탭할 때만 포그라운드에서 접근하며 백그라운드 추적은 전혀 하지 않습니다.",
+    "ja": "PointTo (GeoRange Lens) は、スマートなランドマーク識別・GPS距離計算・コンパス方位計測アプリです。写真から建物・記念碑・山・屋外の対象物を識別し、地図上で正確なGPS座標を特定して直線距離やルートを数秒で確認できます。\n\n「現在地は？」「対象はどこ？」「それは何？」の3点を中心に設計されており、100％広告なし・アカウント不要で、写真・カスタム壁紙・履歴はすべて端末内に保存されます。位置情報は「現在地」をタップした時のみフォアグラウンドで取得し、バックグラウンド追跡は一切行いません。",
+    "zh": "PointTo (GeoRange Lens) 是一款智能地标识别、GPS 距离计算和罗盘方位测量工具。它可通过照片识别建筑、纪念碑、山峰及户外目标，在地图上精确定位其 GPS 坐标，并在数秒内测算直线空中距离与路线。\n\n围绕「我在哪？」「它在哪？」「它是什么？」三个简单点位打造，PointTo 100% 无广告、无需账号，您的照片、自定义壁纸与近期记录均仅存于本地设备。仅在您点击「我在哪？」时前台获取定位，绝不后台追踪。"
   },
   "problemsSolved": {
     "en": [
       {
-        "problem": "Spotting an intriguing building, monument, tower, or mountain peak while traveling or hiking and wondering \"What is that?\" and \"How far away is it?\"",
-        "solution": "Sends any captured photo directly to Google Lens or Google Visual Search in one tap, then calculates exact great-circle straight-line air distance (\"as the crow flies\" in km/m or mi/ft) and cardinal compass bearing (N, NE, E, SE, etc.)."
+        "problem": "Spotting an intriguing building, monument, tower, or mountain peak while traveling or hiking and wondering 'What is that?' and 'How far away is it?'",
+        "solution": "Sends any captured photo directly to Google Lens or Google Visual Search in one tap, then calculates exact great-circle straight-line air distance ('as the crow flies' in km/m or mi/ft) and cardinal compass bearing (N, NE, E, SE, etc.)."
       },
       {
         "problem": "Needing to compare multiple distant landmarks or properties at once for trekking, architecture, real estate, or urban scouting.",
@@ -30,18 +50,278 @@
       },
       {
         "problem": "Ad-heavy GPS utilities that continuously track your location in the background or force account sign-ups.",
-        "solution": "100% ad-free with zero account required—your photos, custom wallpaper, and last 5 measured targets stay locally on your device, and GPS is accessed only in the foreground when you explicitly tap \"Where am I?\"."
+        "solution": "100% ad-free with zero account required—your photos, custom wallpaper, and last 5 measured targets stay locally on your device, and GPS is accessed only in the foreground when you explicitly tap 'Where am I?'."
+      }
+    ],
+    "es": [
+      {
+        "problem": "Ver un edificio, monumento, torre o pico de montaña interesante al viajar o caminar y preguntarte '¿Qué es eso?' y '¿A qué distancia está?'",
+        "solution": "Envía cualquier foto directamente a Google Lens o Búsqueda Visual de Google con un toque, y calcula la distancia exacta en línea recta (km/m o mi/ft) y el rumbo cardinal de brújula (N, NE, E, SE, etc.)."
+      },
+      {
+        "problem": "Necesitar comparar varios puntos lejanos o propiedades a la vez para senderismo, arquitectura, inmobiliaria o exploración urbana.",
+        "solution": "Permite ver 2 o 3 puntos simultáneamente en un mapa interactivo de Google Maps u OpenStreetMap e iniciar indicaciones paso a paso a pie o en coche en segundos."
+      },
+      {
+        "problem": "Llenar la galería del teléfono con fotos temporales o tener dificultad para compartir detalles exactos con amigos o clientes.",
+        "solution": "Usa una caché privada temporal para no ensuciar tu galería y exporta tarjetas de ubicación anotadas (miniatura etiquetada, coordenadas GPS y enlace al mapa) por WhatsApp, Email, SMS o Messenger."
+      },
+      {
+        "problem": "Herramientas GPS llenas de anuncios que rastrean tu ubicación en segundo plano u obligan a crear cuenta.",
+        "solution": "100% sin anuncios y sin registro: tus fotos, fondo y los últimos 5 objetivos medidos quedan localmente en tu dispositivo, y el GPS solo se usa en primer plano al tocar '¿Dónde estoy?'."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Apercevoir un bâtiment, monument, tour ou sommet en voyage ou randonnée et se demander 'Qu'est-ce que c'est ?' et 'À quelle distance est-ce ?'",
+        "solution": "Envoie la photo en un tap vers Google Lens ou la recherche visuelle Google, puis calcule la distance orthodromique exacte à vol d'oiseau (km/m ou mi/ft) et le cap boussole (N, NE, E, SE, etc.)."
+      },
+      {
+        "problem": "Devoir comparer plusieurs repères ou biens distants à la fois pour la randonnée, l'architecture, l'immobilier ou le repérage urbain.",
+        "solution": "Affiche 2 ou 3 points simultanément sur une carte interactive Google Maps ou OpenStreetMap et lance l'itinéraire à pied ou en voiture en quelques secondes."
+      },
+      {
+        "problem": "Encombrer sa galerie photo de clichés temporaires ou peiner à partager des coordonnées précises avec des proches ou clients.",
+        "solution": "Utilise un cache privé temporaire pour garder votre galerie propre et exporte des fiches de lieu annotées (miniature, coordonnées GPS et lien carte) via WhatsApp, e-mail, SMS ou Messenger."
+      },
+      {
+        "problem": "Applications GPS envahies de publicités qui suivent votre position en arrière-plan ou imposent un compte.",
+        "solution": "100 % sans publicité et sans compte : vos photos, votre fond et vos 5 dernières mesures restent localement sur votre téléphone, avec GPS uniquement au premier plan sur demande."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Auf Reisen oder beim Wandern ein interessantes Gebäude, Denkmal oder einen Berggipfel sehen und sich fragen: 'Was ist das?' und 'Wie weit entfernt ist es?'",
+        "solution": "Sendet das Foto mit einem Tipp an Google Lens oder Google Bildersuche und berechnet anschließend die exakte Großkreis-Luftlinie (km/m oder mi/ft) sowie die Kompassrichtung (N, NO, O, SO usw.)."
+      },
+      {
+        "problem": "Mehrere entfernte Landmarken oder Immobilien gleichzeitig für Trekking, Architektur, Immobilien oder Stadt-Scouting vergleichen zu müssen.",
+        "solution": "Zeigt 2 oder 3 Punkte gleichzeitig in einer interaktiven Google-Maps- oder OpenStreetMap-Ansicht und startet in Sekunden Fuß- oder Autonavigation."
+      },
+      {
+        "problem": "Die Handy-Galerie mit temporären Suchfotos vollzustopfen oder exakte Daten schwer mit Freunden oder Kunden teilen zu können.",
+        "solution": "Nutzt einen temporären privaten Cache gegen Galerie-Chaos und exportiert saubere Standortkarten (beschriftetes Foto, GPS-Koordinaten, Kartenlink) per WhatsApp, E-Mail, SMS oder Messenger."
+      },
+      {
+        "problem": "Werbeüberladene GPS-Apps, die ständig im Hintergrund tracken oder eine Registrierung erzwingen.",
+        "solution": "100 % werbefrei und ohne Konto: Fotos, Hintergrundbild und die letzten 5 Ziele bleiben lokal auf dem Gerät; GPS wird nur im Vordergrund beim Tippen auf 'Wo bin ich?' abgerufen."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Avistar um prédio, monumento, torre ou montanha em viagens ou trilhas e se perguntar 'O que é aquilo?' e 'Qual é a distância?'",
+        "solution": "Envia qualquer foto ao Google Lens ou Pesquisa Visual do Google em um toque e calcula a distância exata em linha reta (km/m ou mi/ft) e o rumo cardeal da bússola (N, NE, E, SE etc.)."
+      },
+      {
+        "problem": "Precisar comparar vários pontos distantes ou imóveis ao mesmo tempo em trilhas, arquitetura, mercado imobiliário ou exploração urbana.",
+        "solution": "Exibe 2 ou 3 pontos simultaneamente no Google Maps ou OpenStreetMap interativo e abre rotas a pé ou de carro em segundos."
+      },
+      {
+        "problem": "Lotar a galeria do celular com fotos temporárias de busca ou ter dificuldade para compartilhar dados exatos com amigos ou clientes.",
+        "solution": "Usa cache privado temporário para não poluir sua galeria e exporta cartões anotados (miniatura, coordenadas GPS e link do mapa) por WhatsApp, e-mail, SMS ou Messenger."
+      },
+      {
+        "problem": "Utilitários de GPS cheios de anúncios que rastreiam sua localização em segundo plano ou exigem cadastro.",
+        "solution": "100% sem anúncios e sem conta: fotos, papel de parede e os últimos 5 alvos ficam localmente no aparelho, com GPS apenas em primeiro plano ao tocar em 'Onde estou?'."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Notare un edificio, monumento, torre o cima montuosa durante viaggi o escursioni e chiedersi 'Cos'è?' e 'Quanto dista?'",
+        "solution": "Invia qualsiasi foto a Google Lens o Ricerca Visiva Google in un tocco e calcola la distanza esatta in linea d'aria (km/m o mi/ft) e la direzione bussola (N, NE, E, SE, ecc.)."
+      },
+      {
+        "problem": "Confrontare più luoghi o immobili lontani insieme per trekking, architettura, settore immobiliare o sopralluoghi urbani.",
+        "solution": "Permette di visualizzare 2 o 3 punti contemporaneamente su Google Maps o OpenStreetMap e avviare indicazioni a piedi o in auto in pochi secondi."
+      },
+      {
+        "problem": "Riempire la galleria del telefono di foto temporanee o faticare a condividere coordinate precise con amici o clienti.",
+        "solution": "Usa una cache privata temporanea per evitare duplicati in galleria ed esporta schede di posizione annotate (miniatura, coordinate GPS e link mappa) via WhatsApp, Email, SMS o Messenger."
+      },
+      {
+        "problem": "App GPS piene di pubblicità che tracciano la posizione in background o impongono un account.",
+        "solution": "100% senza pubblicità e senza registrazione: foto, sfondo e gli ultimi 5 obiettivi restano in locale, con GPS attivo solo in primo piano quando tocchi 'Dove sono?'."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Увидеть интересное здание, памятник, башню или горную вершину в поездке или походе и задаться вопросом «Что это?» и «Как далеко?»",
+        "solution": "Отправляет фото в Google Объектив или визуальный поиск Google в одно касание, а затем вычисляет точное расстояние по прямой (км/м или мили/футы) и направление по компасу (N, NE, E, SE и др.)."
+      },
+      {
+        "problem": "Необходимость сравнить сразу несколько удалённых ориентиров или объектов для треккинга, архитектуры, недвижимости или прогулок.",
+        "solution": "Показывает 2 или 3 точки одновременно на интерактивной карте Google Maps или OpenStreetMap и за секунды строит пеший или автомобильный маршрут."
+      },
+      {
+        "problem": "Засорение галереи временными снимками и неудобство при отправке точных данных друзьям или клиентам.",
+        "solution": "Использует временный приватный кэш без засорения галереи и экспортирует аккуратные карточки локации (подписанное фото, GPS-координаты и ссылка на карту) в WhatsApp, Email, SMS или Messenger."
+      },
+      {
+        "problem": "GPS-утилиты с рекламой, которые постоянно отслеживают геопозицию в фоне или требуют регистрации.",
+        "solution": "100% без рекламы и без аккаунта: фото, обои и последние 5 целей хранятся локально, а GPS включается только на переднем плане при нажатии «Где я?»."
+      }
+    ],
+    "he": [
+      {
+        "problem": "לראות מבנה מעניין, אנדרטה, מגדל או פסגת הר בטיול או מסע ולתהות 'מה זה?' ו'כמה זה רחוק?'",
+        "solution": "שולחת כל תמונה ישירות ל-Google Lens או חיפוש חזותי של Google בנגיעה אחת, ומחשבת מרחק אווירי מדויק בקו ישר (ק\"מ/מ' או מייל/רגל) וכיוון מצפן (N, NE, E, SE ועוד)."
+      },
+      {
+        "problem": "הצורך להשוות מספר אתרים או נכסים מרוחקים יחד לטיולים, אדריכלות, נדל\"ן או סיור עירוני.",
+        "solution": "מאפשרת להציג 2 או 3 נקודות בו-זמנית על מפה אינטראקטיבית של Google Maps או OpenStreetMap ולהפעיל ניווט רגלי או ברכב בתוך שניות."
+      },
+      {
+        "problem": "מילוי הגלריה בטלפון בתמונות בדיקה זמניות או קושי בשיתוף פרטים מדויקים עם חברים או לקוחות.",
+        "solution": "משתמשת במטמון פרטי זמני כדי שהגלריה תישאר נקייה, ומייצאת כרטיסי מיקום ברורים (תמונה מתויגת, קואורדינטות GPS וקישור למפה) ב-WhatsApp, אימייל, SMS או Messenger."
+      },
+      {
+        "problem": "כלי GPS עמוסי פרסומות שעוקבים אחר המיקום ברקע או מחייבים הרשמה.",
+        "solution": "100% ללא פרסומות וללא צורך בחשבון — התמונות, הרקע ו-5 היעדים האחרונים נשמרים מקומית במכשיר, וה-GPS פועל בחזית בלבד כשלוחצים על 'איפה אני?'."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "여행이나 등산 중 눈에 띄는 건물, 기념물, 타워, 산봉우리를 보고 '저건 뭐지?', '얼마나 멀지?' 궁금할 때.",
+        "solution": "촬영한 사진을 원탭으로 Google 렌즈 또는 Google 시각 검색으로 보내고, 정확한 직선 공중 거리(km/m 또는 mi/ft)와 나침반 방위(N, NE, E, SE 등)를 계산합니다."
+      },
+      {
+        "problem": "트레킹, 건축, 부동산, 도심 답사 시 여러 원거리 지점을 한 번에 비교해야 할 때.",
+        "solution": "하나의 Google 지도 또는 OpenStreetMap 화면에서 2~3개 지점을 동시에 보고 도보·차량 길안내를 몇 초 만에 실행할 수 있습니다."
+      },
+      {
+        "problem": "임시 검색 사진으로 갤러리가 지저분해지거나 친구·고객에게 정확한 위치 정보를 공유하기 번거로울 때.",
+        "solution": "임시 비공개 캐시를 사용해 갤러리를 깔끔하게 유지하며 라벨 사진·GPS 좌표·지도 링크가 담긴 위치 카드를 WhatsApp, 이메일, SMS, 메신저로 간편하게 공유합니다."
+      },
+      {
+        "problem": "백그라운드에서 위치를 계속 추적하거나 회원가입을 강요하는 광고 많은 GPS 앱.",
+        "solution": "100% 무광고·무계정으로 사진, 배경화면, 최근 측정 5건을 기기에만 저장하며 '나는 어디에?'를 탭할 때만 포그라운드 GPS에 접근합니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "旅行やハイキング中に気になる建物・記念碑・タワー・山頂を見つけ、「あれは何？」「どれくらい遠い？」と思うとき。",
+        "solution": "撮影した写真をワンタップでGoogleレンズやGoogle画像検索に送り、正確な直線距離（km/mまたはmi/ft）とコンパス方位（N・NE・E・SEなど）を算出します。"
+      },
+      {
+        "problem": "トレッキング・建築・不動産・街歩きで、離れた複数の場所を同時に比較したいとき。",
+        "solution": "1つのGoogleマップまたはOpenStreetMap画面で2〜3地点を同時に表示し、徒歩や車でのルート案内を数秒で開けます。"
+      },
+      {
+        "problem": "一時的な確認写真でギャラリーがいっぱいになったり、正確な場所情報を友人や顧客に共有しにくいとき。",
+        "solution": "一時プライベートキャッシュでギャラリーを汚さず、写真サムネイル・GPS座標・地図リンク付きのカードとしてWhatsApp・メール・SMS・Messengerで共有できます。"
+      },
+      {
+        "problem": "バックグラウンドで常時追跡したりアカウント登録を強制する広告だらけのGPSアプリ。",
+        "solution": "100％広告なし・アカウント不要。写真・壁紙・直近5件の履歴は端末内保存のみで、GPSは「現在地」をタップした時だけフォアグラウンドで取得します。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "旅行或徒步时看到引人注目的建筑、纪念碑、高塔或山峰，想知道「那是什么？」以及「离这里有多远？」",
+        "solution": "一键将拍摄的照片发送至 Google 智能镜头或 Google 视觉搜索，随即精确计算大圆直线空中距离（km/m 或 mi/ft）和罗盘方位（N、NE、E、SE 等）。"
+      },
+      {
+        "problem": "在徒步、建筑考察、看房或城市探索时需要同时比较多个远距离地标或地点。",
+        "solution": "可在同一张交互式 Google 地图或 OpenStreetMap 视图中同时查看 2 或 3 个点位，并在数秒内启动步行或驾车导航。"
+      },
+      {
+        "problem": "临时识别照片塞满手机相册，或难以向朋友、客户清晰分享地标详情。",
+        "solution": "使用临时私有缓存避免相册堆积重复照片，并可通过 WhatsApp、电子邮件、短信或 Messenger 导出带标注的位置卡片（带标签缩略图、GPS 坐标与地图链接）。"
+      },
+      {
+        "problem": "充斥广告、后台持续定位或强制注册账号的 GPS 工具。",
+        "solution": "100% 无广告且无需注册，照片、自定义壁纸和最近 5 条测量记录仅本地保存，仅在您点击「我在哪？」时前台调用 GPS。"
       }
     ]
   },
   "features": {
     "en": [
       "Instant Visual Landmark Lookup via Google Lens or Google Visual Search using temporary private cache (zero gallery clutter)",
-      "Exact great-circle air distance (\"as the crow flies\" in km/m or mi/ft) and cardinal compass bearing calculator",
+      "Exact great-circle air distance ('as the crow flies' in km/m or mi/ft) and cardinal compass bearing calculator",
       "Interactive 3-Point Map View in Google Maps or OpenStreetMap with turn-by-turn walking and driving directions",
       "Annotated Photo & GPS Location Sharing via WhatsApp, Email, SMS, or Messenger (labeled photo thumbnail, coordinates, and map link)",
       "Multi-language guidance across 8 languages, built-in 4-Step Quick Start Guide, custom background wallpaper, and local 5-target history",
-      "100% ad-free & privacy-first—no sign-up required, local storage only, and foreground-only GPS strictly when you tap \"Where am I?\""
+      "100% ad-free & privacy-first—no sign-up required, local storage only, and foreground-only GPS strictly when you tap 'Where am I?'"
+    ],
+    "es": [
+      "Búsqueda visual instantánea con Google Lens o Google Visual Search mediante caché privada temporal (sin ensuciar tu galería)",
+      "Distancia aérea exacta en línea recta (km/m o mi/ft) y calculador de rumbo cardinal de brújula",
+      "Mapa interactivo de 3 puntos en Google Maps u OpenStreetMap con indicaciones paso a paso a pie y en coche",
+      "Compartición de foto anotada y ubicación GPS por WhatsApp, Email, SMS o Messenger (miniatura, coordenadas y enlace)",
+      "Interfaz en 8 idiomas, guía rápida de 4 pasos integrada, fondo personalizado e historial local de 5 objetivos",
+      "100% sin anuncios y privacidad primero: sin registro, solo almacenamiento local y GPS en primer plano únicamente al tocar '¿Dónde estoy?'"
+    ],
+    "fr": [
+      "Identification visuelle instantanée via Google Lens ou Google Visual Search avec cache privé temporaire (galerie toujours propre)",
+      "Calculateur précis de distance à vol d'oiseau (km/m ou mi/ft) et d'azimut cardinal à la boussole",
+      "Carte interactive à 3 points sur Google Maps ou OpenStreetMap avec itinéraires détaillés à pied ou en voiture",
+      "Partage de fiches photo et GPS annotées via WhatsApp, e-mail, SMS ou Messenger (miniature, coordonnées et lien carte)",
+      "Interface en 8 langues, guide rapide en 4 étapes intégré, fond personnalisé et historique local des 5 dernières cibles",
+      "100 % sans publicité et respectueux de la vie privée : sans compte, stockage local et GPS au premier plan uniquement sur demande"
+    ],
+    "de": [
+      "Sofortige visuelle Wahrzeichen-Suche über Google Lens oder Google Bildersuche mit privatem Cache (kein Galerie-Chaos)",
+      "Exakter Großkreis-Luftlinienrechner (km/m oder mi/ft) und Kompasspeilungs-Rechner",
+      "Interaktive 3-Punkte-Kartenansicht in Google Maps oder OpenStreetMap mit Fuß- und Auto-Navigation",
+      "Geteilte Foto- & GPS-Standortkarten per WhatsApp, E-Mail, SMS oder Messenger (beschriftetes Foto, Koordinaten, Kartenlink)",
+      "Mehrsprachige Führung in 8 Sprachen, 4-Schritte-Schnellstart, eigenes Hintergrundbild und lokaler 5-Ziele-Verlauf",
+      "100 % werbefrei & datenschutzfreundlich—ohne Anmeldung, rein lokal und GPS nur im Vordergrund beim Tippen auf 'Wo bin ich?'"
+    ],
+    "pt": [
+      "Busca visual instantânea via Google Lens ou Pesquisa Visual do Google com cache privado temporário (zero bagunça na galeria)",
+      "Cálculo preciso de distância aérea em linha reta (km/m ou mi/ft) e rumo cardeal da bússola",
+      "Visualização interativa de mapa com 3 pontos no Google Maps ou OpenStreetMap com rotas a pé e de carro",
+      "Compartilhamento de foto anotada e GPS via WhatsApp, e-mail, SMS ou Messenger (miniatura, coordenadas e link do mapa)",
+      "Suporte a 8 idiomas, guia rápido de 4 passos integrado, papel de parede personalizado e histórico local de 5 alvos",
+      "100% sem anúncios e foco em privacidade—sem cadastro, armazenamento local e GPS apenas em primeiro plano ao tocar em 'Onde estou?'"
+    ],
+    "it": [
+      "Ricerca visiva istantanea tramite Google Lens o Ricerca Visiva Google con cache privata temporanea (galleria sempre pulita)",
+      "Calcolatore esatto di distanza in linea d'aria (km/m o mi/ft) e rilevamento cardinale con bussola",
+      "Mappa interattiva a 3 punti su Google Maps o OpenStreetMap con indicazioni a piedi e in auto",
+      "Condivisione di foto annotate e posizione GPS via WhatsApp, Email, SMS o Messenger (miniatura, coordinate e link mappa)",
+      "Guida multilingue in 8 lingue, guida rapida in 4 passaggi integrata, sfondo personalizzato e cronologia locale di 5 obiettivi",
+      "100% senza pubblicità e attento alla privacy: nessun account, archiviazione locale e GPS solo in primo piano quando tocchi 'Dove sono?'"
+    ],
+    "ru": [
+      "Мгновенный визуальный поиск ориентиров через Google Объектив или Google Visual Search с временным приватным кэшем (галерея остаётся чистой)",
+      "Точный расчёт расстояния по прямой (км/м или мили/футы) и азимута по компасу",
+      "Интерактивная карта с 3 точками в Google Maps или OpenStreetMap с пошаговыми пешими и автомаршрутами",
+      "Отправка подписанных фото-карточек и GPS-координат в WhatsApp, Email, SMS или Messenger",
+      "Поддержка 8 языков, встроенный 4-шаговый быстрый старт, пользовательские обои и локальная история 5 последних целей",
+      "100% без рекламы и с приоритетом приватности — без регистрации, локальное хранение и GPS только при нажатии «Где я?»"
+    ],
+    "he": [
+      "זיהוי חזותי מיידי דרך Google Lens או Google Visual Search עם מטמון פרטי זמני (אפס עומס בגלריה)",
+      "מחשבון מרחק אווירי מדויק בקו ישר (ק\"מ/מ' או מייל/רגל) וכיוון מצפן",
+      "תצוגת מפה אינטראקטיבית ל-3 נקודות ב-Google Maps או OpenStreetMap עם ניווט רגלי וברכב",
+      "שיתוף כרטיסי תמונה ומיקום GPS מתויגים ב-WhatsApp, אימייל, SMS או Messenger",
+      "הנחיה ב-8 שפות, מדריך פתיחה מהיר מובנה בן 4 שלבים, רקע מותאם אישית והיסטוריה מקומית של 5 יעדים",
+      "100% ללא פרסומות ופרטיות מלאה — ללא הרשמה, אחסון מקומי בלבד ו-GPS בחזית רק בלחיצה על 'איפה אני?'"
+    ],
+    "ko": [
+      "임시 비공개 캐시를 사용하는 Google 렌즈·Google 시각 검색 즉시 랜드마크 조회 (갤러리 오염 없음)",
+      "정확한 직선 공중 거리(km/m 또는 mi/ft) 및 방위각 나침반 계산기",
+      "Google 지도·OpenStreetMap 기반 3지점 인터랙티브 지도 보기 및 도보·차량 길안내",
+      "WhatsApp, 이메일, SMS, 메신저로 라벨 사진·GPS 좌표·지도 링크 위치 카드 공유",
+      "8개 언어 지원, 내장 4단계 빠른 시작 가이드, 맞춤 배경화면 및 최근 5개 대상 로컬 기록",
+      "100% 무광고·개인정보 우선—회원가입 없음, 로컬 저장 전용, '나는 어디에?' 탭 시에만 포그라운드 GPS 사용"
+    ],
+    "ja": [
+      "一時プライベートキャッシュによるGoogleレンズ・Google画像検索の即時ランドマーク識別（ギャラリーを汚さない）",
+      "正確な大圏直線距離（km/mまたはmi/ft）とコンパス方位計算機能",
+      "Googleマップ・OpenStreetMapでの3地点インタラクティブ地図表示と徒歩・車ルート案内",
+      "WhatsApp・メール・SMS・Messengerでの写真サムネイル・GPS座標・地図リンク付きカード共有",
+      "8言語対応、内蔵4ステップクイックガイド、カスタム背景壁紙、直近5件のローカル履歴",
+      "100％広告なし＆プライバシー重視—登録不要、ローカル保存のみ、「現在地」タップ時のみのフォアグラウンドGPS"
+    ],
+    "zh": [
+      "通过 Google 智能镜头或 Google 视觉搜索即时识别地标，采用临时私有缓存（不杂乱相册）",
+      "精准大圆直线空中距离（km/m 或 mi/ft）与罗盘方位角计算器",
+      "支持在 Google 地图或 OpenStreetMap 中交互式查看三点地图并启动步行或驾车导航",
+      "通过 WhatsApp、电子邮件、短信或 Messenger 分享带标注的照片与 GPS 位置卡片（缩略图、坐标与地图链接）",
+      "支持 8 种语言、内置 4 步快速入门指南、自定义背景壁纸及本地 5 条历史记录",
+      "100% 无广告且隐私优先——无需注册、仅本地存储，仅在点击「我在哪？」时前台调用 GPS"
     ]
   },
   "instructions": {
@@ -65,6 +345,226 @@
       {
         "title": "View Distance, Compass Bearing, Routes & Share Cards",
         "details": "Review exact straight-line air distance (km/m or mi/ft) and cardinal compass bearing, open Google Maps or OpenStreetMap for walking/driving directions, restore any of your last 5 measured targets from local history, or share an annotated photo & GPS location card via WhatsApp, Email, SMS, or Messenger."
+      }
+    ],
+    "es": [
+      {
+        "title": "Abre la app y sigue la guía rápida de 4 pasos",
+        "details": "Descarga PointTo: GPS Distance & Maps desde Google Play y ábrela. La guía rápida integrada de 4 pasos aparece automáticamente en el primer inicio en cualquiera de los 8 idiomas disponibles."
+      },
+      {
+        "title": "PUNTO 1 — ¿Dónde estoy? (Fija tu posición GPS)",
+        "details": "Toca una vez para fijar tus coordenadas GPS actuales (latitud y longitud) y dirección, o pega y edita coordenadas manualmente. La ubicación solo se consulta en primer plano al tocar."
+      },
+      {
+        "title": "PUNTO 2 — ¿Dónde está? (Identifica y ubica tu objetivo)",
+        "details": "Toma una foto, súbela desde tu galería o pega una dirección o coordenadas para identificar y ubicar cualquier edificio, monumento o montaña con Google Lens o Búsqueda Visual de Google en 1 toque."
+      },
+      {
+        "title": "PUNTO 3 — ¿Qué es? (Compara dos objetivos en un mapa)",
+        "details": "Opcionalmente añade un segundo objetivo para comparar ambas ubicaciones remotas junto con tu posición actual en un solo mapa interactivo de 3 puntos."
+      },
+      {
+        "title": "Consulta distancia, rumbo, rutas y comparte tarjetas",
+        "details": "Revisa la distancia exacta en línea recta (km/m o mi/ft) y el rumbo de brújula, abre Google Maps u OpenStreetMap para rutas a pie o en coche, recupera cualquiera de tus últimos 5 objetivos o comparte una tarjeta anotada por WhatsApp, Email, SMS o Messenger."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Lancez l'app et suivez le guide rapide en 4 étapes",
+        "details": "Téléchargez PointTo: GPS Distance & Maps sur Google Play et ouvrez-la. Le guide rapide en 4 étapes s'ouvre automatiquement au premier lancement dans l'une des 8 langues disponibles."
+      },
+      {
+        "title": "POINT 1 — Où suis-je ? (Verrouillez votre position GPS)",
+        "details": "Appuyez une fois pour verrouiller vos coordonnées GPS actuelles et votre adresse—ou collez et modifiez des coordonnées manuellement. La position n'est lue qu'au premier plan sur appui."
+      },
+      {
+        "title": "POINT 2 — Où est-ce ? (Identifiez et localisez votre cible)",
+        "details": "Prenez une photo, importez depuis la galerie ou collez une adresse/des coordonnées pour identifier et situer tout bâtiment, monument ou sommet via Google Lens ou Google Visual Search en 1 tap."
+      },
+      {
+        "title": "POINT 3 — Qu'est-ce que c'est ? (Comparez deux cibles sur une carte)",
+        "details": "Ajoutez si besoin une deuxième cible pour comparer simultanément les deux emplacements distants et votre position sur une même carte interactive à 3 points."
+      },
+      {
+        "title": "Consultez distance, azimut, itinéraires et partagez vos fiches",
+        "details": "Consultez la distance exacte à vol d'oiseau (km/m ou mi/ft) et le cap boussole, ouvrez Google Maps ou OpenStreetMap pour l'itinéraire, rechargez l'une de vos 5 dernières mesures ou partagez une fiche annotée via WhatsApp, e-mail, SMS ou Messenger."
+      }
+    ],
+    "de": [
+      {
+        "title": "Starten & dem 4-Schritte-Schnellstart folgen",
+        "details": "Laden Sie PointTo: GPS Distance & Maps bei Google Play herunter und öffnen Sie die App. Beim ersten Start erscheint automatisch die 4-Schritte-Kurzanleitung in einer von 8 Sprachen."
+      },
+      {
+        "title": "PUNKT 1 — Wo bin ich? (GPS-Position erfassen)",
+        "details": "Tippen Sie einmal, um Ihre aktuellen GPS-Koordinaten und Adresse abzurufen—oder fügen Sie Koordinaten manuell ein. Der Standort wird ausschließlich beim Tippen im Vordergrund abgerufen."
+      },
+      {
+        "title": "PUNKT 2 — Wo ist es? (Ziel erkennen & lokalisieren)",
+        "details": "Machen Sie ein Foto, wählen Sie ein Bild aus der Galerie oder fügen Sie Adresse/Koordinaten ein, um Gebäude, Denkmäler oder Berge per 1-Tap Google Lens oder Google Bildersuche zu identifizieren."
+      },
+      {
+        "title": "PUNKT 3 — Was ist es? (Zwei Ziele auf einer Karte vergleichen)",
+        "details": "Erfassen oder fügen Sie optional ein zweites Ziel hinzu, um beide entfernten Punkte gleichzeitig mit Ihrem Standort auf einer interaktiven 3-Punkte-Karte zu vergleichen."
+      },
+      {
+        "title": "Entfernung, Kompasspeilung, Routen & Standortkarten teilen",
+        "details": "Prüfen Sie Luftlinie (km/m oder mi/ft) und Kompassrichtung, öffnen Sie Google Maps oder OpenStreetMap für Routen, stellen Sie eines der letzten 5 Ziele aus dem Verlauf wieder her oder teilen Sie eine annotierte Standortkarte über WhatsApp, E-Mail, SMS oder Messenger."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Abra e siga o guia rápido integrado de 4 passos",
+        "details": "Baixe o PointTo: GPS Distance & Maps no Google Play e abra o app. O guia rápido de 4 passos abre automaticamente na primeira vez em qualquer um dos 8 idiomas suportados."
+      },
+      {
+        "title": "PONTO 1 — Onde estou? (Fixe sua posição GPS)",
+        "details": "Toque uma vez para registrar suas coordenadas GPS atuais (latitude e longitude) e endereço—ou cole e edite manualmente. A localização só é acessada em primeiro plano ao tocar."
+      },
+      {
+        "title": "PONTO 2 — Onde fica? (Identifique e localize seu alvo)",
+        "details": "Tire uma foto, envie da galeria ou cole um endereço/coordenadas para identificar e localizar qualquer prédio, monumento ou montanha usando Google Lens ou Pesquisa Visual em 1 toque."
+      },
+      {
+        "title": "PONTO 3 — O que é? (Compare dois alvos em um mapa)",
+        "details": "Opcionalmente adicione um segundo alvo para comparar os dois locais remotos junto à sua posição atual em um único mapa interativo de 3 pontos."
+      },
+      {
+        "title": "Veja distância, rumo, rotas e compartilhe cartões",
+        "details": "Confira a distância exata em linha reta (km/m ou mi/ft) e o rumo da bússola, abra Google Maps ou OpenStreetMap para rotas a pé/carro, restaure qualquer um dos últimos 5 alvos do histórico ou compartilhe um cartão anotado via WhatsApp, e-mail, SMS ou Messenger."
+      }
+    ],
+    "it": [
+      {
+        "title": "Avvia e segui la guida rapida in 4 passaggi",
+        "details": "Scarica PointTo: GPS Distance & Maps da Google Play e apri l'app. La guida rapida integrata in 4 passaggi si apre automaticamente al primo avvio in una delle 8 lingue supportate."
+      },
+      {
+        "title": "PUNTO 1 — Dove sono? (Blocca la tua posizione GPS)",
+        "details": "Tocca una volta per rilevare le coordinate GPS attuali e l'indirizzo, oppure incolla e modifica manualmente le coordinate. La posizione viene letta solo in primo piano al tocco."
+      },
+      {
+        "title": "PUNTO 2 — Dov'è? (Identifica e individua il tuo obiettivo)",
+        "details": "Scatta una foto, carica dalla galleria o incolla indirizzo/coordinate per riconoscere e localizzare qualsiasi edificio, monumento o montagna con Google Lens o Ricerca Visiva in 1 tocco."
+      },
+      {
+        "title": "PUNTO 3 — Cos'è? (Confronta due obiettivi su una mappa)",
+        "details": "Aggiungi facoltativamente un secondo obiettivo per confrontare entrambi i luoghi remoti insieme alla tua posizione su un'unica mappa interattiva a 3 punti."
+      },
+      {
+        "title": "Visualizza distanza, bussola, percorsi e condividi schede",
+        "details": "Controlla distanza esatta in linea d'aria (km/m o mi/ft) e direzione bussola, apri Google Maps o OpenStreetMap per indicazioni, richiama uno degli ultimi 5 obiettivi dalla cronologia o condividi una scheda annotata via WhatsApp, Email, SMS o Messenger."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Запустите и пройдите встроенный 4-шаговый быстрый старт",
+        "details": "Скачайте PointTo: GPS Distance & Maps из Google Play и откройте приложение. Встроенное 4-шаговое руководство откроется автоматически на одном из 8 поддерживаемых языков."
+      },
+      {
+        "title": "ТОЧКА 1 — Где я? (Зафиксируйте вашу GPS-позицию)",
+        "details": "Нажмите один раз, чтобы определить текущие GPS-координаты и адрес — или вставьте и отредактируйте координаты вручную. Геолокация запрашивается только на переднем плане по нажатию."
+      },
+      {
+        "title": "ТОЧКА 2 — Где это? (Определите и найдите цель)",
+        "details": "Сделайте фото, загрузите из галереи или вставьте адрес/координаты, чтобы распознать и найти на карте любое здание, памятник или гору через Google Объектив в 1 касание."
+      },
+      {
+        "title": "ТОЧКА 3 — Что это? (Сравните две цели на одной карте)",
+        "details": "При желании добавьте вторую цель, чтобы одновременно сравнить оба удалённых объекта и вашу текущую позицию на интерактивной карте с 3 точками."
+      },
+      {
+        "title": "Смотрите расстояние, азимут, маршруты и делитесь карточками",
+        "details": "Изучите точное расстояние по прямой (км/м или мили/футы) и азимут компаса, откройте Google Maps или OpenStreetMap для маршрута, восстановите любую из 5 последних целей из истории или отправьте подписанную карточку через WhatsApp, Email, SMS или Messenger."
+      }
+    ],
+    "he": [
+      {
+        "title": "פתחו ועקבו אחר מדריך 4 השלבים המובנה",
+        "details": "הורידו את PointTo: GPS Distance & Maps מ-Google Play ופתחו את האפליקציה. מדריך הפתיחה המהיר בן 4 השלבים נפתח אוטומטית בהפעלה הראשונה בבחירתכם מתוך 8 שפות."
+      },
+      {
+        "title": "נקודה 1 — איפה אני? (נעילת מיקום ה-GPS שלכם)",
+        "details": "לחצו פעם אחת כדי לנעול את קואורדינטות ה-GPS הנוכחיות והכתובת — או הדביקו וערכו קואורדינטות ידנית. הגישה למיקום מתבצעת בחזית בלבד בעת הלחיצה."
+      },
+      {
+        "title": "נקודה 2 — איפה זה? (זיהוי ואיתור היעד)",
+        "details": "צלמו תמונה, העלו מהגלריה או הדביקו כתובת/קואורדינטות כדי לזהות ולאתר כל מבנה, אנדרטה או הר באמצעות Google Lens או חיפוש חזותי בנגיעה אחת."
+      },
+      {
+        "title": "נקודה 3 — מה זה? (השוואת שני יעדים על מפה אחת)",
+        "details": "ניתן להוסיף יעד שני כדי להשוות בו-זמנית את שני המיקומים המרוחקים לצד מיקומכם הנוכחי על מפת 3 נקודות אינטראקטיבית אחת."
+      },
+      {
+        "title": "צפו במרחק, כיוון מצפן, מסלולים ושתפו כרטיסים",
+        "details": "בדקו מרחק אווירי מדויק (ק\"מ/מ' או מייל/רגל) וכיוון מצפן, פתחו Google Maps או OpenStreetMap לניווט, שחזרו כל אחד מ-5 היעדים האחרונים מההיסטוריה או שתפו כרטיס תמונה ומיקום מתויג דרך WhatsApp, אימייל, SMS או Messenger."
+      }
+    ],
+    "ko": [
+      {
+        "title": "실행 후 내장 4단계 빠른 시작 가이드 확인",
+        "details": "Google Play에서 PointTo: GPS Distance & Maps를 다운로드해 실행하세요. 처음 실행 시 8개 지원 언어 중 선택한 언어로 4단계 빠른 시작 가이드가 자동으로 열립니다."
+      },
+      {
+        "title": "지점 1 — 나는 어디에? (현재 GPS 위치 고정)",
+        "details": "한 번 탭해 현재 GPS 좌표(위도·경도)와 주소를 고정하거나 좌표를 직접 붙여넣고 수정하세요. 위치는 탭할 때만 포그라운드에서 접근합니다."
+      },
+      {
+        "title": "지점 2 — 그것은 어디에? (대상 식별 및 위치 확인)",
+        "details": "사진을 찍거나 갤러리에서 불러오거나 주소·좌표를 붙여넣어 원탭 Google 렌즈 또는 시각 검색으로 눈에 보이는 건물·기념물·산을 식별하고 위치를 찾으세요."
+      },
+      {
+        "title": "지점 3 — 그것은 무엇인가? (한 지도에서 두 대상 비교)",
+        "details": "필요시 두 번째 대상을 추가해 내 현재 위치와 두 원거리 지점을 하나의 3지점 인터랙티브 지도에서 동시에 비교할 수 있습니다."
+      },
+      {
+        "title": "거리, 방위각, 경로 확인 및 카드 공유",
+        "details": "정확한 직선 거리(km/m 또는 mi/ft)와 나침반 방위각을 확인하고, Google 지도나 OpenStreetMap으로 길안내를 열며, 최근 5개 로컬 기록을 불러오거나 WhatsApp·이메일·SMS·메신저로 위치 카드를 공유하세요."
+      }
+    ],
+    "ja": [
+      {
+        "title": "起動して内蔵の4ステップクイックガイドを確認",
+        "details": "Google PlayからPointTo: GPS Distance & Mapsをダウンロードして開きます。初回起動時に8言語から選べる4ステップガイドが自動で表示されます。"
+      },
+      {
+        "title": "地点1 — 現在地（GPS位置をロック）",
+        "details": "1回タップして現在のGPS座標（緯度・経度）と住所を取得するか、手動で座標を貼り付け・編集します。位置情報はタップ時のみフォアグラウンドで取得されます。"
+      },
+      {
+        "title": "地点2 — 対象の位置（ランドマークを識別・特定）",
+        "details": "写真を撮影・ギャラリーから選択、または住所や座標を貼り付けて、ワンタップのGoogleレンズ／画像検索で建物・記念碑・山などを識別・特定します。"
+      },
+      {
+        "title": "地点3 — もう1つの対象（2地点を同じ地図で比較）",
+        "details": "任意で2つ目の対象を追加すると、現在地と2つの遠隔地点を1つの3地点インタラクティブ地図上で同時に比較できます。"
+      },
+      {
+        "title": "距離・方位・ルートを確認してカードを共有",
+        "details": "正確な直線距離（km/mまたはmi/ft）とコンパス方位を確認し、GoogleマップやOpenStreetMapでルート案内を開いたり、直近5件の履歴を呼び出したり、WhatsApp・メール・SMS・Messengerで位置カードを共有できます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "启动并跟随内置 4 步快速入门指南",
+        "details": "从 Google Play 下载并打开 PointTo: GPS Distance & Maps。首次启动会自动以您选择的语言（支持 8 种语言）打开 4 步快速入门指南，立即开始测量。"
+      },
+      {
+        "title": "点位 1 — 我在哪？（锁定当前 GPS 位置）",
+        "details": "轻点一次即可按需锁定您当前的 GPS 经纬度坐标和街道地址，也可手动粘贴或编辑坐标。仅在点击时前台获取定位。"
+      },
+      {
+        "title": "点位 2 — 它在哪？（识别并定位目标）",
+        "details": "拍照、从相册上传或粘贴地址/坐标，通过一键 Google 智能镜头或 Google 视觉搜索识别并定位视野中的任何建筑、纪念碑、山峰或地标。"
+      },
+      {
+        "title": "点位 3 — 它是什么？（在同一张地图上对比两个目标）",
+        "details": "可按需添加第二个目标地标，在同一张交互式三点地图上将两个远距离位置与您当前站立位置同时对比。"
+      },
+      {
+        "title": "查看距离、罗盘方位、路线并分享卡片",
+        "details": "查看精确直线空中距离（km/m 或 mi/ft）和罗盘方位，打开 Google 地图或 OpenStreetMap 获取步行/驾车导航，从本地历史恢复最近 5 个目标，或通过 WhatsApp、邮件、短信、Messenger 分享带标注的照片与 GPS 位置卡片。"
       }
     ]
   }
