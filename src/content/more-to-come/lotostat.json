@@ -1,0 +1,33 @@
+{
+  "slug": "lotostat",
+  "name": "LotoStat — Stats & Form Helper",
+  "icon": "",
+  "tagline": {
+    "en": "Historical lottery statistics and visual playslip guide.",
+    "es": "Estadísticas históricas de lotería y guía visual de boletos.",
+    "fr": "Statistiques historiques de loterie et guide visuel de grilles.",
+    "de": "Historische Lottostatistiken und visuelle Tippschein-Hilfe.",
+    "pt": "Estatísticas históricas de loteria e guia visual de volantes.",
+    "it": "Statistiche storiche della lotteria e guida visiva alle schedine.",
+    "ru": "Историческая статистика лотерей и визуальный помощник заполнения бланков.",
+    "he": "סטטיסטיקת לוטו היסטורית ועוזר חזותי למילוי טפסים.",
+    "ko": "과거 복권 통계 및 시각적 용지 작성 도우미.",
+    "ja": "過去の宝くじ統計と視覚的なマークシート記入ガイド。",
+    "zh": "历史彩票统计与可视化选号单填写助手。"
+  },
+  "description": {
+    "en": "An international lottery companion supporting 180+ countries and multiple formats. Explore 3–5 years of historical most and least frequent numbers, photograph a blank form, choose your numbers, and get a clearly marked visual guide for easier paper form filling. Uses historical statistics only—does not predict winning numbers.",
+    "es": "Un asistente internacional de lotería compatible con más de 180 países y múltiples formatos. Explora 3 a 5 años de números más y menos frecuentes, fotografía un boleto en blanco, elige tus números y obtén una guía visual marcada para rellenar formularios en papel con facilidad. Solo estadísticas históricas: no predice números ganadores.",
+    "fr": "Un compagnon international prenant en charge plus de 180 pays et plusieurs formats de loterie. Explorez 3 à 5 ans de numéros les plus et les moins fréquents, photographiez une grille vierge, choisissez vos numéros et obtenez un guide visuel marqué pour faciliter le remplissage sur papier. Statistiques historiques uniquement : ne prédit pas les numéros gagnants.",
+    "de": "Ein internationaler Lotto-Begleiter für über 180 Länder und zahlreiche Formate. Erkunden Sie die häufigsten und seltensten Zahlen der letzten 3–5 Jahre, fotografieren Sie einen leeren Tippschein, wählen Sie Ihre Zahlen und erhalten Sie eine markierte visuelle Ausfüllhilfe. Reine historische Statistik – keine Vorhersage von Gewinnzahlen.",
+    "pt": "Um companheiro internacional de loterias com suporte a mais de 180 países e vários formatos. Explore 3 a 5 anos dos números mais e menos frequentes, fotografe um volante em branco, escolha seus números e gere um guia visual marcado para preencher formulários de papel com facilidade. Apenas estatísticas históricas — não prevê números vencedores.",
+    "it": "Un assistente internazionale per lotterie compatibile con oltre 180 paesi e diversi formati. Esplora 3–5 anni di numeri più e meno frequenti, fotografa una schedina vuota, scegli i tuoi numeri e ottieni una guida visiva evidenziata per compilare più facilmente i moduli cartacei. Solo statistiche storiche: non prevede i numeri vincenti.",
+    "ru": "Международный помощник по лотереям для более чем 180 стран и разных форматов. Изучайте самые частые и редкие числа за 3–5 лет, фотографируйте пустой бланк, выбирайте числа и получайте наглядную разметку для удобного заполнения бумажной формы. Только историческая статистика — приложение не предсказывает выигрышные числа.",
+    "he": "עוזר בינלאומי ללוטו התומך ביותר מ-180 מדינות ובמגוון פורמטים. בדקו אילו מספרים הופיעו הכי הרבה או הכי מעט ב-3–5 השנים האחרונות, צלמו טופס ריק, בחרו את המספרים שלכם וקבלו תמונה מסומנת להקלה על מילוי הטופס הפיזי. מבוסס על סטטיסטיקה היסטורית בלבד ואינו מנבא מספרים זוכים.",
+    "ko": "180개 이상의 국가와 다양한 형식을 지원하는 글로벌 복권 도우미입니다. 최근 3~5년간 가장 자주·적게 나온 번호 통계를 확인하고, 빈 용지를 촬영해 원하는 번호를 선택하면 종이 용지 작성을 돕는 표시 이미지를 생성합니다. 과거 통계 정보만 제공하며 당첨 번호를 예측하지 않습니다.",
+    "ja": "180以上の国と多様な形式に対応する国際的な宝くじコンパニオン。過去3〜5年の頻出・低頻度数字を確認し、白紙のマークシートを撮影して希望の数字を選ぶと、紙の記入を助けるマーク済みガイド画像を生成します。過去の統計情報のみを扱い、当選番号の予測は行いません。",
+    "zh": "支持180多个国家和多种玩法的国际彩票统计助手。查看近3至5年最常出现和最少出现的号码，拍摄空白选号单并挑选您的号码，即可生成清晰标注的可视化填写参考图，让纸质填单更轻松。仅提供历史统计信息，不预测中奖号码。"
+  },
+  "order": 5,
+  "visible": true
+}
