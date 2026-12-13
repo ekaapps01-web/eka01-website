@@ -3,36 +3,36 @@
   "name": "PairPals: Couple Friends 40+",
   "status": "available",
   "order": 2,
-   "icon": "/uploads/PairPals_store_icon_512x512.png",
+  "icon": "/uploads/pairpals-icon.png",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.eka01.pairpals",
   "marketingVideoUrl": "https://youtu.be/7xYTjwWu-Po",
   "instructionalVideoUrl": "",
   "featured": true,
   "tagline": {
     "en": "Private, ad-free bilateral matching for genuine 100% platonic friendships (40+).",
-    "es": "Emparejamiento bilateral privado y sin anuncios para amistades genuinas 100 % platónicas (40+).",
-    "fr": "Mise en relation bilatérale privée et sans publicité pour des amitiés sincères 100 % platoniques (40+).",
-    "de": "Privates, werbefreies gegenseitiges Matching für echte, 100 % platonische Freundschaften (40+).",
-    "pt": "Combinação bilateral privada e sem anúncios para amizades genuínas 100% platônicas (40+).",
-    "it": "Abbinamento bilaterale privato e senza pubblicità per amicizie genuine 100% platoniche (40+).",
-    "ru": "Приватный двусторонний подбор без рекламы для искренней на 100 % платонической дружбы (40+).",
-    "he": "התאמה הדדית פרטית וללא פרסומות לחברויות אמיתיות ו-100% אפלטוניות (40+).",
-    "ko": "40대 이상을 위한 100% 순수한 우정을 이어주는 프라이빗·무광고 양방향 매칭.",
-    "ja": "40代以上の100%純粋な友情のための、プライベート＆広告なし双方向マッチング。",
-    "zh": "专为40岁以上打造的私密、无广告双向匹配应用，结交100%纯粹的挚友。"
+    "es": "Emparejamiento bilateral privado y sin anuncios para amistades 100% platónicas y genuinas (40+).",
+    "fr": "Mise en relation bilatérale privée et sans publicité pour des amitiés 100 % platoniques et sincères (40+).",
+    "de": "Privates, werbefreies bilaterales Matching für echte, 100 % platonische Freundschaften (40+).",
+    "pt": "Correspondência bilateral privada e sem anúncios para amizades 100% platônicas e genuínas (40+).",
+    "it": "Abbinamento bilaterale privato e senza pubblicità per autentiche amicizie 100% platoniche (40+).",
+    "ru": "Приватный двусторонний подбор без рекламы для искренней 100% платонической дружбы пар (40+).",
+    "he": "התאמה דו-צדדית פרטית וללא פרסומות לחברויות זוגיות אמיתיות ו-100% אפלטוניות (40+).",
+    "ko": "진정성 있는 100% 순수한 부부·커플 친구를 위한 비공개·무광고 양방향 매칭 (40+).",
+    "ja": "40歳以上のカップル・ご夫婦のための、非公開・広告なしの100％純粋な友人マッチング。",
+    "zh": "专为40岁以上伴侣打造的私密、无广告双向匹配，结交100%纯粹的真挚友谊。"
   },
   "description": {
     "en": "PairPals: Couple Friends 40+ is a private, ad-free Android app created mostly for married couples, long-term partners, empty nesters, expats, and retirees in their 40s, 50s, 60s, and 70+ who want genuine, 100% platonic friendships.\n\nUnlike public social feeds or dating apps, PairPals has no searchable member directory, no swiping, and no unsolicited messages. You complete a simple shared couple profile—including your age bracket, primary or part-time countries, up to three spoken languages, lifestyle vibes, and favorite activities—and PairPals performs bilateral compatibility matching in both directions. Contact details are never shown publicly and are shared only via an official match email when a verified high-compatibility mutual match occurs.",
-    "es": "PairPals: Couple Friends 40+ es una aplicación Android privada y sin anuncios creada principalmente para matrimonios, parejas de larga duración, padres cuyos hijos ya se independizaron, expatriados y jubilados de 40, 50, 60 y 70+ años que buscan amistades genuinas y 100 % platónicas.\n\nA diferencia de las redes sociales públicas o las apps de citas, PairPals no tiene directorio público de miembros, ni deslizamientos, ni mensajes no deseados. Completáis un sencillo perfil compartido de pareja —con vuestra franja de edad, países de residencia principal o parcial, hasta tres idiomas hablados, estilo de vida y actividades favoritas— y PairPals realiza un emparejamiento bilateral de compatibilidad en ambas direcciones. Los datos de contacto nunca se muestran públicamente y solo se comparten por correo oficial de coincidencia cuando existe una compatibilidad mutua verificada.",
-    "fr": "PairPals: Couple Friends 40+ est une application Android privée et sans publicité conçue principalement pour les couples mariés, les partenaires de longue date, les parents dont les enfants ont quitté le nid, les expatriés et les retraités de 40, 50, 60 et 70 ans et plus qui souhaitent nouer des amitiés sincères et 100 % platoniques.\n\nContrairement aux réseaux sociaux publics ou aux applis de rencontre, PairPals ne propose ni annuaire consultable, ni balayage de profils, ni messages non sollicités. Vous remplissez un profil de couple simple — tranche d'âge, pays de résidence principale ou partielle, jusqu'à trois langues parlées, ambiance de vie et activités préférées — et PairPals effectue une mise en relation bilatérale dans les deux sens. Vos coordonnées ne sont jamais affichées publiquement et ne sont partagées par e-mail officiel qu'en cas de compatibilité mutuelle vérifiée.",
-    "de": "PairPals: Couple Friends 40+ ist eine private, werbefreie Android-App vor allem für Ehepaare, langjährige Partner, Empty-Nester, Expats und Ruheständler in den 40ern, 50ern, 60ern und 70+, die echte, 100 % platonische Freundschaften suchen.\n\nAnders als öffentliche soziale Netzwerke oder Dating-Apps bietet PairPals kein durchsuchbares Mitgliederverzeichnis, kein Wischen und keine unerwünschten Nachrichten. Ihr füllt ein einfaches gemeinsames Paarprofil aus — Altersgruppe, Haupt- oder Teilzeitwohnsitzländer, bis zu drei gesprochene Sprachen, Lebensstil und Lieblingsaktivitäten — und PairPals prüft die gegenseitige Kompatibilität in beide Richtungen. Kontaktdaten werden niemals öffentlich angezeigt und erst per offizieller Match-E-Mail geteilt, wenn eine geprüfte beidseitige Übereinstimmung besteht.",
-    "pt": "PairPals: Couple Friends 40+ é um aplicativo Android privado e sem anúncios criado principalmente para casais casados, parceiros de longa data, casais com ninho vazio, expatriados e aposentados na faixa dos 40, 50, 60 e 70+ anos que buscam amizades genuínas e 100% platônicas.\n\nAo contrário de redes sociais públicas ou aplicativos de namoro, o PairPals não possui diretório pesquisável de membros, nem deslizar perfis, nem mensagens indesejadas. Vocês preenchem um perfil compartilhado simples — faixa etária, países de residência principal ou parcial, até três idiomas falados, estilo de vida e atividades favoritas — e o PairPals realiza uma combinação bilateral de compatibilidade nas duas direções. Os dados de contato nunca aparecem publicamente e só são compartilhados por e-mail oficial quando ocorre uma combinação mútua verificada.",
-    "it": "PairPals: Couple Friends 40+ è un'app Android privata e senza pubblicità creata principalmente per coppie sposate, partner di lunga data, coppie con figli ormai grandi, espatriati e pensionati tra i 40, 50, 60 e 70+ anni in cerca di amicizie sincere e 100% platoniche.\n\nA differenza dei social pubblici o delle app di incontri, PairPals non ha un elenco ricercabile di iscritti, nessuno scorrimento di profili e nessun messaggio indesiderato. Compilate un semplice profilo di coppia condiviso — fascia d'età, paesi di residenza principale o parziale, fino a tre lingue parlate, stile di vita e attività preferite — e PairPals esegue un abbinamento bilaterale in entrambe le direzioni. I contatti non sono mai visibili pubblicamente e vengono condivisi solo tramite email ufficiale quando si verifica un abbinamento reciproco ad alta compatibilità.",
-    "ru": "PairPals: Couple Friends 40+ — это приватное Android-приложение без рекламы, созданное прежде всего для супружеских пар, давних партнёров, пар со взрослыми детьми, экспатов и пенсионеров в возрасте 40, 50, 60 и 70+ лет, которые ищут искреннюю и на 100 % платоническую дружбу.\n\nВ отличие от открытых соцсетей и приложений для знакомств, в PairPals нет публичного каталога участников, свайпов и навязчивых сообщений. Вы заполняете простой совместный профиль пары — возрастную группу, страны основного или временного проживания, до трёх языков общения, стиль жизни и любимые занятия — а PairPals выполняет двусторонний подбор совместимости в обоих направлениях. Контактные данные никогда не публикуются открыто и передаются только в официальном письме о совпадении при подтверждённой взаимной совместимости.",
-    "he": "PairPals: Couple Friends 40+ היא אפליקציית אנדרואיד פרטית וללא פרסומות שנוצרה בעיקר לזוגות נשואים, בני זוג ותיקים, הורים שילדיהם עזבו את הבית, ישראלים בחו\"ל וגמלאים בגילאי 40, 50, 60 ו-70+ המחפשים חברויות אמיתיות ו-100% אפלטוניות.\n\nבניגוד לרשתות חברתיות פתוחות או אפליקציות היכרויות, ב-PairPals אין מאגר משתמשים לחיפוש, אין החלקות ואין הודעות לא רצויות. אתם ממלאים פרופיל זוגי משותף ופשוט — כולל קבוצת גיל, מדינות מגורים עיקריות או חלקיות, עד שלוש שפות מדוברות, סגנון חיים ופעילויות אהובות — ו-PairPals מבצעת התאמה הדדית בשני הכיוונים. פרטי הקשר לעולם אינם מוצגים בפומבי ומשותפים רק באמצעות אימייל התאמה רשמי כאשר נמצאת התאמה הדדית גבוהה ומאומתת.",
-    "ko": "PairPals: Couple Friends 40+는 40대, 50대, 60대, 70대 이상의 부부, 오랜 파트너, 빈 둥지 부부, 해외 거주자, 은퇴자 중 100% 순수하고 진정성 있는 우정을 찾는 분들을 위해 만들어진 프라이빗 무광고 Android 앱입니다.\n\n공개 소셜 피드나 데이팅 앱과 달리, PairPals에는 검색 가능한 회원 목록, 스와이프, 원치 않는 메시지가 전혀 없습니다. 연령대, 주 거주국 및 체류국, 최대 3개 사용 언어, 라이프스타일 분위기, 선호 활동을 포함한 간단한 공동 커플 프로필을 작성하면 PairPals가 양방향으로 상호 호환성을 분석합니다. 연락처는 절대 공개되지 않으며, 검증된 높은 호환성의 상호 매칭이 성사된 경우에만 공식 매칭 이메일로 안전하게 전달됩니다.",
-    "ja": "PairPals: Couple Friends 40+ は、40代・50代・60代・70代以上の既婚カップル、長年連れ添うパートナー、子育てを終えたご夫婦、海外在住者、リタイア世代の中で、100%純粋で誠実な友情を求める方々のために作られたプライベート＆広告なしのAndroidアプリです。\n\n公開SNSやマッチングアプリとは異なり、検索可能な会員一覧やスワイプ操作、迷惑メッセージは一切ありません。年齢層、主な居住国・滞在国、話せる言語（最大3言語）、ライフスタイルの雰囲気、好みのアクティビティをシンプルな共同プロフィールに登録するだけで、PairPalsが双方向の相性を判定します。連絡先が公開されることはなく、高い相性で相互マッチが確認された場合のみ、公式マッチメールを通じて共有されます。",
-    "zh": "PairPals: Couple Friends 40+ 是一款私密、无广告的 Android 应用，主要面向 40、50、60 及 70 岁以上的已婚夫妇、长期伴侣、空巢家庭、海外旅居人士和退休人士，帮助大家结识 100% 纯粹真诚的挚友。\n\n与公开社交动态或约会应用不同，PairPals 没有可供搜索的会员目录、没有滑动浏览，也没有陌生人的打扰消息。你们只需共同填写一份简洁的伴侣档案——包括年龄段、常住或旅居国家、最多三种常用语言、生活氛围和喜爱的活动——PairPals 便会进行双向契合度匹配。联系方式绝不公开展示，仅在确认高契合度双向匹配后，通过官方匹配邮件发送给双方。"
+    "es": "PairPals: Couple Friends 40+ es una aplicación Android privada y sin anuncios, creada principalmente para parejas casadas, relaciones estables, nidos vacíos, expatriados y jubilados de 40, 50, 60 y 70+ años que buscan amistades genuinas y 100% platónicas.\n\nA diferencia de las redes sociales públicas o las apps de citas, PairPals no tiene directorio público, ni deslizamientos ni mensajes no solicitados. Completas un sencillo perfil compartido de pareja—con rango de edad, países principales o estacionales, hasta tres idiomas, afinidades y actividades favoritas—y PairPals realiza un emparejamiento bilateral en ambas direcciones. Los datos de contacto nunca se muestran públicamente y solo se comparten por correo oficial cuando ocurre una coincidencia mutua verificada de alta compatibilidad.",
+    "fr": "PairPals: Couple Friends 40+ est une application Android privée et sans publicité conçue principalement pour les couples mariés, partenaires de longue date, parents dont les enfants ont quitté le foyer, expatriés et retraités de 40, 50, 60 et 70+ ans recherchant des amitiés authentiques et 100 % platoniques.\n\nContrairement aux réseaux sociaux publics ou aux applications de rencontre, PairPals n'a ni annuaire consultable, ni balayage, ni messages non sollicités. Vous remplissez un profil de couple partagé simple—tranche d'âge, pays principaux ou secondaires, jusqu'à trois langues parlées, style de vie et activités préférées—et PairPals effectue une mise en relation bilatérale dans les deux sens. Vos coordonnées ne sont jamais publiques et sont partagées uniquement par e-mail officiel lors d'une compatibilité mutuelle vérifiée.",
+    "de": "PairPals: Couple Friends 40+ ist eine private, werbefreie Android-App für verheiratete Paare, langjährige Partner, Empty Nesters, Expats und Ruheständler in den 40ern, 50ern, 60ern und 70+, die echte, 100 % platonische Freundschaften suchen.\n\nAnders als öffentliche soziale Netzwerke oder Dating-Apps bietet PairPals kein durchsuchbares Mitgliederverzeichnis, kein Swipen und keine unerwünschten Nachrichten. Sie erstellen ein gemeinsames Paarprofil—mit Altersgruppe, Haupt- oder Zweitländern, bis zu drei Sprachen, Lebensstil und Lieblingsaktivitäten—und PairPals prüft die Kompatibilität beidseitig. Kontaktdaten sind niemals öffentlich sichtbar und werden erst bei einem bestätigten, hochkompatiblen gegenseitigen Match per offizieller Match-E-Mail geteilt.",
+    "pt": "PairPals: Couple Friends 40+ é um aplicativo Android privado e sem anúncios criado principalmente para casais casados, parceiros de longa data, casais com filhos crescidos, expatriados e aposentados na faixa dos 40, 50, 60 e 70+ anos que buscam amizades genuínas e 100% platônicas.\n\nDiferente de redes sociais públicas ou apps de namoro, o PairPals não tem diretório pesquisável, nem deslizar perfis nem mensagens indesejadas. Vocês preenchem um perfil compartilhado simples—com faixa etária, países principais ou sazonais, até três idiomas, estilo de vida e atividades favoritas—e o PairPals faz correspondência bilateral nas duas direções. Os dados de contato nunca ficam públicos e só são enviados por e-mail oficial quando ocorre uma combinação mútua verificada de alta compatibilidade.",
+    "it": "PairPals: Couple Friends 40+ è un'app Android privata e senza pubblicità creata principalmente per coppie sposate, partner di lunga data, genitori con figli ormai grandi, espatriati e pensionati di 40, 50, 60 e 70+ anni che desiderano amicizie autentiche e 100% platoniche.\n\nA differenza dei social pubblici o delle app di incontri, PairPals non ha elenchi ricercabili, nessuno scorrimento e nessun messaggio indesiderato. Compilate un semplice profilo di coppia condiviso—fascia d'età, paesi principali o stagionali, fino a tre lingue parlate, stile di vita e attività preferite—e PairPals esegue un abbinamento bilaterale in entrambe le direzioni. I recapiti non sono mai pubblici e vengono condivisi solo tramite email ufficiale in caso di match reciproco verificato ad alta compatibilità.",
+    "ru": "PairPals: Couple Friends 40+ — приватное Android-приложение без рекламы, созданное в основном для женатых пар, давних партнёров, экспатов и людей 40, 50, 60 и 70+ лет, которым нужна искренняя, на 100% платоническая дружба.\n\nВ отличие от публичных соцсетей и приложений для знакомств, в PairPals нет открытого каталога профилей, свайпов и навязчивых сообщений. Вы заполняете простой совместный профиль пары — возрастную категорию, основную или сезонную страну проживания, до трёх языков, образ жизни и любимые занятия — а PairPals подбирает пары двусторонне по взаимным критериям. Контакты никогда не публикуются и отправляются только в официальном письме о совпадении при подтверждённой высокой взаимной совместимости.",
+    "he": "PairPals: Couple Friends 40+ היא אפליקציית אנדרואיד פרטית וללא פרסומות, שנוצרה בעיקר עבור זוגות נשואים, בני זוג ותיקים, הורים שילדיהם עזבו את הבית, ישראלים בחו\"ל וגמלאים בגילאי 40, 50, 60 ו-70+ המחפשים חברות אמיתית ו-100% אפלטונית.\n\nבניגוד לרשתות חברתיות פתוחות או אפליקציות היכרויות, ב-PairPals אין מדריך משתמשים פתוח, אין החלקות ואין הודעות לא רצויות. אתם ממלאים פרופיל זוגי משותף ופשוט — הכולל קבוצת גיל, מדינות מגורים קבועות או עונתיות, עד שלוש שפות, סגנון חיים ותחומי עניין — ו-PairPals מבצעת התאמה דו-צדדית בשני הכיוונים. פרטי הקשר לעולם אינם מוצגים בפומבי ומשותפים רק באימייל התאמה רשמי כאשר נמצאת התאמה הדדית גבוהה ומאומתת.",
+    "ko": "PairPals: Couple Friends 40+는 진정성 있고 100% 순수한 우정을 원하는 40대, 50대, 60대, 70대 이상 부부, 오랜 연인, 자녀가 독립한 부부, 해외 거주자, 은퇴자분들을 위해 만들어진 비공개 무광고 Android 앱입니다.\n\n공개 소셜 피드나 데이팅 앱과 달리 검색 가능한 회원 목록, 스와이프, 원치 않는 메시지가 전혀 없습니다. 연령대, 주요 및 체류 국가, 최대 3개 사용 언어, 라이프스타일 분위기, 선호 활동을 담은 간단한 공동 커플 프로필을 작성하면 PairPals가 양방향 호환성 매칭을 진행합니다. 연락처는 절대 공개되지 않으며, 상호 높은 적합도가 검증된 경우에만 공식 매치 이메일을 통해 안전하게 공유됩니다.",
+    "ja": "PairPals: Couple Friends 40+ は、40代・50代・60代・70代以上のご夫婦、長年連れ添うパートナー、子育てを終えたご夫婦、海外在住者、リタイア世代の方が、100％純粋で誠実な友人関係を築くための非公開・広告なしAndroidアプリです。\n\n公開SNSやマッチングアプリと異なり、検索可能な会員一覧やスワイプ、見知らぬ人からのメッセージはありません。年齢層、主な居住国・滞在国、最大3つの言語、ライフスタイルの雰囲気、好きなアクティビティを共有プロフィールに入力すると、PairPalsが双方向で相性を判定します。連絡先が公開されることはなく、双方の条件が一致した高い相性のマッチが成立した場合にのみ公式マッチメールで共有されます。",
+    "zh": "PairPals: Couple Friends 40+ 是一款私密、无广告的 Android 应用，专为 40、50、60 及 70 岁以上的已婚夫妇、长期伴侣、空巢家庭、海外居住者和退休人士打造，帮助大家结交真挚、100% 纯粹的友谊。\n\n与公开社交平台或约会软件不同，PairPals 没有可搜索的会员目录，没有左右滑动，也没有陌生人的打扰消息。你们只需填写一份简单的伴侣共享资料——包括年龄段、常住或旅居国家、最多三种使用语言、生活风格及喜爱的活动——PairPals 就会进行双向契合度匹配。联系方式绝不会公开显示，仅在双方互相满足高契合度条件后，才会通过官方匹配邮件分享。"
   },
   "problemsSolved": {
     "en": [
@@ -46,7 +46,7 @@
       },
       {
         "problem": "Wasting time on one-sided connections with people who do not share your language, location, or socializing style.",
-        "solution": "Bilateral Compatibility Matching checks both couples’ criteria—age bracket, primary/part-time countries, up to 3 spoken languages, activities, and couple vibes—before making an introduction."
+        "solution": "Bilateral Compatibility Matching checks both couples' criteria—age bracket, primary/part-time countries, up to 3 spoken languages, activities, and couple vibes—before making an introduction."
       },
       {
         "problem": "Cluttered, ad-heavy apps with tiny text that are frustrating to read and navigate.",
@@ -55,66 +55,517 @@
     ],
     "es": [
       {
-        "problem": "Hacer nuevas amistades genuinas en pareja después de los 40, especialmente tras mudarse, jubilarse o cuando los hijos se van de casa.",
-        "solution": "Se centra exclusivamente en adultos de 40+ (40, 50, 60 y 70+) que buscan amistades auténticas y 100 % platónicas para salir a cenar, disfrutar de la cultura, viajar y compartir buena compañía."
+        "problem": "Hacer nuevas amistades genuinas en pareja después de los 40, especialmente tras mudarse, jubilarse o cuando los hijos se independizan.",
+        "solution": "Se centra exclusivamente en adultos de 40+ años (40, 50, 60 y 70+) que buscan amistades auténticas y 100% platónicas para cenar, disfrutar de la cultura, viajar y compartir el día a día."
       },
       {
-        "problem": "Perfiles públicos incómodos, deslizamientos interminables, ambiente de apps de citas y mensajes no deseados de desconocidos.",
-        "solution": "Privada por diseño: no existe directorio público ni muro abierto. Nadie puede explorar ni buscar vuestro perfil, y vuestros datos de contacto nunca quedan expuestos."
+        "problem": "Perfiles públicos incómodos, deslizamientos interminables, ambiente de app de citas y mensajes no deseados de desconocidos.",
+        "solution": "Privado por diseño: no existe directorio público ni muro abierto. Nadie puede buscar ni ver tu perfil, y tus datos de contacto nunca se exponen."
       },
       {
-        "problem": "Perder tiempo en contactos unilaterales con personas que no comparten vuestro idioma, ubicación o forma de socializar.",
-        "solution": "El emparejamiento bilateral comprueba los criterios de ambas parejas —franja de edad, países principales o parciales, hasta 3 idiomas, actividades y afinidades— antes de presentaros."
+        "problem": "Perder tiempo en conexiones unilaterales con personas que no comparten tu idioma, ubicación o estilo social.",
+        "solution": "El emparejamiento bilateral verifica los criterios de ambas parejas—edad, países, hasta 3 idiomas, actividades y estilo—antes de presentarlas."
       },
       {
-        "problem": "Aplicaciones recargadas de anuncios y con letra diminuta que resultan incómodas de leer y usar.",
-        "solution": "Experiencia limpia y 100 % sin anuncios, traducida a 31 idiomas y con zoom de texto instantáneo integrado (100 %, 120 % y 140 %) para leer sin esfuerzo."
+        "problem": "Aplicaciones saturadas de anuncios y con letra pequeña difíciles de leer y usar.",
+        "solution": "Experiencia limpia y 100% sin anuncios traducida a 31 idiomas, con zoom de texto instantáneo integrado (100%, 120% y 140%) para leer sin esfuerzo."
       }
     ],
     "fr": [
       {
-        "problem": "Se faire de vrais nouveaux amis en couple après 40 ans — surtout après un déménagement, la retraite ou le départ des enfants.",
-        "solution": "Dédiée exclusivement aux adultes de 40 ans et plus (40, 50, 60 et 70+) recherchant des amitiés authentiques et 100 % platoniques pour les sorties, la culture, les voyages et le quotidien."
+        "problem": "Se faire de vrais nouveaux amis en couple après 40 ans, surtout après un déménagement, la retraite ou le départ des enfants.",
+        "solution": "Dédié exclusivement aux adultes de 40+ ans (40, 50, 60 et 70+) recherchant des amitiés authentiques et 100 % platoniques autour des sorties, de la culture et des voyages."
       },
       {
-        "problem": "Les profils sociaux publics gênants, le balayage sans fin, l'ambiance appli de rencontre et les messages indésirables d'inconnus.",
-        "solution": "Privée par conception : aucun annuaire public ni fil ouvert. Personne ne peut consulter ou rechercher votre profil, et vos coordonnées ne sont jamais rendues publiques."
+        "problem": "Profils publics gênants, balayages sans fin, ambiance de site de rencontre et messages non sollicités d'inconnus.",
+        "solution": "Privé par conception : aucun annuaire public ni fil ouvert. Personne ne peut consulter votre profil et vos coordonnées ne sont jamais rendues publiques."
       },
       {
-        "problem": "Perdre du temps dans des contacts à sens unique avec des personnes ne partageant ni votre langue, ni votre lieu de vie, ni votre style social.",
-        "solution": "La mise en relation bilatérale vérifie les critères des deux couples — tranche d'âge, pays principaux ou partiels, jusqu'à 3 langues, activités et affinités — avant toute présentation."
+        "problem": "Perdre du temps dans des échanges à sens unique avec des personnes ne partageant ni votre langue, ni votre lieu, ni votre rythme.",
+        "solution": "La compatibilité bilatérale vérifie les critères des deux couples—tranche d'âge, pays, jusqu'à 3 langues, activités et affinités—avant toute mise en relation."
       },
       {
-        "problem": "Les applications encombrées de publicités aux textes minuscules, pénibles à lire et à utiliser.",
-        "solution": "Une interface épurée, 100 % sans publicité, traduite en 31 langues et dotée d'un zoom texte instantané (100 %, 120 % et 140 %) pour un confort de lecture optimal."
+        "problem": "Applications encombrées de publicités avec des textes minuscules pénibles à lire.",
+        "solution": "Interface épurée et 100 % sans publicité en 31 langues, avec zoom de texte instantané intégré (100 %, 120 % et 140 %) pour une lecture confortable."
       }
     ],
     "de": [
       {
-        "problem": "Nach 40 echte neue Paarf­reundschaften zu schließen — besonders nach einem Umzug, dem Renteneintritt oder dem Auszug der Kinder.",
-        "solution": "Speziell für Erwachsene ab 40 (40er, 50er, 60er und 70+), die authentische, 100 % platonische Freundschaften für Restaurantbesuche, Kultur, Reisen und gemeinsame Zeit suchen."
+        "problem": "Echte neue Paare als Freunde ab 40 zu finden—besonders nach einem Umzug, dem Renteneintritt oder dem Auszug der Kinder.",
+        "solution": "Konzentriert sich ausschließlich auf Erwachsene 40+ (40er, 50er, 60er, 70+), die authentische, 100 % platonische Freundschaften für Kultur, Essen, Reisen und Alltag suchen."
       },
       {
-        "problem": "Unangenehme öffentliche Profile, endloses Wischen, Dating-App-Atmosphäre und unerwünschte Nachrichten von Fremden.",
-        "solution": "Privatsphäre ab Werk: Es gibt kein öffentliches Verzeichnis und keinen offenen Feed. Niemand kann euer Profil durchsuchen, und Kontaktdaten bleiben strikt verborgen."
+        "problem": "Unangenehme öffentliche Profile, endloses Swipen, Dating-App-Atmosphäre und unerwünschte Nachrichten von Fremden.",
+        "solution": "Privatsphäre von Grund auf: Kein öffentliches Mitgliederverzeichnis und kein offener Feed. Niemand kann Ihr Profil durchsuchen, und Kontaktdaten bleiben privat."
       },
       {
-        "problem": "Zeitverlust durch einseitige Kontakte mit Menschen, die Sprache, Standort oder Lebensstil nicht teilen.",
-        "solution": "Das gegenseitige Kompatibilitäts-Matching prüft die Kriterien beider Paare — Altersgruppe, Haupt-/Teilzeitländer, bis zu 3 Sprachen, Aktivitäten und Stil — bevor es euch vorstellt."
+        "problem": "Zeitverlust durch einseitige Kontakte mit Menschen, die Sprache, Region oder Lebensstil nicht teilen.",
+        "solution": "Bilaterales Kompatibilitäts-Matching prüft die Kriterien beider Paare—Altersgruppe, Länder, bis zu 3 Sprachen, Aktivitäten und Stil—bevor eine Vorstellung erfolgt."
       },
       {
-        "problem": "Überladene, werbelastige Apps mit winziger Schrift, die schwer zu lesen und umständlich zu bedienen sind.",
-        "solution": "Aufgeräumtes, 100 % werbefreies Design in 31 Sprachen mit integriertem Sofort-Textzoom (100 %, 120 % und 140 %) für müheloses Lesen."
+        "problem": "Überladene Apps voller Werbung und winziger Schrift, die schwer zu bedienen sind.",
+        "solution": "Klare, 100 % werbefreie Oberfläche in 31 Sprachen mit integriertem Sofort-Textzoom (100 %, 120 % und 140 %) für müheloses Lesen."
       }
     ],
     "pt": [
       {
-        "problem": "Fazer novas amizades genuínas de casal após os 40 — especialmente depois de mudar de cidade, aposentar-se ou ficar com o ninho vazio.",
-        "solution": "Foca exclusivamente em adultos 40+ (40, 50, 60 e 70+) em busca de amizades autênticas e 100% platônicas para jantares, cultura, viagens e boa companhia."
+        "problem": "Fazer novas amizades genuínas em casal depois dos 40—especialmente após mudar de cidade, se aposentar ou ver os filhos saírem de casa.",
+        "solution": "Focado exclusivamente em adultos 40+ (40, 50, 60 e 70+) que buscam amizades autênticas e 100% platônicas para jantares, cultura, viagens e convivência."
       },
       {
-        "problem": "Perfis públicos desconfortáveis, deslizar infinito, clima de aplicativo de namoro e mensagens indesejadas de desconhecidos.",
-        "solution": "Privacidade desde a origem: não há diretório público nem feed aberto. Ninguém pode navegar ou pesquisar seu perfil, e os contatos nunca ficam expostos."
+        "problem": "Perfis públicos desconfortáveis, deslizar infinito, clima de aplicativo de namoro e mensagens indesejadas de estranhos.",
+        "solution": "Privacidade desde a origem: não há diretório público nem feed aberto. Ninguém pode pesquisar ou ver seu perfil, e seus contatos nunca ficam expostos."
       },
       {
-        "problem": "Perder tempo com conexões unilater
+        "problem": "Perder tempo com conexões unilaterais com pessoas que não compartilham seu idioma, localização ou estilo social.",
+        "solution": "A correspondência bilateral verifica os critérios dos dois casais—faixa etária, países, até 3 idiomas, atividades e afinidades—antes de fazer a apresentação."
+      },
+      {
+        "problem": "Aplicativos poluídos, cheios de anúncios e com letras minúsculas difíceis de ler.",
+        "solution": "Experiência limpa e 100% sem anúncios em 31 idiomas, com zoom instantâneo de texto integrado (100%, 120% e 140%) para leitura confortável."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Stringere nuove amicizie sincere di coppia dopo i 40 anni—soprattutto dopo un trasferimento, la pensione o quando i figli lasciano casa.",
+        "solution": "Dedicato esclusivamente ad adulti 40+ (40, 50, 60 e 70+) in cerca di amicizie autentiche e 100% platoniche per cene, cultura, viaggi e compagnia."
+      },
+      {
+        "problem": "Profili social pubblici scomodi, scorrimenti infiniti, atmosfera da app di incontri e messaggi indesiderati da sconosciuti.",
+        "solution": "Privato per progettazione: nessun elenco pubblico né feed aperto. Nessuno può cercare il vostro profilo e i recapiti non sono mai esposti."
+      },
+      {
+        "problem": "Perdere tempo in contatti a senso unico con persone che non condividono lingua, località o stile di socializzazione.",
+        "solution": "L'abbinamento bilaterale verifica i criteri di entrambe le coppie—età, paesi, fino a 3 lingue, attività e affinità—prima di qualsiasi presentazione."
+      },
+      {
+        "problem": "App affollate, piene di pubblicità e con testi minuscoli difficili da leggere.",
+        "solution": "Esperienza pulita e 100% senza pubblicità in 31 lingue, con zoom istantaneo del testo integrato (100%, 120% e 140%) per leggere senza fatica."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Найти искренних новых друзей-пар после 40 лет — особенно после переезда, выхода на пенсию или когда дети выросли.",
+        "solution": "Фокусируется исключительно на взрослых 40+ (40, 50, 60 и 70+ лет), ищущих настоящую 100% платоническую дружбу для ужинов, культуры, путешествий и общения."
+      },
+      {
+        "problem": "Некомфортные публичные анкеты, бесконечные свайпы, атмосфера сайтов знакомств и навязчивые сообщения от незнакомцев.",
+        "solution": "Приватность по умолчанию: нет открытого каталога и ленты. Никто не может просматривать ваш профиль, а контакты никогда не видны посторонним."
+      },
+      {
+        "problem": "Потеря времени на односторонние контакты с людьми, не совпадающими по языку, стране или стилю общения.",
+        "solution": "Двусторонний подбор совместимости проверяет критерии обеих пар — возраст, страны, до 3 языков, интересы и стиль — до знакомства."
+      },
+      {
+        "problem": "Перегруженные приложения с рекламой и мелким шрифтом, неудобные для чтения.",
+        "solution": "Чистый интерфейс на 100% без рекламы на 31 языке со встроенным мгновенным увеличением текста (100%, 120% и 140%)."
+      }
+    ],
+    "he": [
+      {
+        "problem": "למצוא חברים זוגיים אמיתיים אחרי גיל 40 — במיוחד אחרי מעבר דירה, פרישה או כשהילדים עוזבים את הבית.",
+        "solution": "מתמקד אך ורק במבוגרים 40+ (בני 40, 50, 60 ו-70+) המחפשים חברות אמיתית ו-100% אפלטונית לבילויים, תרבות, טיולים ושיחות טובות."
+      },
+      {
+        "problem": "פרופילים ציבוריים מביכים, החלקות אינסופיות, אווירת היכרויות והודעות לא רצויות מזרים.",
+        "solution": "פרטיות מלאה כברירת מחדל — אין מדריך חברים פתוח ואין פיד ציבורי. אף אחד לא יכול לחפש את הפרופיל שלכם, ופרטי הקשר אינם נחשפים."
+      },
+      {
+        "problem": "בזבוז זמן על קשרים חד-צדדיים עם אנשים שלא חולקים את השפה, האזור או סגנון הבילוי שלכם.",
+        "solution": "התאמה דו-צדדית בודקת את ההעדפות של שני הזוגות — גיל, מדינות, עד 3 שפות, פעילויות ואווירה — לפני שיוצרים היכרות."
+      },
+      {
+        "problem": "אפליקציות עמוסות פרסומות עם טקסט זעיר שקשה לקרוא ולנווט בהן.",
+        "solution": "חוויה נקייה ו-100% ללא פרסומות ב-31 שפות, כולל הגדלת טקסט מיידית מובנית (100%, 120% ו-140%) לקריאה נוחה."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "40대 이후—특히 이사, 은퇴, 자녀 독립 이후—진정성 있는 새로운 부부·커플 친구를 사귀기 어렵습니다.",
+        "solution": "식사, 문화생활, 여행, 일상 교류를 위한 100% 순수한 우정을 찾는 40대·50대·60대·70대 이상 성인에게만 집중합니다."
+      },
+      {
+        "problem": "부담스러운 공개 프로필, 끝없는 스와이프, 데이팅 앱 같은 분위기, 낯선 사람의 원치 않는 메시지.",
+        "solution": "설계부터 비공개: 공개 회원 목록이나 피드가 없습니다. 누구도 프로필을 검색할 수 없으며 연락처는 절대 외부에 노출되지 않습니다."
+      },
+      {
+        "problem": "언어, 지역, 교류 스타일이 맞지 않는 일방적인 만남에 시간을 낭비하게 됩니다.",
+        "solution": "양방향 호환성 매칭이 연령대, 국가, 최대 3개 언어, 활동, 커플 분위기 등 양측 기준을 모두 확인한 뒤에만 소개합니다."
+      },
+      {
+        "problem": "광고가 가득하고 글씨가 너무 작아 읽기 불편한 복잡한 앱.",
+        "solution": "31개 언어를 지원하는 100% 무광고 깔끔한 화면과 즉시 텍스트 확대 기능(100%, 120%, 140%)으로 편안하게 읽을 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "40歳以降、特に引っ越しや退職、子育て終了後に、気の合う新しいご夫婦・カップル友人を見つけるのが難しい。",
+        "solution": "食事・文化・旅行・日常の交流を楽しめる100％純粋な友情を求める40代・50代・60代・70代以上に特化しています。"
+      },
+      {
+        "problem": "公開プロフィールへの抵抗感、際限ないスワイプ、恋愛アプリのような雰囲気、見知らぬ人からの連絡。",
+        "solution": "完全非公開設計：会員一覧や公開フィードはありません。プロフィールを検索されることも、連絡先が公開されることもありません。"
+      },
+      {
+        "problem": "言語や居住地、交流スタイルが合わない一方的なやり取りに時間を費やしてしまう。",
+        "solution": "双方向の相性マッチングが、年齢層・国・最大3言語・アクティビティ・雰囲気を双方の条件で確認してからご紹介します。"
+      },
+      {
+        "problem": "広告が多く文字が小さすぎて読みにくく使いづらいアプリ。",
+        "solution": "31言語対応の100％広告なしデザインに加え、文字サイズを即座に変更できるズーム機能（100％・120％・140％）を搭載しています。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "40岁以后——尤其是搬家、退休或子女独立后——很难结交到志同道合的新伴侣朋友。",
+        "solution": "专注于40、50、60及70岁以上人群，只为寻找聚餐、文化、旅行与日常陪伴的100%纯粹真挚友谊。"
+      },
+      {
+        "problem": "令人不适的公开社交资料、无休止的滑动浏览、约会软件氛围以及陌生人的打扰信息。",
+        "solution": "从设计之初即注重隐私：没有公开会员目录或动态流，无人能浏览或搜索您的资料，联系方式绝不公开。"
+      },
+      {
+        "problem": "把时间浪费在语言、地区或社交风格不一致的单向联系上。",
+        "solution": "双向契合度匹配会在介绍前同时核对双方条件——年龄段、国家、最多3种语言、活动偏好与相处风格。"
+      },
+      {
+        "problem": "充斥广告、界面杂乱且字体过小、难以阅读和操作的应用程序。",
+        "solution": "清爽且100%无广告的体验，支持31种语言，并内置即时文字缩放（100%、120%、140%），阅读轻松自如。"
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "100% platonic friendship matching designed for adults 40+, 50s, 60s, and 70+",
+      "Private by Design—zero public profile browsing, zero feeds, and zero unsolicited messaging",
+      "Bilateral mutual-consent matching across age bracket, countries, up to 3 spoken languages, activities, and lifestyle vibes",
+      "Official Match Email introductions with a compatibility breakdown and direct contact details only upon mutual match",
+      "Completely ad-free interface available in 31 languages with instant 100%, 120%, and 140% text zoom",
+      "One active couple profile per email with encrypted cloud security and immediate permanent deletion anytime"
+    ],
+    "es": [
+      "Emparejamiento 100% platónico diseñado para adultos de 40+, 50, 60 y 70+ años",
+      "Privado por diseño: sin navegación pública de perfiles, sin muros abiertos y sin mensajes no deseados",
+      "Emparejamiento bilateral con consentimiento mutuo según edad, países, hasta 3 idiomas, actividades y afinidades",
+      "Presentaciones por correo oficial de coincidencia con desglose de compatibilidad y contacto directo solo tras acuerdo mutuo",
+      "Interfaz totalmente sin anuncios en 31 idiomas con zoom de texto instantáneo al 100%, 120% y 140%",
+      "Un perfil de pareja activo por correo electrónico con seguridad cifrada en la nube y eliminación permanente inmediata en cualquier momento"
+    ],
+    "fr": [
+      "Mise en relation 100 % platonique conçue pour les adultes de 40+, 50, 60 et 70+ ans",
+      "Privé par conception : aucune consultation publique, aucun fil social et aucun message non sollicité",
+      "Mise en relation bilatérale par consentement mutuel selon l'âge, les pays, jusqu'à 3 langues, les activités et le style de vie",
+      "Introduction par e-mail officiel avec détail de compatibilité et coordonnées directes uniquement en cas de match mutuel",
+      "Interface entièrement sans publicité en 31 langues avec zoom de texte instantané à 100 %, 120 % et 140 %",
+      "Un seul profil de couple actif par e-mail, sécurité cloud chiffrée et suppression définitive immédiate à tout moment"
+    ],
+    "de": [
+      "100 % platonisches Freundschafts-Matching speziell für Erwachsene 40+, 50er, 60er und 70+",
+      "Privatsphäre von Grund auf: kein öffentliches Stöbern, keine Feeds und keine unerwünschten Nachrichten",
+      "Bilaterales Matching mit gegenseitigem Einverständnis nach Alter, Ländern, bis zu 3 Sprachen, Aktivitäten und Lebensstil",
+      "Offizielle Match-E-Mail mit Kompatibilitätsübersicht und direkten Kontaktdaten nur bei gegenseitigem Match",
+      "Vollständig werbefreie Oberfläche in 31 Sprachen mit sofortigem Textzoom (100 %, 120 % und 140 %)",
+      "Ein aktives Paarprofil pro E-Mail mit verschlüsselter Cloud-Sicherheit und sofortiger dauerhafter Löschung jederzeit"
+    ],
+    "pt": [
+      "Correspondência de amizade 100% platônica feita para adultos de 40+, 50, 60 e 70+ anos",
+      "Privacidade desde a origem: zero navegação pública de perfis, zero feeds e zero mensagens não solicitadas",
+      "Correspondência bilateral com consentimento mútuo por faixa etária, países, até 3 idiomas, atividades e estilo de vida",
+      "Apresentações por e-mail oficial de combinação com resumo de compatibilidade e contato direto apenas em caso de match mútuo",
+      "Interface totalmente sem anúncios em 31 idiomas com zoom instantâneo de texto em 100%, 120% e 140%",
+      "Um perfil de casal ativo por e-mail, segurança criptografada na nuvem e exclusão permanente imediata a qualquer momento"
+    ],
+    "it": [
+      "Abbinamento di amicizia 100% platonica pensato per adulti di 40+, 50, 60 e 70+ anni",
+      "Privato per progettazione: zero profili pubblici sfogliabili, zero feed e zero messaggi indesiderati",
+      "Abbinamento bilaterale a consenso reciproco per fascia d'età, paesi, fino a 3 lingue, attività e stile di vita",
+      "Presentazioni tramite email ufficiale di match con riepilogo di compatibilità e contatti diretti solo in caso di match reciproco",
+      "Interfaccia completamente senza pubblicità in 31 lingue con zoom istantaneo del testo al 100%, 120% e 140%",
+      "Un profilo di coppia attivo per email con sicurezza cloud crittografata ed eliminazione permanente immediata in qualsiasi momento"
+    ],
+    "ru": [
+      "100% платонический подбор друзей, созданный для взрослых 40+, 50, 60 и 70+ лет",
+      "Приватность по умолчанию — никакого открытого просмотра профилей, лент и непрошеных сообщений",
+      "Двусторонний подбор по взаимному согласию: возраст, страны, до 3 языков, увлечения и стиль жизни",
+      "Официальное письмо о совпадении с разбором совместимости и прямыми контактами только при взаимном совпадении",
+      "Интерфейс полностью без рекламы на 31 языке с мгновенным масштабированием текста 100%, 120% и 140%",
+      "Один активный профиль пары на email с шифрованием в облаке и мгновенным полным удалением в любой момент"
+    ],
+    "he": [
+      "התאמת חברויות 100% אפלטוניות המיועדת למבוגרים בגילאי 40+, 50, 60 ו-70+",
+      "פרטיות מלאה — ללא דפדוף ציבורי בפרופילים, ללא פידים וללא הודעות לא רצויות",
+      "התאמה דו-צדדית בהסכמה הדדית לפי גיל, מדינות, עד 3 שפות, פעילויות וסגנון חיים",
+      "היכרות באימייל התאמה רשמי עם פירוט התאמה ופרטי קשר ישירים רק בעת התאמה הדדית",
+      "ממשק נקי לחלוטין מפרסומות ב-31 שפות עם הגדלת טקסט מיידית של 100%, 120% ו-140%",
+      "פרופיל זוגי פעיל אחד לכל אימייל עם אבטחת ענן מוצפנת ומחיקה מלאה ומיידית בכל עת"
+    ],
+    "ko": [
+      "40대, 50대, 60대, 70대 이상 성인을 위한 100% 순수한 우정 매칭",
+      "철저한 비공개 설계—공개 프로필 검색 없음, 피드 없음, 원치 않는 메시지 없음",
+      "연령대, 국가, 최대 3개 언어, 선호 활동, 라이프스타일 분위기에 따른 양방향 상호 동의 매칭",
+      "상호 매칭 성사 시에만 호환성 분석과 직접 연락처가 담긴 공식 매치 이메일 발송",
+      "31개 언어를 지원하는 100% 무광고 인터페이스와 즉시 100%·120%·140% 텍스트 확대",
+      "이메일당 하나의 활성 커플 프로필, 암호화된 클라우드 보안 및 언제든 즉시 영구 삭제 가능"
+    ],
+    "ja": [
+      "40代・50代・60代・70代以上の大人のための100％純粋な友人マッチング",
+      "プライバシー重視設計：公開プロフィール閲覧・フィード・不要なメッセージ一切なし",
+      "年齢層・居住国・最大3言語・アクティビティ・雰囲気による双方向の相互同意マッチング",
+      "相互マッチ成立時のみ相性内訳と連絡先を届ける公式マッチメールでのご紹介",
+      "31言語対応の完全広告なしUIと、100％・120％・140％の即時テキスト拡大機能",
+      "1メールアドレスにつき1つの有効なカップルプロフィール、暗号化クラウド保護、いつでも即時完全削除可能"
+    ],
+    "zh": [
+      "专为40、50、60及70岁以上成年人打造的100%纯粹友谊匹配",
+      "隐私优先设计——零公开资料浏览、零社交信息流、零陌生人打扰",
+      "基于年龄段、国家、最多3种语言、兴趣活动与生活风格的双向互选匹配",
+      "仅在双方互相匹配成功后，通过官方匹配邮件发送契合度解析及直接联系方式",
+      "完全无广告界面，支持31种语言，并提供100%、120%、140%即时文字缩放",
+      "每个邮箱仅限一个活跃伴侣资料，采用加密云端安全存储，随时可立即永久删除"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Install & Choose Your Language and Text Size",
+        "details": "Download PairPals: Couple Friends 40+ from Google Play and open the app. Pick your preferred language from 31 supported languages and select your most comfortable reading zoom (100%, 120%, or 140%)."
+      },
+      {
+        "title": "Authenticate Securely (One Profile per Email)",
+        "details": "Sign in with your contact email to protect identity and prevent duplicate listings. Each unique email address is linked to one private, active couple profile."
+      },
+      {
+        "title": "Complete Your Shared Couple Profile & Preferences",
+        "details": "Fill out your couple profile together—specifying your couple type, general age bracket, primary or part-time countries, up to three spoken languages, preferred social activities (such as dining out, theater, concerts, museums, travel, or weekend road trips), couple vibes, and socializing style."
+      },
+      {
+        "title": "Let Private Bilateral Matching Work for You",
+        "details": "No swiping or browsing required. PairPals privately evaluates compatibility in both directions using your preferences—your profile and contact details stay completely hidden from public view."
+      },
+      {
+        "title": "Receive an Official Match Email & Connect at Your Own Pace",
+        "details": "When a verified high-compatibility bilateral match is found with mutual consent, both couples receive an official match email containing the compatibility breakdown and direct contact details so you can introduce yourselves comfortably. You can update or permanently delete your profile and all cloud data anytime inside the app."
+      }
+    ],
+    "es": [
+      {
+        "title": "Instala y elige idioma y tamaño de texto",
+        "details": "Descarga PairPals: Couple Friends 40+ desde Google Play y abre la app. Elige tu idioma entre los 31 disponibles y selecciona el zoom de lectura más cómodo (100%, 120% o 140%)."
+      },
+      {
+        "title": "Autenticación segura (un perfil por correo)",
+        "details": "Inicia sesión con tu correo de contacto para proteger tu identidad y evitar duplicados. Cada dirección de correo está vinculada a un único perfil de pareja privado y activo."
+      },
+      {
+        "title": "Completa vuestro perfil de pareja y preferencias",
+        "details": "Rellenad juntos el perfil indicando tipo de pareja, rango de edad, países principales o estacionales, hasta tres idiomas, actividades preferidas (cenas, teatro, conciertos, museos, viajes o escapadas), afinidades y estilo social."
+      },
+      {
+        "title": "Deja actuar al emparejamiento bilateral privado",
+        "details": "No hace falta deslizar ni explorar perfiles. PairPals evalúa la compatibilidad de forma privada en ambos sentidos; vuestro perfil y datos de contacto permanecen totalmente ocultos al público."
+      },
+      {
+        "title": "Recibe el correo oficial de coincidencia y conecta a tu ritmo",
+        "details": "Cuando se encuentra una coincidencia bilateral verificada de alta compatibilidad, ambas parejas reciben un correo oficial con el resumen y los datos de contacto directos. Podéis actualizar o eliminar permanentemente el perfil y todos los datos en cualquier momento."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Installez et choisissez langue et taille de texte",
+        "details": "Téléchargez PairPals: Couple Friends 40+ sur Google Play et ouvrez l'application. Choisissez votre langue parmi 31 langues et sélectionnez votre zoom de lecture idéal (100 %, 120 % ou 140 %)."
+      },
+      {
+        "title": "Connectez-vous en toute sécurité (un profil par e-mail)",
+        "details": "Connectez-vous avec votre adresse e-mail de contact pour protéger votre identité et éviter les doublons. Chaque adresse correspond à un seul profil de couple privé et actif."
+      },
+      {
+        "title": "Remplissez votre profil de couple et vos préférences",
+        "details": "Complétez ensemble votre profil : type de couple, tranche d'âge, pays principaux ou secondaires, jusqu'à trois langues parlées, activités appréciées (restaurants, théâtre, concerts, musées, voyages, escapades), style de vie et mode de socialisation."
+      },
+      {
+        "title": "Laissez la mise en relation bilatérale agir en privé",
+        "details": "Aucun balayage ni recherche à faire. PairPals évalue en privé la compatibilité dans les deux sens selon vos critères—votre profil et vos coordonnées restent totalement invisibles au public."
+      },
+      {
+        "title": "Recevez l'e-mail officiel de match et échangez à votre rythme",
+        "details": "Lorsqu'un match bilatéral vérifié à forte compatibilité est trouvé, les deux couples reçoivent un e-mail officiel avec l'analyse de compatibilité et les coordonnées directes. Vous pouvez modifier ou supprimer définitivement votre profil et toutes vos données à tout moment."
+      }
+    ],
+    "de": [
+      {
+        "title": "Installieren & Sprache sowie Textgröße wählen",
+        "details": "Laden Sie PairPals: Couple Friends 40+ bei Google Play herunter und öffnen Sie die App. Wählen Sie Ihre bevorzugte Sprache aus 31 Sprachen sowie den angenehmsten Lesezoom (100 %, 120 % oder 140 %)."
+      },
+      {
+        "title": "Sicher anmelden (ein Profil pro E-Mail)",
+        "details": "Melden Sie sich mit Ihrer Kontakt-E-Mail an, um Ihre Identität zu schützen und doppelte Einträge zu vermeiden. Jede E-Mail-Adresse ist genau einem privaten, aktiven Paarprofil zugeordnet."
+      },
+      {
+        "title": "Gemeinsames Paarprofil & Vorlieben ausfüllen",
+        "details": "Erstellen Sie gemeinsam Ihr Profil—mit Paartyp, Altersgruppe, Haupt- oder Zweitländern, bis zu drei Sprachen, bevorzugten Aktivitäten (Essen gehen, Theater, Konzerte, Museen, Reisen, Wochenendausflüge) sowie Lebens- und Geselligkeitsstil."
+      },
+      {
+        "title": "Privates bilaterales Matching für sich arbeiten lassen",
+        "details": "Kein Swipen oder Suchen nötig. PairPals prüft die Kompatibilität privat in beide Richtungen—Ihr Profil und Ihre Kontaktdaten bleiben vollständig vor der Öffentlichkeit verborgen."
+      },
+      {
+        "title": "Offizielle Match-E-Mail erhalten & in eigenem Tempo kennenlernen",
+        "details": "Bei einem bestätigten, hochkompatiblen gegenseitigen Match erhalten beide Paare eine offizielle Match-E-Mail mit Kompatibilitätsübersicht und direkten Kontaktdaten. Sie können Ihr Profil und alle Cloud-Daten jederzeit in der App ändern oder endgültig löschen."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Instale e escolha idioma e tamanho do texto",
+        "details": "Baixe o PairPals: Couple Friends 40+ no Google Play e abra o app. Escolha seu idioma entre 31 opções e selecione o zoom de leitura mais confortável (100%, 120% ou 140%)."
+      },
+      {
+        "title": "Autentique-se com segurança (um perfil por e-mail)",
+        "details": "Entre com seu e-mail de contato para proteger sua identidade e evitar cadastros duplicados. Cada endereço de e-mail fica vinculado a um único perfil de casal privado e ativo."
+      },
+      {
+        "title": "Preencha o perfil compartilhado e suas preferências",
+        "details": "Preencham juntos o perfil informando tipo de casal, faixa etária, países principais ou temporários, até três idiomas, atividades favoritas (jantares, teatro, shows, museus, viagens ou passeios de fim de semana), afinidades e estilo social."
+      },
+      {
+        "title": "Deixe a correspondência bilateral privada trabalhar",
+        "details": "Não precisa deslizar nem procurar perfis. O PairPals avalia privadamente a compatibilidade nos dois sentidos—seu perfil e seus dados de contato permanecem completamente ocultos do público."
+      },
+      {
+        "title": "Receba o e-mail oficial de match e conecte-se no seu ritmo",
+        "details": "Quando uma combinação bilateral verificada de alta compatibilidade ocorre, ambos os casais recebem um e-mail oficial com os detalhes da compatibilidade e contatos diretos. Vocês podem atualizar ou excluir permanentemente o perfil e todos os dados na nuvem quando quiserem."
+      }
+    ],
+    "it": [
+      {
+        "title": "Installa e scegli lingua e dimensione del testo",
+        "details": "Scarica PairPals: Couple Friends 40+ da Google Play e apri l'app. Scegli la lingua tra 31 opzioni e seleziona lo zoom di lettura più comodo (100%, 120% o 140%)."
+      },
+      {
+        "title": "Autenticati in sicurezza (un profilo per email)",
+        "details": "Accedi con la tua email di contatto per proteggere l'identità ed evitare profili duplicati. Ogni indirizzo email è associato a un solo profilo di coppia privato e attivo."
+      },
+      {
+        "title": "Compila il profilo di coppia condiviso e le preferenze",
+        "details": "Compilate insieme il profilo indicando tipo di coppia, fascia d'età, paesi principali o stagionali, fino a tre lingue parlate, attività preferite (cene, teatro, concerti, musei, viaggi o gite), affinità e stile di socializzazione."
+      },
+      {
+        "title": "Lascia lavorare l'abbinamento bilaterale privato",
+        "details": "Nessuno scorrimento né ricerca manuale. PairPals valuta privatamente la compatibilità in entrambe le direzioni—il profilo e i recapiti restano completamente invisibili al pubblico."
+      },
+      {
+        "title": "Ricevi l'email ufficiale di match e conoscetevi con calma",
+        "details": "Quando viene trovato un match bilaterale verificato ad alta compatibilità, entrambe le coppie ricevono un'email ufficiale con il riepilogo e i contatti diretti. Potete modificare o eliminare definitivamente profilo e dati cloud in qualsiasi momento."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Установите приложение и выберите язык и размер текста",
+        "details": "Скачайте PairPals: Couple Friends 40+ из Google Play и откройте приложение. Выберите удобный язык из 31 доступного и комфортный масштаб текста (100%, 120% или 140%)."
+      },
+      {
+        "title": "Пройдите безопасный вход (один профиль на email)",
+        "details": "Войдите через контактный email, чтобы защитить данные и исключить дубликаты. К каждому адресу привязан только один приватный активный профиль пары."
+      },
+      {
+        "title": "Заполните совместный профиль пары и предпочтения",
+        "details": "Заполните профиль вместе: тип пары, возрастную группу, основные или сезонные страны, до трёх языков, любимые занятия (рестораны, театр, концерты, музеи, путешествия, поездки на выходные), стиль жизни и формат общения."
+      },
+      {
+        "title": "Доверьте подбор приватному двустороннему алгоритму",
+        "details": "Никаких свайпов и поиска. PairPals приватно оценивает совместимость в обе стороны по вашим критериям — ваш профиль и контакты полностью скрыты от посторонних."
+      },
+      {
+        "title": "Получите официальное письмо о совпадении и общайтесь в удобном темпе",
+        "details": "При подтверждённом двустороннем совпадении обе пары получают официальное письмо с разбором совместимости и прямыми контактами. Вы можете обновить или навсегда удалить профиль и все данные в облаке в любой момент прямо в приложении."
+      }
+    ],
+    "he": [
+      {
+        "title": "התקינו ובחרו שפה וגודל טקסט",
+        "details": "הורידו את PairPals: Couple Friends 40+ מ-Google Play ופתחו את האפליקציה. בחרו את השפה המועדפת מתוך 31 שפות ואת גודל הטקסט הנוח ביותר לקריאה (100%, 120% או 140%)."
+      },
+      {
+        "title": "התחברו בצורה מאובטחת (פרופיל אחד לכל אימייל)",
+        "details": "התחברו עם כתובת האימייל שלכם כדי להגן על הפרטיות ולמנוע כפילויות. כל כתובת אימייל מקושרת לפרופיל זוגי פרטי ופעיל אחד בלבד."
+      },
+      {
+        "title": "מלאו יחד את הפרופיל הזוגי וההעדפות",
+        "details": "מלאו יחד את הפרופיל: סוג הזוג, קבוצת גיל, מדינות קבועות או עונתיות, עד שלוש שפות, פעילויות אהובות (מסעדות, תיאטרון, הופעות, מוזיאונים, טיולים או סופי שבוע), אווירה וסגנון בילוי."
+      },
+      {
+        "title": "תנו להתאמה הדו-צדדית הפרטית לעבוד עבורכם",
+        "details": "אין צורך להחליק או לחפש. PairPals בודקת בפרטיות התאמה בשני הכיוונים לפי ההעדפות שלכם — הפרופיל ופרטי הקשר נשארים נסתרים לחלוטין מהציבור."
+      },
+      {
+        "title": "קבלו אימייל התאמה רשמי וצרו קשר בקצב שלכם",
+        "details": "כשנמצאת התאמה דו-צדדית גבוהה ומאומתת, שני הזוגות מקבלים אימייל רשמי עם פירוט ההתאמה ופרטי הקשר הישירים. ניתן לעדכן או למחוק לצמיתות את הפרופיל וכל נתוני הענן בכל עת מתוך האפליקציה."
+      }
+    ],
+    "ko": [
+      {
+        "title": "설치 후 언어와 글자 크기 선택",
+        "details": "Google Play에서 PairPals: Couple Friends 40+를 다운로드해 실행하세요. 지원되는 31개 언어 중 원하는 언어를 고르고 편한 읽기 배율(100%, 120%, 140%)을 선택합니다."
+      },
+      {
+        "title": "안전한 인증 (이메일당 1개 프로필)",
+        "details": "신원 보호와 중복 등록 방지를 위해 연락처 이메일로 로그인합니다. 각 이메일 주소에는 하나의 비공개 활성 커플 프로필만 연결됩니다."
+      },
+      {
+        "title": "공동 커플 프로필 및 선호도 작성",
+        "details": "커플 유형, 연령대, 주요·체류 국가, 최대 3개 언어, 선호 활동(외식, 연극, 콘서트, 미술관, 여행, 주말 드라이브 등), 커플 분위기 및 교류 스타일을 함께 입력합니다."
+      },
+      {
+        "title": "비공개 양방향 매칭에 맡기기",
+        "details": "스와이프나 검색이 필요 없습니다. PairPals가 양측 조건을 비공개로 평가하며, 프로필과 연락처는 외부에 전혀 공개되지 않습니다."
+      },
+      {
+        "title": "공식 매치 이메일 수신 및 편안한 첫 연락",
+        "details": "상호 동의 기반의 높은 호환성 매치가 성사되면 양측 커플에게 호환성 분석과 직접 연락처가 담긴 공식 매치 이메일이 발송됩니다. 앱에서 언제든 프로필과 모든 클라우드 데이터를 수정하거나 영구 삭제할 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "インストールして言語と文字サイズを選択",
+        "details": "Google PlayからPairPals: Couple Friends 40+をダウンロードして開きます。対応31言語からお好みの言語を選び、読みやすいズーム倍率（100％・120％・140％）を設定してください。"
+      },
+      {
+        "title": "安全に認証（1メールにつき1プロフィール）",
+        "details": "本人保護と重複登録防止のため、連絡先メールアドレスでサインインします。1つのメールアドレスにつき1つの非公開カップルプロフィールのみが紐づきます。"
+      },
+      {
+        "title": "共有カップルプロフィールと希望条件を入力",
+        "details": "お二人でプロフィールを作成します。カップルのタイプ、年齢層、主な居住国・滞在国、最大3つの言語、好みの活動（外食、観劇、コンサート、美術館、旅行、週末ドライブなど）、雰囲気や交流スタイルを入力します。"
+      },
+      {
+        "title": "非公開の双方向マッチングにお任せ",
+        "details": "スワイプや検索は不要です。PairPalsが希望条件に基づき双方向で相性を非公開判定し、プロフィールや連絡先が一般に公開されることはありません。"
+      },
+      {
+        "title": "公式マッチメールを受け取り、ご自身のペースで交流",
+        "details": "相互の条件に合致する高い相性のマッチが見つかると、双方のカップルに相性内訳と直接連絡先を記載した公式マッチメールが届きます。プロフィールとクラウドデータはいつでもアプリ内から更新・完全削除できます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "安装并选择语言与文字大小",
+        "details": "从 Google Play 下载并打开 PairPals: Couple Friends 40+。在支持的 31 种语言中选择您的首选语言，并挑选最舒适的阅读缩放比例（100%、120% 或 140%）。"
+      },
+      {
+        "title": "安全认证（每个邮箱限一个资料）",
+        "details": "使用您的联系邮箱登录，以保护身份并防止重复注册。每个唯一邮箱地址仅关联一个私密、活跃的伴侣资料。"
+      },
+      {
+        "title": "共同完善伴侣资料与偏好设置",
+        "details": "一起填写伴侣资料，包括伴侣类型、大致年龄段、常住或旅居国家、最多三种使用语言、喜爱的社交活动（如聚餐、戏剧、音乐会、博物馆、旅行或周末自驾）、相处氛围与社交方式。"
+      },
+      {
+        "title": "交由私密双向匹配系统为您寻找伙伴",
+        "details": "无需滑动或浏览。PairPals 会依据双方偏好私密评估双向契合度，您的资料与联系方式全程对公众完全隐藏。"
+      },
+      {
+        "title": "接收官方匹配邮件并按自己的节奏联系",
+        "details": "当系统找到经过验证的高契合度双向匹配时，双方伴侣都会收到官方匹配邮件，内含契合度解析和直接联系方式，方便自在开启交流。您随时可在应用内更新或永久删除资料及所有云端数据。"
+      }
+    ]
+  }
+}
