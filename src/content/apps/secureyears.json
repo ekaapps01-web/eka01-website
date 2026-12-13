@@ -8,10 +8,30 @@
   "instructionalVideoUrl": "",
   "featured": true,
   "tagline": {
-    "en": "Overall financial retirement savings planner for pensions, budget & cash flow."
+    "en": "Overall financial retirement savings planner for pensions, budget & cash flow.",
+    "es": "Planificador financiero integral de ahorro para la jubilación: pensiones, presupuesto y flujo de caja.",
+    "fr": "Planificateur financier complet pour l'épargne retraite, les pensions, le budget et la trésorerie.",
+    "de": "Umfassender Finanz- und Ruhestandsplaner für Renten, Haushaltsbudget und langfristigen Cashflow.",
+    "pt": "Planejador financeiro completo de poupança para aposentadoria, pensões, orçamento e fluxo de caixa.",
+    "it": "Pianificatore finanziario completo per risparmi pensionistici, pensioni, budget e flussi di cassa.",
+    "ru": "Комплексный финансовый планировщик пенсионных накоплений, пенсий, бюджета и денежного потока.",
+    "he": "מתכנן פיננסי כולל לחיסכון לפרישה, פנסיות, תקציב ותזרים מזומנים ארוך טווח.",
+    "ko": "연금, 가계 예산, 장기 현금 흐름을 한눈에 설계하는 종합 은퇴 자금 플래너.",
+    "ja": "年金・家計予算・長期キャッシュフローをまとめて見渡せる総合リタイアメント資金プランナー。",
+    "zh": "涵盖养老金、家庭预算与长期现金流的全面退休储蓄财务规划工具。"
   },
   "description": {
-    "en": "Plan your retirement savings, household budget, pensions, and long-term cash flow in one clear place. SecureYears is an overall financial retirement savings planner built for everyday life, helping individuals, couples, and families see whether their money will last across decades of retirement.\n\nInstead of relying on rough guesses or complicated spreadsheets, map out your real income, monthly living expenses, taxes, inflation, and major life events year by year—so you can spot potential shortfalls early and make confident financial decisions.\n\nNote: SecureYears is a personal financial planning and cash-flow estimation tool. It does not provide licensed financial, investment, or tax advice."
+    "en": "Plan your retirement savings, household budget, pensions, and long-term cash flow in one clear place. SecureYears is an overall financial retirement savings planner built for everyday life, helping individuals, couples, and families see whether their money will last across decades of retirement.\n\nInstead of relying on rough guesses or complicated spreadsheets, map out your real income, monthly living expenses, taxes, inflation, and major life events year by year—so you can spot potential shortfalls early and make confident financial decisions.\n\nNote: SecureYears is a personal financial planning and cash-flow estimation tool. It does not provide licensed financial, investment, or tax advice.",
+    "es": "Planifica tus ahorros para la jubilación, presupuesto familiar, pensiones y flujo de caja a largo plazo en un solo lugar claro. SecureYears es un planificador financiero integral diseñado para la vida cotidiana que ayuda a personas, parejas y familias a comprobar si su dinero durará décadas de jubilación.\n\nEn lugar de depender de cálculos aproximados o complicadas hojas de cálculo, proyecta año tras año tus ingresos reales, gastos mensuales, impuestos, inflación y grandes eventos de vida para detectar posibles déficits a tiempo y decidir con confianza.\n\nNota: SecureYears es una herramienta personal de planificación financiera y estimación de flujo de caja. No ofrece asesoramiento financiero, de inversión ni fiscal autorizado.",
+    "fr": "Planifiez votre épargne retraite, budget familial, pensions et flux de trésorerie à long terme dans un espace clair. SecureYears est un planificateur financier global pensé pour la vie quotidienne afin d'aider particuliers, couples et familles à voir si leur capital durera des décennies.\n\nPlutôt que de vous fier à des estimations floues ou à des tableurs complexes, modélisez année après année vos revenus réels, dépenses mensuelles, impôts, inflation et grands événements de vie pour anticiper tout déficit et décider sereinement.\n\nRemarque : SecureYears est un outil personnel de planification financière et d'estimation de trésorerie. Il ne fournit pas de conseil financier, d'investissement ou fiscal réglementé.",
+    "de": "Planen Sie Altersvorsorge, Haushaltsbudget, Renten und langfristigen Cashflow übersichtlich an einem Ort. SecureYears ist ein umfassender Ruhestands-Finanzplaner für den Alltag, der Einzelpersonen, Paaren und Familien zeigt, ob ihr Geld über Jahrzehnte im Ruhestand reicht.\n\nStatt grober Schätzungen oder komplizierter Tabellen bilden Sie echte Einnahmen, monatliche Ausgaben, Steuern, Inflation und große Lebensereignisse Jahr für Jahr ab—so erkennen Sie mögliche Lücken frühzeitig und treffen sichere Entscheidungen.\n\nHinweis: SecureYears ist ein persönliches Finanzplanungs- und Cashflow-Schätztool. Es bietet keine zugelassene Finanz-, Anlage- oder Steuerberatung.",
+    "pt": "Planeje sua poupança de aposentadoria, orçamento familiar, pensões e fluxo de caixa de longo prazo em um único lugar claro. O SecureYears é um planejador financeiro completo feito para a vida real, ajudando pessoas, casais e famílias a ver se o dinheiro durará décadas de aposentadoria.\n\nEm vez de confiar em palpites ou planilhas complicadas, mapeie ano a ano sua renda real, despesas mensais, impostos, inflação e grandes eventos da vida para identificar faltas cedo e decidir com segurança.\n\nNota: O SecureYears é uma ferramenta pessoal de planejamento financeiro e estimativa de fluxo de caixa. Não fornece consultoria financeira, de investimentos ou tributária licenciada.",
+    "it": "Pianifica risparmi pensionistici, budget familiare, pensioni e flussi di cassa a lungo termine in un unico spazio chiaro. SecureYears è un pianificatore finanziario completo pensato per la vita quotidiana, aiutando singoli, coppie e famiglie a capire se il proprio denaro basterà per decenni di pensione.\n\nInvece di affidarti a stime approssimative o fogli di calcolo complessi, traccia anno per anno redditi reali, spese mensili, tasse, inflazione e grandi eventi di vita per individuare subito eventuali carenze e decidere con sicurezza.\n\nNota: SecureYears è uno strumento personale di pianificazione finanziaria e stima dei flussi di cassa. Non fornisce consulenza finanziaria, d'investimento o fiscale abilitata.",
+    "ru": "Планируйте пенсионные накопления, семейный бюджет, пенсии и долгосрочный денежный поток в одном понятном месте. SecureYears — комплексный финансовый планировщик пенсии для повседневной жизни, помогающий отдельным людям, парам и семьям увидеть, хватит ли средств на десятилетия.\n\nВместо грубых догадок или сложных таблиц распишите год за годом реальные доходы, ежемесячные расходы, налоги, инфляцию и крупные жизненные события — чтобы заранее увидеть возможный дефицит и принимать уверенные решения.\n\nПримечание: SecureYears — персональный инструмент финансового планирования и оценки денежных потоков. Приложение не предоставляет лицензированных финансовых, инвестиционных или налоговых консультаций.",
+    "he": "תכננו את החיסכון לפרישה, תקציב משק הבית, הפנסיות ותזרים המזומנים ארוך הטווח במקום אחד ברור. SecureYears היא אפליקציית תכנון פיננסי כוללת לחיי היומיום, המסייעת ליחידים, לזוגות ולמשפחות לראות האם הכסף יספיק לעשורים של פרישה.\n\nבמקום להסתמך על ניחושים גסים או גיליונות אקסל מורכבים, מפו שנה אחר שנה את ההכנסות האמיתיות, ההוצאות החודשיות, המיסים, האינפלציה ואירועי החיים הגדולים — כדי לזהות חוסרים מוקדם ולקבל החלטות פיננסיות בביטחון.\n\nהערה: SecureYears היא כלי אישי לתכנון פיננסי והערכת תזרים מזומנים. היא אינה מספקת ייעוץ פיננסי, השקעות או מס מורשה.",
+    "ko": "은퇴 자금, 가계 예산, 연금, 장기 현금 흐름을 한곳에서 명확하게 계획하세요. SecureYears는 개인·부부·가족이 수십 년간의 은퇴 생활 동안 자금이 충분할지 확인할 수 있도록 돕는 실생활용 종합 은퇴 재무 플래너입니다.\n\n막연한 추측이나 복잡한 스프레드시트 대신 실제 소득, 월 생활비, 세금, 물가상승률, 주요 인생 이벤트를 연도별로 정리해 잠재적 부족분을 미리 발견하고 자신 있게 재무 결정을 내릴 수 있습니다.\n\n참고: SecureYears는 개인 재무 계획 및 현금 흐름 추정 도구이며, 공인된 금융·투자·세무 자문을 제공하지 않습니다.",
+    "ja": "老後資金、家計予算、年金、長期キャッシュフローをひとつの見やすい画面で計画しましょう。SecureYearsは個人・ご夫婦・ご家族が、数十年続くリタイア生活で資金が持つかどうかを見極めるための総合リタイアメント資金プランナーです。\n\n大まかな勘や複雑な表計算ソフトに頼らず、実際の収入・毎月の生活費・税金・インフレ・大きなライフイベントを年単位で見える化し、不足リスクを早期に把握して安心して判断できます。\n\n注記：SecureYearsは個人の資金計画およびキャッシュフロー試算ツールであり、専門資格に基づく金融・投資・税務助言を提供するものではありません。",
+    "zh": "在一个清晰界面中统一规划您的退休储蓄、家庭预算、养老金与长期现金流。SecureYears 是一款面向日常生活的全面退休财务规划工具，帮助个人、伴侣和家庭看清资金是否足以支撑数十年的退休生活。\n\n告别粗略猜测或复杂电子表格，逐年规划真实收入、每月生活开支、税费、通胀及重大人生事件，助您提前发现潜在资金缺口，做出更有把握的财务决策。\n\n注意：SecureYears 是一款个人财务规划与现金流估算工具，不提供持牌金融、投资或税务建议。"
   },
   "problemsSolved": {
     "en": [
@@ -25,11 +45,191 @@
       },
       {
         "problem": "Getting blindsided by major one-time expenses or windfalls—or losing sight of how inflation erodes future purchasing power.",
-        "solution": "Lets you schedule major life events (buying a car or home, home renovation, healthcare, education, travel, unexpected expenses, inheritance, downsizing, or severance) in today’s money (auto-inflated) or fixed amounts, and displays your Balance Projection Curve in both Nominal value and Real value (today’s purchasing power) alongside a scrollable Year-by-Year Cash-Flow Table."
+        "solution": "Lets you schedule major life events (buying a car or home, home renovation, healthcare, education, travel, unexpected expenses, inheritance, downsizing, or severance) in today's money (auto-inflated) or fixed amounts, and displays your Balance Projection Curve in both Nominal value and Real value (today's purchasing power) alongside a scrollable Year-by-Year Cash-Flow Table."
       },
       {
         "problem": "Cloud finance apps that force bank logins, expose private household finances online, or fail to track real monthly spending against your long-term plan.",
         "solution": "Works privately and offline on your device with Save, Share, and Restore backup files, custom currency symbols, 11 languages, built-in Example Data, and an integrated Monthly Expense Tracker (credit card, cash, direct debit, bank transfer, mortgage, or single net bank withdrawal) with optional monthly reminders."
+      }
+    ],
+    "es": [
+      {
+        "problem": "Depender de cálculos aproximados o frágiles hojas de cálculo para saber si los ahorros familiares durarán décadas de jubilación.",
+        "solution": "Modela de 1 a 4 miembros del hogar (individual, pareja o familia) con fechas de nacimiento, historial laboral, jubilación, esperanza de vida editable, continuidad de pensiones y Seguridad Social para cónyuge/pareja, y fases flexibles de ajuste de gasto (p. ej., reducir al 90%, 80% o 60% más adelante)."
+      },
+      {
+        "problem": "Sobrestimar el dinero disponible al ignorar impuestos sobre plusvalías, impuestos por retiro, inflación o diversas fuentes de ingreso.",
+        "solution": "Clasifica ahorros por tramos fiscales—antes de impuestos (beneficio), después de impuestos/efectivo y retiro total gravado—mostrando saldos netos en vivo, y modela cada ingreso mensual (pensiones, Seguridad Social, salarios, trabajo parcial, alquileres, dividendos, negocio, anualidades) como fijo o vinculado a la inflación."
+      },
+      {
+        "problem": "Verse sorprendido por grandes gastos puntuales o ingresos extraordinarios, o perder de vista cómo la inflación erosiona el poder adquisitivo.",
+        "solution": "Permite programar grandes eventos (coche, vivienda, reforma, salud, educación, viajes, imprevistos, herencia, venta o indemnización) en valor actual (con inflación automática) o importe fijo, mostrando curvas de saldo nominal y real junto a una tabla anual de flujo de caja."
+      },
+      {
+        "problem": "Apps financieras en la nube que exigen claves bancarias, exponen tus finanzas en línea o no comparan tus gastos mensuales reales con el plan.",
+        "solution": "Funciona de forma privada y sin conexión con copias de seguridad Guardar/Compartir/Restaurar, moneda personalizada, 11 idiomas, datos de ejemplo y un rastreador mensual de gastos integrado con recordatorios opcionales."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Se fier à des estimations vagues ou des tableurs fragiles pour savoir si l'épargne du foyer tiendra des décennies de retraite.",
+        "solution": "Modélise 1 à 4 membres du foyer avec dates de naissance, carrière, départ en retraite, espérance de vie modifiable, réversion des pensions et sécurité sociale au conjoint, et phases d'ajustement des dépenses (ex. passage à 90 %, 80 % ou 60 % plus tard)."
+      },
+      {
+        "problem": "Surestimer le capital disponible en oubliant l'impôt sur les plus-values, les taxes de retrait, l'inflation ou la diversité des revenus.",
+        "solution": "Suit l'épargne par compartiments fiscaux—avant impôt (plus-value), après impôt/liquidités et retrait intégralement imposable—avec soldes nets en direct, et modélise chaque revenu mensuel (pensions, salaires, temps partiel, loyers, dividendes, rentes) en montant fixe ou indexé sur l'inflation."
+      },
+      {
+        "problem": "Être pris de court par de grosses dépenses ponctuelles ou rentrées exceptionnelles, ou oublier l'érosion du pouvoir d'achat.",
+        "solution": "Planifie les grands événements (voiture, logement, travaux, santé, études, voyages, imprévus, héritage, vente, indemnité) en valeur d'aujourd'hui (indexée) ou fixe, avec courbe de solde nominal et réel et tableau annuel de trésorerie."
+      },
+      {
+        "problem": "Applications cloud imposant une connexion bancaire, exposant vos finances en ligne ou sans suivi des dépenses mensuelles réelles.",
+        "solution": "Fonctionne en privé et hors ligne sur votre appareil avec sauvegarde/partage/restauration, devise personnalisée, 11 langues, données d'exemple et suivi mensuel intégré des dépenses avec rappels optionnels."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Auf grobe Schätzungen oder fehleranfällige Tabellen angewiesen zu sein, um zu prüfen, ob die Ersparnisse jahrzehntelang reichen.",
+        "solution": "Modelliert 1 bis 4 Haushaltsmitglieder mit Geburtsdaten, Erwerbsverlauf, Renteneintritt, bearbeitbarer Lebenserwartung, Hinterbliebenen-Fortzahlung bei Renten und flexiblen Ausgabenphasen (z. B. Absenkung auf 90 %, 80 % oder 60 % im höheren Alter)."
+      },
+      {
+        "problem": "Verfügbares Kapital zu überschätzen, weil Kapitalertragssteuern, Entnahmesteuern, Inflation oder verschiedene Einkommensquellen fehlen.",
+        "solution": "Trennt Ersparnisse klar nach Steuerkategorien—Vor-Steuer (Gewinn), Nach-Steuer/Bargeld und volle Entnahmesteuer—mit Live-Nettosalden und modelliert alle monatlichen Einkünfte (Renten, Gehälter, Teilzeit, Miete, Dividenden, Gewerbe, Leibrenten) fest oder inflationsgekoppelt."
+      },
+      {
+        "problem": "Von großen Einmalausgaben oder Sonderzahlungen überrascht zu werden oder die Kaufkraftminderung durch Inflation aus dem Blick zu verlieren.",
+        "solution": "Plant große Ereignisse (Auto, Immobilie, Renovierung, Gesundheit, Bildung, Reisen, Notfälle, Erbe, Verkleinerung, Abfindung) in heutiger Kaufkraft oder festen Beträgen und zeigt nominale sowie reale Saldokurven neben einer Jahres-Cashflow-Tabelle."
+      },
+      {
+        "problem": "Cloud-Finanzapps, die Bank-Logins verlangen, private Finanzen online speichern oder reale Monatsausgaben nicht erfassen.",
+        "solution": "Arbeitet privat und offline auf dem Gerät mit Speichern/Teilen/Wiederherstellen von Backups, eigener Währung, 11 Sprachen, Beispieldaten und integriertem Monatsausgaben-Tracker samt optionaler Erinnerung."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Depender de palpites ou planilhas frágeis para saber se as economias da família durarão décadas de aposentadoria.",
+        "solution": "Modela de 1 a 4 membros da família com datas de nascimento, histórico profissional, aposentadoria, expectativa de vida editável, pensão por sobrevivência para cônjuge/parceiro e fases flexíveis de ajuste de gastos (por exemplo, 90%, 80% ou 60% mais tarde na vida)."
+      },
+      {
+        "problem": "Superestimar o dinheiro disponível ignorando impostos sobre ganho de capital, impostos de saque, inflação ou múltiplas rendas.",
+        "solution": "Organiza economias em categorias fiscais claras—Antes do Imposto (Lucro), Pós-Imposto/Caixa e Saque Total Tributável—com saldos líquidos ao vivo, e modela cada fonte de renda mensal (pensões, previdência, salários, trabalho parcial, aluguel, dividendos, anuidades) fixa ou indexada à inflação."
+      },
+      {
+        "problem": "Ser pego de surpresa por grandes despesas ou receitas pontuais, ou perder a noção de como a inflação reduz o poder de compra.",
+        "solution": "Permite agendar grandes eventos (carro, imóvel, reforma, saúde, educação, viagens, imprevistos, herança ou rescisão) em dinheiro de hoje (auto-inflacionado) ou valor fixo, exibindo curvas de saldo nominal e real junto a uma tabela anual de fluxo de caixa."
+      },
+      {
+        "problem": "Apps financeiros em nuvem que exigem login bancário, expõem finanças privadas online ou não acompanham gastos mensais reais.",
+        "solution": "Funciona privadamente e offline no aparelho com backups Salvar/Compartilhar/Restaurar, moeda personalizada, 11 idiomas, dados de exemplo e rastreador mensal de despesas integrado com lembretes opcionais."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Affidarsi a stime approssimative o fogli di calcolo fragili per capire se i risparmi basteranno per decenni di pensione.",
+        "solution": "Modella da 1 a 4 membri della famiglia con date di nascita, carriera, pensionamento, aspettativa di vita modificabile, reversibilità su pensioni e previdenza e fasi flessibili di riduzione spese (es. 90%, 80% o 60% più avanti negli anni)."
+      },
+      {
+        "problem": "Sopravvalutare il capitale disponibile ignorando tasse sulle plusvalenze, imposte sui prelievi, inflazione o entrate diverse.",
+        "solution": "Traccia i risparmi in categorie fiscali chiare—Lordo (Utili), Netto/Liquidità e Prelievo Interamente Tassato—con saldi netti dal vivo, modellando ogni entrata mensile (pensioni, stipendi, part-time, affitti, dividendi, rendite) fissa o indicizzata all'inflazione."
+      },
+      {
+        "problem": "Farsi cogliere di sorpresa da grandi spese o entrate una tantum, o perdere di vista l'erosione del potere d'acquisto.",
+        "solution": "Consente di programmare grandi eventi (auto, casa, ristrutturazione, salute, istruzione, viaggi, imprevisti, eredità, liquidazione) a valore odierno (auto-inflazionato) o fisso, mostrando curve di saldo nominale e reale accanto alla tabella annuale dei flussi."
+      },
+      {
+        "problem": "App finanziarie cloud che impongono accessi bancari, espongono le finanze online o non monitorano le spese mensili reali.",
+        "solution": "Funziona privatamente e offline sul dispositivo con backup Salva/Condividi/Ripristina, valuta personalizzata, 11 lingue, dati di esempio e tracker mensile integrato delle spese con promemoria opzionali."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Полагаться на грубые прикидки или хрупкие таблицы, чтобы понять, хватит ли сбережений семьи на десятилетия пенсии.",
+        "solution": "Моделирует от 1 до 4 членов семьи с датами рождения, стажем, выходом на пенсию, настраиваемой продолжительностью жизни, наследованием пенсий и соцвыплат супругом, а также гибкими фазами расходов (например, 90%, 80% или 60% в старшем возрасте)."
+      },
+      {
+        "problem": "Переоценивать доступный капитал, не учитывая налоги на прибыль, налоги при снятии, инфляцию и разные источники дохода.",
+        "solution": "Учитывает счета по налоговым категориям — До налога (прибыль), После налога/наличные и Полное налогообложение при снятии — показывая чистый остаток, и моделирует все ежемесячные доходы (пенсии, зарплаты, подработка, аренда, дивиденды, аннуитеты) фиксированными или с индексацией по инфляции."
+      },
+      {
+        "problem": "Сталкиваться с неожиданными крупными тратами или поступлениями и терять понимание того, как инфляция съедает покупательную способность.",
+        "solution": "Позволяет планировать крупные события (авто, жильё, ремонт, здоровье, обучение, поездки, наследство, выходное пособие) в сегодняшних деньгах (с автоинфляцией) или фиксированной суммой и показывает графики номинального и реального баланса вместе с годовой таблицей денежных потоков."
+      },
+      {
+        "problem": "Облачные финансовые приложения, требующие пароли от банков, хранящие данные в сети и не сверяющие реальные траты с планом.",
+        "solution": "Работает приватно и офлайн на вашем устройстве с резервными копиями (сохранить, поделиться, восстановить), своей валютой, 11 языками, встроенным примером и трекером реальных ежемесячных расходов с напоминаниями."
+      }
+    ],
+    "he": [
+      {
+        "problem": "להסתמך על ניחושים גסים או גיליונות אקסל שבירים כדי לדעת האם חסכונות המשפחה יספיקו לעשורים של פרישה.",
+        "solution": "ממדלת 1 עד 4 בני משק בית (יחיד, זוג או משפחה) עם תאריכי לידה, היסטוריית עבודה, תאריכי פרישה, תוחלת חיים הניתנת לעריכה, המשכיות שאירים בפנסיה ובביטוח לאומי ושלבי התאמת הוצאות גמישים (למשל ירידה ל-90%, 80% או 60% בגיל מבוגר)."
+      },
+      {
+        "problem": "הערכת יתר של הכסף הזמין לפרישה תוך התעלמות ממס רווחי הון, מס משיכה, אינפלציה או מקורות הכנסה מגוונים.",
+        "solution": "עוקבת אחר חסכונות בקטגוריות מס ברורות — לפני מס (רווח), אחרי מס/מזומן ומס משיכה מלא אופציונלי — עם יתרות נטו חיות, וממדלת כל מקור הכנסה חודשי (פנסיות, ביטוח לאומי, משכורות, עבודה חלקית, שכירות, דיבידנדים, קצבאות) כקבוע או צמוד לאינפלציה."
+      },
+      {
+        "problem": "הפתעה מהוצאות חד-פעמיות גדולות או הכנסות בלתי צפויות — או איבוד תחושה של שחיקת כוח הקנייה באינפלציה.",
+        "solution": "מאפשרת לתזמן אירועי חיים גדולים (רכב, דירה, שיפוץ, בריאות, לימודים, נסיעות, ירושה או פיצויים) בכסף של היום (צמוד אוטומטית) או בסכום קבוע, ומציגה עקומת יתרה נומינלית וריאלית לצד טבלת תזרים שנתית."
+      },
+      {
+        "problem": "אפליקציות פיננסים בענן שמחייבות התחברות לבנק, חושפות נתונים פרטיים ברשת או לא עוקבות אחר הוצאות חודשיות בפועל.",
+        "solution": "פועלת בפרטיות ובאופליין על המכשיר עם קבצי גיבוי (שמירה, שיתוף ושחזור), סמלי מטבע מותאמים, 11 שפות, נתוני דוגמה מובנים ומעקב הוצאות חודשי משולב עם תזכורות אופציונליות."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "은퇴 후 수십 년간 가계 저축이 유지될지 대략적인 추측이나 복잡한 엑셀 시트에만 의존하는 문제.",
+        "solution": "1~4명의 가족 구성원(1인·부부·가족)의 생년월일, 경력, 은퇴 시점, 수정 가능한 기대수명, 연금·사회보장 유족 승계, 유연한 지출 조정 단계(예: 노후 90%·80%·60% 축소)를 정밀하게 모델링합니다."
+      },
+      {
+        "problem": "양도소득세, 인출 세금, 인플레이션, 다양한 소득원을 반영하지 못해 실제 사용 가능 자금을 과대평가하는 문제.",
+        "solution": "세전(수익), 세후/현금, 전액 인출 과세 계좌별로 실시간 세후 잔액을 추적하고, 연금·사회보장·급여·파트타임·임대·배당·사업·수당 등 모든 월 소득을 고정 또는 물가 연동으로 반영합니다."
+      },
+      {
+        "problem": "큰 일회성 지출이나 목돈 유입에 대비하지 못하거나 인플레이션에 따른 미래 구매력 하락을 놓치는 문제.",
+        "solution": "자동차·주택·리모델링·의료·교육·여행·상속·퇴직금 등 주요 이벤트를 현재 가치(물가 자동 반영) 또는 고정 금액으로 예약하고, 명목·실질 잔액 곡선과 연도별 현금흐름표를 함께 보여줍니다."
+      },
+      {
+        "problem": "은행 로그인을 강요하고 개인 재정을 클라우드에 노출하거나 실제 월 지출을 장기 계획과 연결하지 못하는 금융 앱.",
+        "solution": "기기 내 오프라인·비공개로 작동하며 백업 저장·공유·복원, 사용자 지정 통화, 11개 언어, 내장 예시 데이터, 알림이 포함된 월별 지출 추적기를 제공합니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "老後数十年間にわたって貯蓄が持つかを、大まかな推測や壊れやすい表計算シートに頼ってしまう。",
+        "solution": "1〜4人の世帯メンバー（単身・夫婦・家族）の生年月日・職歴・退職時期・編集可能な想定寿命・年金の遺族継続・柔軟な支出調整フェーズ（老後に90％・80％・60％へ段階調整など）をモデル化します。"
+      },
+      {
+        "problem": "譲渡益課税・引出課税・インフレ・多様な収入源を見落とし、実際に使える老後資金を過大評価してしまう。",
+        "solution": "税引前（利益）・税引後／現金・全額引出課税口座ごとにリアルタイム税引後残高を表示し、年金・給与・パート・家賃・配当・事業・手当などあらゆる月収を固定またはインフレ連動で管理します。"
+      },
+      {
+        "problem": "大きな一時支出や臨時収入に不意打ちされたり、インフレによる将来購買力の目減りを見失ったりする。",
+        "solution": "車・住宅・リフォーム・医療・教育・旅行・相続・退職金などのライフイベントを現在価値（自動インフレ反映）または固定額で設定し、名目・実質残高グラフと年次キャッシュフロー表を並べて確認できます。"
+      },
+      {
+        "problem": "銀行ログインを強制し家計情報をクラウドに晒す、あるいは実際の月次支出を長期計画と照合できない家計アプリ。",
+        "solution": "端末内でプライベートかつオフライン動作し、保存・共有・復元バックアップ、自由な通貨記号、11言語、サンプルデータ、リマインダー付き月次支出トラッカーを統合しています。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "仅凭粗略猜测或容易出错的电子表格来判断家庭储蓄是否够用几十年退休生活。",
+        "solution": "支持为 1 至 4 名家庭成员（个人、伴侣或家庭）建模出生日期、工作经历、退休时间、可调预期寿命、养老金及社保遗属延续，以及灵活的支出调整阶段（如晚年逐步降至 90%、80% 或 60%）。"
+      },
+      {
+        "problem": "忽略资本利得税、提取税、通胀或多元化收入来源，从而高估实际可用的退休资金。",
+        "solution": "按清晰的税务账户分类追踪储蓄——税前（收益）、税后/现金及可选的全额提取征税账户——实时展示各账户税后余额，并将养老金、社保、工资、兼职、租金、股息、经营收入与年金等逐月收入设为固定或随通胀联动。"
+      },
+      {
+        "problem": "被重大一次性开支或意外之财打乱计划，或忽视通胀对未来购买力的侵蚀。",
+        "solution": "支持按今日购买力（自动通胀调整）或固定金额安排买车、购房、装修、医疗、教育、旅行、继承、换小房或遣散费等重大事件，并同时展示名义与实际（今日购买力）余额曲线及逐年现金流表。"
+      },
+      {
+        "problem": "云端理财软件强制绑定银行账号、将私密财务暴露在网上，或无法对照长期规划记录每月实际开销。",
+        "solution": "在设备本地离线私密运行，支持保存、分享与恢复备份文件、自定义货币符号、11 种语言、内置示例数据以及带可选提醒的月度支出记录器。"
       }
     ]
   },
@@ -38,9 +238,89 @@
       "Household & Life Expectancy Planning—plan for 1 to 4 household members with retirement dates, editable Estimated End Age, flexible Adjust Spending phases (by age, year, or single-survivor stage), and survivor continuity on Pensions & Social Security",
       "Savings Accounts & After-Tax Clarity—track Before-Tax (Profit), After-Tax / Cash, and optional Full-Withdrawal Tax accounts with Taxable Profit entries, live After Tax balances, and a complete Savings Breakdown summary",
       "Every Source of Monthly Income—add pensions, Social Security, multi-year work salaries, part-time bridge work, rental income, dividends & interest, business income, allowances, annuities, or custom streams (fixed or Price-Linked to inflation)",
-      "Inflation, Investment Growth & Major Life Events—set annual Savings Growth % and Price Growth % (quick 3-year setup, auto-fill, Year 1 monthly proration, year-by-year table edits) and schedule one-time expenses or windfalls in today’s money or fixed amounts",
-      "Clear Projections & Monthly Expense Tracker—view Nominal and Real (today’s purchasing power) Balance Projection Curves, a scrollable Year-by-Year Cash-Flow Table, key indicators (Minimum Balance Stable vs. Deficit Risk, Final Balance, Starting Net Savings, YTD Net Draw), and actual monthly spending/inflows with optional reminders",
+      "Inflation, Investment Growth & Major Life Events—set annual Savings Growth % and Price Growth % (quick 3-year setup, auto-fill, Year 1 monthly proration, year-by-year table edits) and schedule one-time expenses or windfalls in today's money or fixed amounts",
+      "Clear Projections & Monthly Expense Tracker—view Nominal and Real (today's purchasing power) Balance Projection Curves, a scrollable Year-by-Year Cash-Flow Table, key indicators (Minimum Balance Stable vs. Deficit Risk, Final Balance, Starting Net Savings, YTD Net Draw), and actual monthly spending/inflows with optional reminders",
       "Private, Offline & Easy to Start—runs locally on your device with Save, Share, and Restore backup files, custom currency symbols, 11 languages, and built-in Example Data to explore before entering your own numbers"
+    ],
+    "es": [
+      "Planificación familiar y esperanza de vida: de 1 a 4 miembros con fechas de jubilación, edad final editable, fases flexibles de gasto y continuidad para cónyuge en pensiones y Seguridad Social",
+      "Cuentas de ahorro y claridad neta: gestiona cuentas antes de impuestos (beneficio), después de impuestos/efectivo y retiro total gravado con saldos netos en vivo y desglose completo",
+      "Todas tus fuentes de ingreso mensual: pensiones, Seguridad Social, salarios multianuales, trabajo parcial, alquileres, dividendos, negocio, prestaciones, anualidades o ingresos personalizados (fijos o ligados a la inflación)",
+      "Inflación, rentabilidad y grandes eventos: configura crecimiento anual del ahorro e inflación (ajuste rápido a 3 años, autorrelleno, prorrateo del Año 1 y edición anual) y programa gastos o ingresos puntuales en valor actual o fijo",
+      "Proyecciones claras y control mensual de gastos: curvas de saldo nominal y real, tabla anual de flujo de caja, indicadores clave (saldo mínimo, riesgo de déficit, saldo final, retiro neto anual) y registro mensual real con recordatorios",
+      "Privado, sin conexión y fácil de empezar: funciona localmente con copias de seguridad Guardar/Compartir/Restaurar, moneda personalizada, 11 idiomas y datos de ejemplo integrados"
+    ],
+    "fr": [
+      "Planification du foyer et espérance de vie : 1 à 4 membres avec dates de retraite, âge de fin modifiable, phases d'ajustement des dépenses et réversion des pensions et sécurité sociale",
+      "Comptes d'épargne et visibilité nette d'impôt : suivi avant impôt (plus-value), après impôt/liquidités et retrait imposable avec soldes nets en direct et répartition complète",
+      "Toutes vos sources de revenus mensuels : pensions, sécurité sociale, salaires pluriannuels, temps partiel, loyers, dividendes, activité, allocations, rentes ou flux personnalisés (fixes ou indexés sur l'inflation)",
+      "Inflation, rendement et grands événements : taux annuels de croissance et d'inflation (configuration rapide sur 3 ans, remplissage auto, prorata Année 1, édition annuelle) et événements ponctuels en valeur d'aujourd'hui ou fixe",
+      "Projections claires et suivi mensuel des dépenses : courbes nominales et réelles, tableau annuel de trésorerie, indicateurs clés (solde minimum, risque de déficit, solde final, retrait net) et suivi mensuel réel avec rappels",
+      "Privé, hors ligne et simple à prendre en main : exécution locale avec fichiers de sauvegarde/partage/restauration, devise personnalisée, 11 langues et données d'exemple intégrées"
+    ],
+    "de": [
+      "Haushalts- & Lebenserwartungsplanung—1 bis 4 Mitglieder mit Rentendaten, bearbeitbarem Endalter, flexiblen Ausgabenphasen und Hinterbliebenen-Fortzahlung bei Renten & Sozialversicherung",
+      "Sparkonten & Klarheit nach Steuern—Vor-Steuer (Gewinn), Nach-Steuer/Bargeld und optionale Vollentnahmesteuer-Konten mit Live-Nettosalden und vollständiger Übersicht",
+      "Alle monatlichen Einkommensquellen—Renten, Sozialversicherung, mehrjährige Gehälter, Teilzeit, Miete, Dividenden & Zinsen, Gewerbe, Zulagen, Leibrenten oder eigene Quellen (fest oder inflationsgekoppelt)",
+      "Inflation, Rendite & große Lebensereignisse—jährliches Wachstum % und Inflation % (3-Jahres-Schnellsetup, Auto-Fill, Jahr-1-Anteil, Jahrestabelle) sowie Einmalausgaben oder Sonderzahlungen in heutiger Kaufkraft oder fest",
+      "Klare Prognosen & Monatsausgaben-Tracker—nominale und reale Saldokurven, scrollbare Jahres-Cashflow-Tabelle, Kennzahlen (Mindestsaldo, Defizitrisiko, Endsaldo, Nettoentnahme) und reale Monatsbuchungen mit Erinnerungen",
+      "Privat, offline & schneller Einstieg—läuft lokal mit Speichern/Teilen/Wiederherstellen von Backups, eigener Währung, 11 Sprachen und integrierten Beispieldaten"
+    ],
+    "pt": [
+      "Planejamento familiar e expectativa de vida—1 a 4 membros com datas de aposentadoria, idade final editável, fases flexíveis de ajuste de gastos e continuidade para sobrevivente em pensões e previdência",
+      "Contas de poupança e clareza pós-imposto—acompanhe Antes do Imposto (Lucro), Pós-Imposto/Caixa e Saque Total Tributável com saldos líquidos ao vivo e resumo completo",
+      "Todas as fontes de renda mensal—pensões, previdência, salários pluriannuais, trabalho parcial, aluguéis, dividendos e juros, negócios, benefícios, anuidades ou fluxos personalizados (fixos ou indexados à inflação)",
+      "Inflação, rendimento e grandes eventos—defina crescimento anual e inflação (configuração rápida de 3 anos, preenchimento automático, proporcional do Ano 1 e edição anual) e agende despesas ou ganhos pontuais",
+      "Projeções claras e controle mensal de gastos—curvas de saldo nominal e real, tabela anual de fluxo de caixa, indicadores-chave (saldo mínimo, risco de déficit, saldo final, saque líquido anual) e lançamentos mensais com lembretes",
+      "Privado, offline e fácil de começar—funciona localmente com backups Salvar/Compartilhar/Restaurar, moeda personalizada, 11 idiomas e dados de exemplo integrados"
+    ],
+    "it": [
+      "Pianificazione familiare e aspettativa di vita—1–4 componenti con date di pensionamento, età finale modificabile, fasi flessibili di spesa e reversibilità su pensioni e previdenza",
+      "Conti risparmio e chiarezza al netto delle tasse—monitora Lordo (Utili), Netto/Liquidità e Prelievo Tassato con saldi netti dal vivo e riepilogo completo dei risparmi",
+      "Ogni fonte di reddito mensile—pensioni, previdenza, stipendi pluriennali, part-time, affitti, dividendi e interessi, attività, indennità, rendite o flussi personalizzati (fissi o indicizzati all'inflazione)",
+      "Inflazione, rendimento e grandi eventi—imposta crescita annuale e inflazione (setup rapido 3 anni, compilazione automatica, riproporzionamento Anno 1, modifica annuale) e pianifica spese o entrate una tantum",
+      "Proiezioni chiare e tracker mensile delle spese—curve di saldo nominale e reale, tabella annuale dei flussi di cassa, indicatori chiave (saldo minimo, rischio deficit, saldo finale, prelievo netto annuo) e spese mensili reali con promemoria",
+      "Privato, offline e subito pronto—funziona in locale con backup Salva/Condividi/Ripristina, valuta personalizzata, 11 lingue e dati di esempio integrati"
+    ],
+    "ru": [
+      "Планирование семьи и продолжительности жизни — от 1 до 4 человек с датами выхода на пенсию, редактируемым возрастом, гибкими фазами расходов и наследованием пенсий супругом",
+      "Накопления и прозрачность после налогов — учёт счетов До налога (прибыль), После налога/наличные и Полное налогообложение при снятии с расчётом чистого баланса и полной разбивкой",
+      "Все источники ежемесячного дохода — пенсии, соцвыплаты, зарплаты по годам, частичная занятость, аренда, дивиденды и проценты, бизнес, пособия, аннуитеты (фиксированные или индексируемые по инфляции)",
+      "Инфляция, доходность и крупные события — годовой рост накоплений и инфляция (быстрая настройка на 3 года, автозаполнение, помесячный 1-й год, правка по годам) и разовые расходы/поступления",
+      "Наглядные прогнозы и учёт ежемесячных расходов — графики номинального и реального баланса, годовая таблица денежного потока, ключевые индикаторы (минимальный остаток, риск дефицита, итог) и фактические траты с напоминаниями",
+      "Приватно, офлайн и просто начать — работает локально с файлами резервных копий (сохранить, поделиться, восстановить), своей валютой, 11 языками и встроенными данными-примером"
+    ],
+    "he": [
+      "תכנון משק בית ותוחלת חיים — תכנון ל-1 עד 4 בני בית עם תאריכי פרישה, גיל סיום ניתן לעריכה, שלבי התאמת הוצאות גמישים והמשכיות שאירים בפנסיות ובביטוח לאומי",
+      "חשבונות חיסכון ושקיפות אחרי מס — מעקב אחר לפני מס (רווח), אחרי מס/מזומן ומס משיכה מלא אופציונלי עם יתרות נטו חיות וסיכום פירוט חסכונות",
+      "כל מקורות ההכנסה החודשיים — פנסיות, ביטוח לאומי, משכורות רב-שנתיות, עבודה חלקית, שכירות, דיבידנדים וריבית, הכנסה עסקית, קצבאות או זרמים מותאמים (קבועים או צמודי מדד)",
+      "אינפלציה, תשואה ואירועי חיים גדולים — הגדרת צמיחה שנתית ואינפלציה (הגדרה מהירה ל-3 שנים, מילוי אוטומטי, יחס חודשי לשנה 1 ועריכה שנתית) ותזמון הוצאות או הכנסות חד-פעמיות",
+      "תחזיות ברורות ומעקב הוצאות חודשי — עקומות יתרה נומינלית וריאלית, טבלת תזרים שנתית נגללת, מדדי מפתח (יתרה מינימלית, סיכון גירעון, יתרה סופית, משיכה נטו שנתית) והוצאות חודשיות בפועל עם תזכורות",
+      "פרטי, אופליין וקל להתחלה — פועל מקומית על המכשיר עם קבצי גיבוי (שמירה, שיתוף, שחזור), סמל מטבע מותאם, 11 שפות ונתוני דוגמה מובנים"
+    ],
+    "ko": [
+      "가구 및 기대수명 계획—1~4명 가족 구성원의 은퇴 시점, 수정 가능한 예상 종료 연령, 유연한 지출 조정 단계 및 연금·사회보장 유족 승계 지원",
+      "저축 계좌 및 세후 투명성—세전(수익), 세후/현금, 전액 인출 과세 계좌별 과세 수익 입력, 실시간 세후 잔액 및 전체 저축 요약 제공",
+      "모든 월 소득원 반영—연금, 사회보장, 다년간 급여, 파트타임, 임대, 배당·이자, 사업소득, 수당, 연금보험 등 고정 또는 물가 연동 설정",
+      "인플레이션·투자 수익률·주요 이벤트—연간 수익률·물가상승률 설정(3년 빠른 설정, 자동 채우기, 1년차 월할, 연도별 수정) 및 현재 가치 또는 고정 금액 일회성 지출·수입 예약",
+      "명확한 예측 및 월별 지출 추적기—명목·실질 잔액 곡선, 연도별 현금흐름표, 핵심 지표(최소 잔액·적자 위험·최종 잔액·연간 순인출)와 알림이 포함된 실제 월 지출 기록",
+      "비공개·오프라인·손쉬운 시작—기기 내 로컬 실행, 백업 저장·공유·복원, 통화 기호 설정, 11개 언어 및 내장 예시 데이터 지원"
+    ],
+    "ja": [
+      "世帯＆想定寿命プラン—1〜4人の退職日・編集可能な想定終了年齢・柔軟な支出調整フェーズ・年金の遺族継続を設計",
+      "貯蓄口座＆税引後の明確化—税引前（利益）・税引後／現金・全額引出課税口座の課税利益入力、リアルタイム税引後残高、貯蓄内訳サマリー",
+      "あらゆる月次収入源に対応—年金・社会保障・複数年給与・パート・家賃収入・配当利息・事業収入・手当・個人年金などを固定またはインフレ連動で登録",
+      "インフレ・運用利回り・大きなライフイベント—年次成長率とインフレ率（3年クイック設定・自動入力・初年度月割・年別編集）と現在価値または固定額の一時収支を設定",
+      "明快な予測＆月次支出トラッカー—名目・実質残高推移グラフ、年次キャッシュフロー表、主要指標（最低残高・赤字リスク・最終残高・年初来純引出）とリマインダー付き月次実績記録",
+      "プライベート・オフライン・手軽に開始—端末内ローカル動作、バックアップ保存・共有・復元、通貨記号設定、11言語、サンプルデータ内蔵"
+    ],
+    "zh": [
+      "家庭与预期寿命规划——支持 1 至 4 名家庭成员的退休日期、可调预期终点年龄、灵活支出调整阶段（按年龄、年份或单人阶段）以及养老金与社保遗属延续",
+      "储蓄账户与税后清晰度——追踪税前（收益）、税后/现金及可选的全额提取征税账户，支持应税收益录入、实时税后余额及完整储蓄明细汇总",
+      "覆盖各类月度收入来源——添加养老金、社保、多年工资、兼职过渡工作、租金、股息利息、经营收入、津贴、年金或自定义收入（固定或随通胀联动）",
+      "通胀、投资增长与重大人生事件——设置年度储蓄增长率与物价涨幅（3 年快速设置、自动填充、首年按月折算、逐年表格编辑）并按今日购买力或固定金额安排一次性收支",
+      "清晰预测与月度支出追踪——查看名义与实际余额预测曲线、可滚动逐年现金流表、核心指标（最低余额稳定/赤字风险、最终余额、期初净储蓄、年内净提取）及带提醒的实际月度收支",
+      "私密、离线且轻松上手——在设备本地运行，支持保存、分享与恢复备份文件、自定义货币符号、11 种语言及内置示例数据"
     ]
   },
   "instructions": {
@@ -65,7 +345,226 @@
         "title": "Review Projections, Track Monthly Actuals & Back Up Privately",
         "details": "Inspect your Nominal and Real Balance Projection Curves, Year-by-Year Cash-Flow Table, and key indicators (Minimum Balance, Final Balance, Starting Net Savings, YTD Net Draw). Track actual monthly spending and inflows with optional reminders, and use Save, Share, and Restore backup files anytime."
       }
+    ],
+    "es": [
+      {
+        "title": "Explora los datos de ejemplo o inicia tu propio plan",
+        "details": "Abre SecureYears — Finance Planner en tu idioma (11 disponibles) y elige tu símbolo de moneda. Explora los datos de ejemplo para ver cómo funcionan las curvas y tablas, o empieza directamente con tus cifras."
+      },
+      {
+        "title": "Configura miembros del hogar, jubilación y fases de gasto",
+        "details": "Añade de 1 a 4 miembros con fechas de nacimiento, historial laboral, jubilación y esperanza de vida editable. Activa la continuidad de pensiones y Seguridad Social para cónyuge/pareja y define fases flexibles de ajuste del gasto (como 90%, 80% o 60%)."
+      },
+      {
+        "title": "Introduce tramos fiscales de ahorro e ingresos mensuales",
+        "details": "Registra tus cuentas en Antes de impuestos (beneficio), Después de impuestos/efectivo y Retiro total gravado, y añade todos tus ingresos mensuales eligiendo si son fijos o vinculados a la inflación."
+      },
+      {
+        "title": "Configura rentabilidad, inflación y grandes eventos de vida",
+        "details": "Ajusta el crecimiento anual del ahorro y la inflación mediante la configuración rápida de 3 años, autorrelleno o tabla anual, y programa gastos o ingresos puntuales (coche, casa, reforma, salud, educación, viajes, herencia o indemnización)."
+      },
+      {
+        "title": "Revisa proyecciones, registra gastos mensuales y guarda copias privadas",
+        "details": "Analiza las curvas de saldo nominal y real, la tabla anual de flujo de caja y los indicadores clave. Registra tus gastos e ingresos mensuales reales con recordatorios opcionales y usa Guardar, Compartir y Restaurar copias de seguridad en cualquier momento."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Explorez les données d'exemple ou créez votre plan",
+        "details": "Ouvrez SecureYears — Finance Planner dans votre langue (11 langues) et choisissez votre devise. Parcourez d'abord les données d'exemple pour observer les courbes et tableaux, ou saisissez directement vos chiffres."
+      },
+      {
+        "title": "Configurez le foyer, les dates de retraite et les phases de dépenses",
+        "details": "Ajoutez 1 à 4 membres avec dates de naissance, carrière, retraite et espérance de vie modifiable. Activez la réversion des pensions et sécurité sociale pour le conjoint et définissez vos phases d'ajustement des dépenses (ex. 90 %, 80 % ou 60 %)."
+      },
+      {
+        "title": "Saisissez vos compartiments fiscaux et revenus mensuels",
+        "details": "Enregistrez vos comptes Avant impôt (plus-value), Après impôt/liquidités et Retrait intégralement imposable, puis ajoutez tous vos revenus mensuels fixes ou indexés sur l'inflation."
+      },
+      {
+        "title": "Paramétrez rendement, inflation et grands événements de vie",
+        "details": "Définissez la croissance annuelle et l'inflation via la configuration rapide 3 ans, le remplissage auto ou le tableau annuel, et planifiez vos dépenses ou rentrées ponctuelles (voiture, logement, travaux, santé, études, voyages, héritage)."
+      },
+      {
+        "title": "Consultez les projections, suivez vos dépenses réelles et sauvegardez",
+        "details": "Examinez vos courbes de solde nominal et réel, votre tableau annuel de trésorerie et vos indicateurs clés. Suivez vos dépenses mensuelles réelles avec rappels optionnels et utilisez Sauvegarder, Partager et Restaurer à tout moment."
+      }
+    ],
+    "de": [
+      {
+        "title": "Beispieldaten erkunden oder eigenen Plan starten",
+        "details": "Öffnen Sie SecureYears — Finance Planner in Ihrer Wunschsprache (11 Sprachen) und wählen Sie Ihr Währungssymbol. Sehen Sie sich zuerst die Beispieldaten an oder starten Sie direkt mit Ihren eigenen Zahlen."
+      },
+      {
+        "title": "Haushalt, Rentendaten & Ausgabenphasen festlegen",
+        "details": "Fügen Sie 1 bis 4 Haushaltsmitglieder mit Geburtsdaten, Berufsverlauf, Renteneintritt und bearbeitbarer Lebenserwartung hinzu. Aktivieren Sie Hinterbliebenen-Fortzahlung und flexible Ausgabenphasen (z. B. 90 %, 80 % oder 60 %)."
+      },
+      {
+        "title": "Steuerkategorien & monatliche Einkünfte eintragen",
+        "details": "Erfassen Sie Konten unter Vor-Steuer (Gewinn), Nach-Steuer/Bargeld und optionaler Vollentnahmesteuer und fügen Sie alle monatlichen Einkommensströme fest oder inflationsgekoppelt hinzu."
+      },
+      {
+        "title": "Rendite, Inflation & große Lebensereignisse konfigurieren",
+        "details": "Legen Sie jährliches Wachstum % und Inflation % per 3-Jahres-Schnellsetup, Auto-Fill oder Jahrestabelle fest und planen Sie einmalige Ausgaben oder Zuflüsse (Auto, Haus, Renovierung, Gesundheit, Reisen, Erbe, Abfindung)."
+      },
+      {
+        "title": "Prognosen prüfen, Monatsausgaben erfassen & privat sichern",
+        "details": "Analysieren Sie nominale und reale Saldokurven, Jahres-Cashflow-Tabelle und Kennzahlen. Erfassen Sie echte Monatsausgaben mit optionalen Erinnerungen und nutzen Sie jederzeit Backup-Dateien zum Speichern, Teilen und Wiederherstellen."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Explore os dados de exemplo ou inicie seu próprio plano",
+        "details": "Abra o SecureYears — Finance Planner no seu idioma (11 disponíveis) e escolha sua moeda. Explore primeiro os dados de exemplo para ver curvas e tabelas em ação, ou comece direto com seus números."
+      },
+      {
+        "title": "Configure membros da família, aposentadoria e fases de gastos",
+        "details": "Adicione de 1 a 4 pessoas com datas de nascimento, histórico profissional, aposentadoria e expectativa de vida editável. Ative a continuidade para cônjuge/parceiro em pensões e defina fases flexíveis de ajuste de gastos (como 90%, 80% ou 60%)."
+      },
+      {
+        "title": "Informe categorias fiscais da poupança e rendas mensais",
+        "details": "Registre contas em Antes do Imposto (Lucro), Pós-Imposto/Caixa e Saque Total Tributável, e adicione todas as rendas mensais escolhendo entre valor fixo ou indexado à inflação."
+      },
+      {
+        "title": "Configure crescimento, inflação e grandes eventos",
+        "details": "Defina o crescimento anual e a inflação pelo ajuste rápido de 3 anos, preenchimento automático ou edição ano a ano, e agende despesas ou ganhos pontuais (carro, imóvel, reforma, saúde, estudos, viagens, herança ou rescisão)."
+      },
+      {
+        "title": "Revise projeções, acompanhe gastos mensais e faça backup privado",
+        "details": "Analise curvas de saldo nominal e real, tabela anual de fluxo de caixa e indicadores-chave. Acompanhe despesas e entradas mensais reais com lembretes opcionais e use Salvar, Compartilhar e Restaurar backups sempre que quiser."
+      }
+    ],
+    "it": [
+      {
+        "title": "Esplora i dati di esempio o inizia il tuo piano",
+        "details": "Apri SecureYears — Finance Planner nella tua lingua (11 disponibili) e scegli il simbolo della valuta. Esplora prima i dati di esempio per vedere curve e tabelle, oppure inserisci subito i tuoi dati."
+      },
+      {
+        "title": "Imposta famiglia, date di pensionamento e fasi di spesa",
+        "details": "Aggiungi da 1 a 4 componenti con date di nascita, carriera, pensionamento e aspettativa di vita modificabile. Attiva la reversibilità su pensioni e previdenza e imposta fasi flessibili di spesa (es. 90%, 80% o 60%)."
+      },
+      {
+        "title": "Inserisci categorie fiscali di risparmio e redditi mensili",
+        "details": "Registra i conti in Lordo (Utili), Netto/Liquidità e Prelievo Tassato, poi aggiungi tutte le entrate mensili scegliendo se restano fisse o crescono con l'inflazione."
+      },
+      {
+        "title": "Configura crescita, inflazione e grandi eventi",
+        "details": "Imposta crescita annuale dei risparmi e inflazione con setup rapido 3 anni, compilazione automatica o modifica annuale, e pianifica spese o entrate una tantum (auto, casa, ristrutturazione, salute, viaggi, eredità)."
+      },
+      {
+        "title": "Verifica proiezioni, monitora le spese mensili e fai backup privati",
+        "details": "Esamina curve di saldo nominale e reale, tabella annuale dei flussi e indicatori chiave. Registra spese ed entrate mensili reali con promemoria opzionali e usa Salva, Condividi e Ripristina backup in qualsiasi momento."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Изучите встроенный пример или начните свой план",
+        "details": "Откройте SecureYears — Finance Planner на удобном языке (доступно 11 языков) и выберите валюту. Сначала посмотрите встроенные данные-пример, чтобы понять работу графиков и таблиц, или сразу введите свои цифры."
+      },
+      {
+        "title": "Настройте состав семьи, даты пенсии и фазы расходов",
+        "details": "Добавьте от 1 до 4 членов семьи с датами рождения, стажем, датами выхода на пенсию и ожидаемой продолжительностью жизни. Включите наследование пенсий супругом и гибкие фазы расходов (например, 90%, 80% или 60%)."
+      },
+      {
+        "title": "Введите налоговые категории сбережений и ежемесячные доходы",
+        "details": "Укажите счета в категориях До налога (прибыль), После налога/наличные и Полное налогообложение при снятии, затем добавьте все ежемесячные доходы — фиксированные или с индексацией по инфляции."
+      },
+      {
+        "title": "Настройте рост, инфляцию и крупные жизненные события",
+        "details": "Задайте годовой рост накоплений и инфляцию через быструю 3-летнюю настройку, автозаполнение или таблицу по годам и добавьте разовые траты или поступления (авто, жильё, ремонт, здоровье, обучение, поездки, наследство)."
+      },
+      {
+        "title": "Изучите прогнозы, ведите ежемесячный учёт и делайте приватные бэкапы",
+        "details": "Проверьте номинальный и реальный графики баланса, годовую таблицу и ключевые индикаторы. Ведите фактические расходы и поступления с напоминаниями и в любой момент сохраняйте, делитесь и восстанавливайте резервные копии."
+      }
+    ],
+    "he": [
+      {
+        "title": "חקרו נתוני דוגמה מובנים או התחילו תוכנית אישית",
+        "details": "פתחו את SecureYears — Finance Planner בשפה המועדפת (11 שפות) ובחרו סמל מטבע. הציצו תחילה בנתוני הדוגמה כדי להבין את הגרפים והטבלאות, או התחילו ישירות עם הנתונים שלכם."
+      },
+      {
+        "title": "הגדירו בני משק בית, תאריכי פרישה ושלבי הוצאות",
+        "details": "הוסיפו 1 עד 4 בני בית עם תאריכי לידה, היסטוריית עבודה, תאריכי פרישה ותוחלת חיים הניתנת לעריכה. הפעילו המשכיות שאירים בפנסיה ובביטוח לאומי וקבעו שלבי התאמת הוצאות גמישים (כגון 90%, 80% או 60%)."
+      },
+      {
+        "title": "הזינו קטגוריות מס לחיסכון ואת כל מקורות ההכנסה החודשיים",
+        "details": "תעדו את החשבונות תחת לפני מס (רווח), אחרי מס/מזומן ומס משיכה מלא אופציונלי, והוסיפו את כל מקורות ההכנסה החודשיים — קבועים או צמודי מדד אוטומטית."
+      },
+      {
+        "title": "קבעו תשואה, אינפלציה ואירועי חיים גדולים",
+        "details": "הגדירו צמיחת חסכונות שנתית ואינפלציה דרך הגדרה מהירה ל-3 שנים, מילוי אוטומטי או עריכה שנתית, ותזמנו הוצאות או הכנסות חד-פעמיות (רכב, בית, שיפוץ, בריאות, לימודים, טיולים, ירושה או פיצויים)."
+      },
+      {
+        "title": "בחנו תחזיות, עקבו אחר הוצאות חודשיות וגבו בפרטיות",
+        "details": "בדקו את עקומות היתרה הנומינלית והריאלית, טבלת התזרים השנתית ומדדי המפתח. עקבו אחר הוצאות והכנסות חודשיות בפועל עם תזכורות אופציונליות, והשתמשו בקבצי שמירה, שיתוף ושחזור בכל עת."
+      }
+    ],
+    "ko": [
+      {
+        "title": "내장 예시 데이터 탐색 또는 나만의 계획 시작",
+        "details": "원하는 언어(11개 지원)로 SecureYears — Finance Planner를 열고 통화 기호를 선택하세요. 먼저 예시 데이터로 곡선과 표의 동작을 살펴보거나 바로 본인 숫자로 시작할 수 있습니다."
+      },
+      {
+        "title": "가족 구성원, 은퇴 시점 및 지출 단계 설정",
+        "details": "1~4명의 가족 구성원의 생년월일, 경력, 은퇴일, 수정 가능한 기대수명을 추가하고 연금·사회보장 유족 승계 및 유연한 지출 조정 단계(90%·80%·60% 등)를 설정합니다."
+      },
+      {
+        "title": "저축 과세 유형 및 월별 소득원 입력",
+        "details": "세전(수익), 세후/현금, 전액 인출 과세 계좌를 기록한 뒤 모든 월별 소득원을 고정 또는 물가 연동으로 추가하세요."
+      },
+      {
+        "title": "수익률, 인플레이션 및 주요 인생 이벤트 구성",
+        "details": "3년 빠른 설정, 자동 채우기, 1년차 월할 또는 연도별 편집으로 연간 수익률과 물가상승률을 지정하고 일회성 지출·수입(자동차, 주택, 리모델링, 의료, 교육, 여행, 상속 등)을 예약합니다."
+      },
+      {
+        "title": "예측 검토, 월별 실적 기록 및 비공개 백업",
+        "details": "명목·실질 잔액 곡선, 연도별 현금흐름표, 핵심 지표를 확인하고 선택적 알림과 함께 실제 월 지출·유입을 기록하며 언제든 백업 파일을 저장·공유·복원하세요."
+      }
+    ],
+    "ja": [
+      {
+        "title": "サンプルデータで体験するか、自分の計画を開始",
+        "details": "お好みの言語（11言語対応）でSecureYears — Finance Plannerを開き、通貨記号を選びます。まずはサンプルデータでグラフや表の動きを確認するか、そのままご自身の数値で始められます。"
+      },
+      {
+        "title": "世帯メンバー・退職日・支出フェーズを設定",
+        "details": "1〜4人の生年月日・職歴・退職日・編集可能な想定寿命を登録し、年金の遺族継続や柔軟な支出調整フェーズ（90％・80％・60％など）を設定します。"
+      },
+      {
+        "title": "課税区分ごとの貯蓄と月次収入源を入力",
+        "details": "税引前（利益）・税引後／現金・全額引出課税の口座を登録し、すべての月次収入源を固定またはインフレ連動で追加します。"
+      },
+      {
+        "title": "運用利回り・インフレ率・主要ライフイベントを設定",
+        "details": "3年クイック設定・自動入力・初年度月割・年別表編集で年次成長率とインフレ率を設定し、車・住宅・リフォーム・医療・教育・旅行・相続などの一時収支を登録します。"
+      },
+      {
+        "title": "予測を確認し、月次実績を記録してプライベートにバックアップ",
+        "details": "名目・実質残高グラフ、年次キャッシュフロー表、主要指標を確認し、リマインダー付きで実際の月次収支を記録。いつでもバックアップファイルを保存・共有・復元できます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "体验内置示例数据或直接开始个人规划",
+        "details": "以您偏好的语言（支持 11 种语言）打开 SecureYears — Finance Planner 并选择货币符号。可先浏览内置示例数据了解曲线与表格变化，或直接录入自己的数字。"
+      },
+      {
+        "title": "设置家庭成员、退休日期与支出阶段",
+        "details": "添加 1 至 4 名家庭成员的出生日期、工作经历、退休日期与可调预期寿命，开启养老金与社保的配偶/伴侣遗属延续，并设置灵活的支出调整阶段（如晚年降至 90%、80% 或 60%）。"
+      },
+      {
+        "title": "录入储蓄税务分类与全部月度收入",
+        "details": "将账户分别记录在税前（收益）、税后/现金及可选的全额提取征税分类下（含应税收益以实时查看税后余额），随后添加各项月度收入并选择固定或随通胀联动。"
+      },
+      {
+        "title": "配置收益增长、通胀与重大人生事件",
+        "details": "通过 3 年快速设置、自动填充、首年按月折算或逐年表格编辑设置年度储蓄增长率与通胀率，并安排未来一次性开支或大额收入（购车、买房、装修、医疗、教育、旅行、继承、换小房或遣散费）。"
+      },
+      {
+        "title": "查看预测、记录月度实际收支并私密备份",
+        "details": "查看名义与实际余额预测曲线、逐年现金流表与核心指标（最低余额、最终余额、期初净储蓄、年内净提取）；借助可选提醒记录实际月度开销，随时使用保存、分享与恢复备份文件。"
+      }
     ]
-  },
-  "icon": "/uploads/Secure Golden Shield Icon.png"
+  }
 }
