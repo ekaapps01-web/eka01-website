@@ -3,16 +3,36 @@
   "name": "SpeedWarn - Speed Guardian",
   "status": "available",
   "order": 1,
-  "icon": "/uploads/icon_512x512.png",
+  "icon": "",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.aistudio.speedwarn.app",
   "marketingVideoUrl": "https://youtu.be/V6gDKui6Ih0",
   "instructionalVideoUrl": "https://www.youtube.com/watch?v=AYAOcwrZfRM",
   "featured": true,
   "tagline": {
-    "en": "Hands-free GPS speed alerts, harsh-driving coach, and automatic trip safety guardian."
+    "en": "Hands-free GPS speed alerts, harsh-driving coach, and automatic trip safety guardian.",
+    "es": "Alertas de velocidad GPS manos libres, asistente contra conducción brusca y guardián automático de viaje.",
+    "fr": "Alertes de vitesse GPS mains libres, coach contre la conduite brusque et gardien de trajet automatique.",
+    "de": "Freihändige GPS-Tempowarnungen, Fahrstil-Coach und automatischer Fahrtsicherheitswächter.",
+    "pt": "Alertas de velocidade GPS sem usar as mãos, assistente de direção suave e guardião automático de viagem.",
+    "it": "Avvisi di velocità GPS a mani libere, coach contro la guida brusca e guardiano automatico di viaggio.",
+    "ru": "Голосовые GPS-предупреждения о скорости, контроль резкого вождения и автоматическая защита в поездках.",
+    "he": "התראות מהירות GPS ללא ידיים, מאמן לנהיגה בטוחה והגנה אוטומטית בכל נסיעה.",
+    "ko": "핸즈프리 GPS 속도 경고, 급제동·급가속 코치, 자동 주행 안전 가디언.",
+    "ja": "ハンズフリーGPS速度警告、急操作コーチ、自動トリップ安全ガーディアン。",
+    "zh": "免提 GPS 超速提醒、急刹急加速教练与自动行程安全卫士。"
   },
   "description": {
-    "en": "SpeedWarn - Speed Guardian is a hands-free Android driving companion built for everyday drivers, parents of teen drivers, and small fleet managers. Using on-device GPS, it acts as a calm voice coach that alerts you the moment you exceed your chosen speed ceiling and detects harsh braking or sudden acceleration.\n\nEverything runs automatically—SpeedWarn detects when trips start and end (or follows your scheduled monitoring windows) and enters low-power Standby Sleep with GPS turned off when parked. Critical settings can be protected with a 4-digit supervisor PIN, and all trip safety reports stay privately on your device with zero cloud tracking, no accounts, and no monthly subscriptions."
+    "en": "SpeedWarn - Speed Guardian is a hands-free Android driving companion built for everyday drivers, parents of teen drivers, and small fleet managers. Using on-device GPS, it acts as a calm voice coach that alerts you the moment you exceed your chosen speed ceiling and detects harsh braking or sudden acceleration.\n\nEverything runs automatically—SpeedWarn detects when trips start and end (or follows your scheduled monitoring windows) and enters low-power Standby Sleep with GPS turned off when parked. Critical settings can be protected with a 4-digit supervisor PIN, and all trip safety reports stay privately on your device with zero cloud tracking, no accounts, and no monthly subscriptions.",
+    "es": "SpeedWarn - Speed Guardian es un asistente de conducción Android manos libres creado para conductores diarios, padres de conductores jóvenes y pequeños gestores de flotas. Mediante el GPS del dispositivo, actúa como un entrenador de voz tranquilo que te avisa en cuanto superas tu límite de velocidad y detecta frenados bruscos o aceleraciones repentinas.\n\nTodo funciona automáticamente: SpeedWarn detecta cuándo comienzan y terminan los viajes (o sigue tus horarios programados) y entra en modo de espera de bajo consumo con el GPS apagado al aparcar. Los ajustes críticos pueden protegerse con un PIN de supervisor de 4 dígitos, y todos los informes de seguridad permanecen en privado en tu dispositivo sin rastreo en la nube, sin cuentas y sin suscripciones mensuales.",
+    "fr": "SpeedWarn - Speed Guardian est un compagnon de conduite Android mains libres conçu pour les conducteurs quotidiens, les parents de jeunes conducteurs et les gestionnaires de petites flottes. Grâce au GPS de l’appareil, il agit comme un coach vocal calme qui vous avertit dès que vous dépassez votre seuil de vitesse et détecte les freinages brusques ou accélérations soudaines.\n\nTout fonctionne automatiquement : SpeedWarn détecte le début et la fin des trajets (ou suit vos plages horaires programmées) et passe en veille basse consommation avec le GPS coupé à l’arrêt. Les paramètres essentiels peuvent être protégés par un code PIN superviseur à 4 chiffres, et tous les rapports de sécurité restent en local sur votre téléphone, sans suivi dans le cloud, sans compte et sans abonnement mensuel.",
+    "de": "SpeedWarn - Speed Guardian ist ein freihändiger Android-Fahrbegleiter für Alltagsfahrer, Eltern von Fahranfängern und kleine Fuhrparks. Mithilfe des lokalen GPS fungiert die App als ruhiger Sprach-Coach, der sofort warnt, sobald Sie Ihr gewähltes Tempolimit überschreiten, und starkes Bremsen oder plötzliches Beschleunigen erkennt.\n\nAlles läuft automatisch: SpeedWarn erkennt Beginn und Ende jeder Fahrt (oder folgt Ihren festgelegten Überwachungszeiten) und wechselt im geparkten Zustand mit deaktiviertem GPS in den sparsamen Standby-Modus. Wichtige Einstellungen lassen sich per 4-stelligem Supervisor-PIN schützen, und alle Fahrtberichte bleiben privat auf Ihrem Gerät – ohne Cloud-Tracking, ohne Konto und ohne Monatsabo.",
+    "pt": "SpeedWarn - Speed Guardian é um assistente de direção Android sem usar as mãos, feito para motoristas do dia a dia, pais de motoristas jovens e gestores de pequenas frotas. Usando o GPS do aparelho, atua como um treinador de voz calmo que avisa assim que você ultrapassa seu limite de velocidade e detecta freadas bruscas ou acelerações repentinas.\n\nTudo funciona automaticamente: o SpeedWarn identifica quando a viagem começa e termina (ou segue seus horários agendados) e entra em modo de espera econômico com o GPS desligado ao estacionar. As configurações essenciais podem ser protegidas com um PIN de supervisor de 4 dígitos, e todos os relatórios ficam salvos apenas no seu aparelho, sem rastreamento na nuvem, sem contas e sem assinaturas mensais.",
+    "it": "SpeedWarn - Speed Guardian è un assistente di guida Android a mani libere pensato per guidatori di ogni giorno, genitori di neopatentati e gestori di piccole flotte. Utilizzando il GPS del dispositivo, funge da coach vocale discreto che ti avvisa non appena superi il limite di velocità impostato e rileva frenate brusche o accelerazioni improvvise.\n\nTutto avviene in automatico: SpeedWarn riconosce l’inizio e la fine dei viaggi (oppure segue le fasce orarie programmate) e passa in Standby a basso consumo con GPS spento quando parcheggi. Le impostazioni critiche possono essere protette con un PIN supervisore a 4 cifre, e tutti i report restano in locale sul dispositivo senza tracciamento cloud, senza account e senza abbonamenti mensili.",
+    "ru": "SpeedWarn - Speed Guardian — это голосовой Android-помощник для водителей, родителей начинающих водителей и владельцев небольших автопарков. Используя встроенный GPS, приложение работает как спокойный голосовой инструктор: мгновенно предупреждает о превышении заданного предела скорости и фиксирует резкое торможение или ускорение.\n\nВсё работает автоматически: SpeedWarn сам определяет начало и завершение поездки (или действует по вашему расписанию) и переходит в энергосберегающий режим ожидания с отключением GPS на парковке. Важные настройки можно защитить 4-значным PIN-кодом, а все отчёты о поездках хранятся локально на телефоне — без облачной слежки, без регистрации и без ежемесячных подписок.",
+    "he": "SpeedWarn - Speed Guardian הוא עוזר נהיגה קולי לאנדרואיד ללא מגע יד, המיועד לנהגים יומיומיים, להורים לנהגים צעירים ולמנהלי ציי רכב קטנים. באמצעות ה-GPS במכשיר הוא פועל כמאמן קולי רגוע המתריע מיד כשחוצים את תקרת המהירות שנקבעה ומזהה בלימות חדות או האצות פתאומיות.\n\nהכול פועל אוטומטית — SpeedWarn מזהה התחלה וסיום של נסיעה (או פועל לפי חלונות זמן מתוזמנים) ונכנס למצב המתנה חסכוני עם כיבוי GPS בחניה. ניתן לנעול הגדרות קריטיות בקוד PIN בן 4 ספרות, וכל דוחות הבטיחות נשמרים בפרטיות במכשיר בלבד — ללא מעקב בענן, ללא חשבון וללא מנוי חודשי.",
+    "ko": "SpeedWarn - Speed Guardian은 일반 운전자, 초보 자녀 운전자의 부모, 소규모 차량 관리자를 위한 핸즈프리 Android 주행 동반자입니다. 기기 내 GPS를 사용해 설정한 제한 속도를 넘으면 차분한 음성으로 즉시 안내하며 급제동 및 급가속을 감지합니다.\n\n모든 기능이 자동으로 작동합니다. 주행 시작과 종료를 자동 감지하거나 예약된 모니터링 시간에 맞춰 실행되며, 주차 시에는 GPS를 끄고 저전력 대기 모드로 전환됩니다. 핵심 설정은 4자리 관리자 PIN으로 보호할 수 있으며, 모든 주행 안전 리포트는 클라우드 추적·계정 가입·월간 구독 없이 기기에 안전하게 보관됩니다.",
+    "ja": "SpeedWarn - Speed Guardianは、日常のドライバー、若年ドライバーの保護者、小規模車両管理者向けのハンズフリーAndroid運転サポートアプリです。端末内GPSを使い、設定した上限速度を超えると落ち着いた音声で即座に通知し、急ブレーキや急加速も検知します。\n\nすべて自動で作動し、走行の開始・終了を検知（または指定時間帯で稼働）し、駐車中はGPSをオフにして省電力スタンバイに入ります。重要な設定は4桁の管理者PINで保護でき、走行安全レポートはクラウド追跡・アカウント登録・月額課金なしで端末内に安全に保存されます。",
+    "zh": "SpeedWarn - Speed Guardian 是一款免提 Android 驾驶伴侣，专为日常驾驶者、青少年驾驶者的家长以及小型车队管理者打造。它通过设备本地 GPS 充当冷静的语音教练，在超过设定速度上限时立即提醒，并实时监测急刹车与急加速行为。\n\n全程自动运行：自动识别行程开始与结束（或按自定义时段监控），停车时关闭 GPS 进入低功耗休眠。关键设置可通过 4 位管理员 PIN 锁定，所有行程安全报告仅保存在手机本地，无云端追踪、无需账号，也无月度订阅。"
   },
   "problemsSolved": {
     "en": [
@@ -36,6 +56,226 @@
         "problem": "Subscription-heavy tracking apps that upload your private driving history to remote servers.",
         "solution": "100% on-device privacy—zero cloud tracking, no account signup, and no monthly subscriptions. Reports remain local and are only shared when you explicitly tap Email or WhatsApp."
       }
+    ],
+    "es": [
+      {
+        "problem": "Superar el límite de velocidad sin darte cuenta en autopistas o bajadas.",
+        "solution": "Un entrenador de voz tranquilo te avisa al instante cuando tu velocidad GPS supera tu límite, ayudándote a reducir suavemente sin apartar la vista de la carretera."
+      },
+      {
+        "problem": "Frenados bruscos o aceleraciones repentinas inadvertidas que aumentan el riesgo y el desgaste del vehículo.",
+        "solution": "La detección de conducción brusca supervisa frenadas y aceleraciones en tiempo real para fomentar hábitos más seguros y suaves."
+      },
+      {
+        "problem": "Olvidar abrir la app antes de conducir o que el GPS agote la batería al estar estacionado.",
+        "solution": "La operación automática detecta el inicio y fin del viaje (o sigue tus ventanas programadas) y pasa a reposo con el GPS apagado al aparcar."
+      },
+      {
+        "problem": "Conductores jóvenes o de flotas que cambian los límites o desactivan alertas.",
+        "solution": "El PIN de supervisor de 4 dígitos protege los parámetros críticos y los informes locales exportables manualmente por correo o WhatsApp."
+      },
+      {
+        "problem": "Apps con suscripciones que suben tu historial privado de conducción a servidores externos.",
+        "solution": "Privacidad 100% local: sin rastreo en la nube, sin cuentas ni cuotas mensuales; solo compartes informes cuando eliges enviarlos."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Dépasser la limite de vitesse sans s’en rendre compte sur autoroute ou en descente.",
+        "solution": "Un coach vocal calme vous alerte immédiatement dès que votre vitesse GPS dépasse le seuil fixé, tout en gardant les yeux sur la route."
+      },
+      {
+        "problem": "Freinages brusques ou accélérations soudaines qui augmentent les risques et l’usure du véhicule.",
+        "solution": "La détection de conduite brusque surveille ces événements en temps réel pour favoriser une conduite plus souple et sûre."
+      },
+      {
+        "problem": "Oublier de lancer l’application avant de rouler ou vider la batterie avec le GPS à l’arrêt.",
+        "solution": "Le fonctionnement automatique détecte le début et la fin du trajet (ou vos horaires programmés) puis passe en veille basse consommation GPS coupé au stationnement."
+      },
+      {
+        "problem": "Jeunes conducteurs ou chauffeurs modifiant les seuils ou désactivant les alertes.",
+        "solution": "Le code PIN superviseur à 4 chiffres verrouille les paramètres et les rapports locaux exportables manuellement par e-mail ou WhatsApp."
+      },
+      {
+        "problem": "Applications par abonnement envoyant votre historique de conduite sur des serveurs distants.",
+        "solution": "Confidentialité 100% locale : zéro suivi cloud, aucun compte ni abonnement mensuel. Les rapports ne sont partagés que sur votre action."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Auf freien Autobahnen oder Gefällen unbemerkt über das Tempolimit geraten.",
+        "solution": "Ein ruhiger Sprach-Coach warnt sofort, wenn die GPS-Geschwindigkeit Ihr Limit überschreitet – ohne den Blick von der Straße zu nehmen."
+      },
+      {
+        "problem": "Unbemerkte Vollbremsungen oder abruptes Beschleunigen erhöhen Unfallrisiko und Verschleiß.",
+        "solution": "Die integrierte Erkennung harter Fahrmanöver überwacht Brems- und Beschleunigungsvorgänge in Echtzeit für gleichmäßigeres Fahren."
+      },
+      {
+        "problem": "Vergessen, die App vor Fahrtbeginn zu starten, oder unnötiger GPS-Akkuverbrauch beim Parken.",
+        "solution": "Der Vollautomatik-Betrieb erkennt Fahrtbeginn und -ende (oder folgt Zeitfenstern) und schaltet beim Parken das GPS im Standby-Modus aus."
+      },
+      {
+        "problem": "Fahranfänger oder Flottenfahrer verändern Tempolimits oder schalten Warnungen ab.",
+        "solution": "Ein 4-stelliger Supervisor-PIN schützt kritische Einstellungen und lokale Fahrtberichte, die manuell per E-Mail oder WhatsApp geteilt werden können."
+      },
+      {
+        "problem": "Teure Abo-Apps, die private Fahrtdaten in die Cloud hochladen.",
+        "solution": "100% lokaler Datenschutz – kein Cloud-Tracking, kein Konto, keine monatlichen Gebühren. Berichte bleiben privat auf dem Gerät."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Ultrapassar o limite de velocidade sem perceber em rodovias ou descidas.",
+        "solution": "Um treinador de voz calmo avisa na hora quando a velocidade GPS passa do limite definido, mantendo seus olhos na estrada."
+      },
+      {
+        "problem": "Freadas bruscas ou acelerações repentinas que aumentam riscos e desgaste do veículo.",
+        "solution": "A detecção de direção brusca monitora freadas e acelerações em tempo real, incentivando uma condução mais segura e estável."
+      },
+      {
+        "problem": "Esquecer de abrir o app antes de dirigir ou gastar bateria com o GPS ligado ao estacionar.",
+        "solution": "A operação automática detecta início e fim do trajeto (ou segue horários agendados) e entra em espera econômica com GPS desligado quando estacionado."
+      },
+      {
+        "problem": "Motoristas jovens ou de frota alterando limites de velocidade ou desativando alertas.",
+        "solution": "O PIN de supervisor de 4 dígitos protege os parâmetros críticos e os relatórios locais exportáveis manualmente via e-mail ou WhatsApp."
+      },
+      {
+        "problem": "Apps por assinatura que enviam seu histórico privado de viagens para servidores externos.",
+        "solution": "Privacidade 100% no dispositivo: zero rastreamento na nuvem, sem conta e sem mensalidades. Você só compartilha se escolher enviar."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Superare il limite di velocità senza accorgersene in autostrada o in discesa.",
+        "solution": "Un coach vocale calmo ti avvisa subito quando la velocità GPS supera la soglia impostata, tenendo gli occhi sulla strada."
+      },
+      {
+        "problem": "Frenate brusche o accelerazioni improvvise che aumentano rischi e usura del veicolo.",
+        "solution": "Il rilevamento della guida brusca monitora frenate e accelerazioni in tempo reale per favorire una guida più fluida e sicura."
+      },
+      {
+        "problem": "Dimenticare di avviare l’app prima di guidare o scaricare la batteria col GPS da fermo.",
+        "solution": "Il funzionamento automatico rileva inizio e fine viaggio (o segue le fasce orarie) ed entra in Standby a basso consumo spegnendo il GPS quando parcheggi."
+      },
+      {
+        "problem": "Neopatentati o conducenti che modificano le soglie o disattivano gli avvisi.",
+        "solution": "Un PIN supervisore a 4 cifre blocca le impostazioni critiche e i report locali esportabili manualmente via Email o WhatsApp."
+      },
+      {
+        "problem": "App in abbonamento che caricano la tua cronologia di guida privata su server remoti.",
+        "solution": "Privacy 100% sul dispositivo: nessun tracciamento cloud, nessun account e nessun abbonamento mensile."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Незаметное превышение скорости на свободной трассе или на спуске.",
+        "solution": "Спокойный голосовой помощник мгновенно предупредит при превышении заданного порога GPS-скорости — не отвлекая взгляд от дороги."
+      },
+      {
+        "problem": "Резкие торможения и ускорения, повышающие риск аварий и износ автомобиля.",
+        "solution": "Встроенный контроль резкого вождения отслеживает такие манёвры в реальном времени и помогает выработать плавный, безопасный стиль."
+      },
+      {
+        "problem": "Забыли включить приложение перед поездкой или GPS разряжает батарею на парковке.",
+        "solution": "Полностью автоматический режим сам определяет старт и окончание поездки (или работает по расписанию) и отключает GPS в режиме сна на стоянке."
+      },
+      {
+        "problem": "Подростки или водители автопарка меняют лимиты скорости или отключают оповещения.",
+        "solution": "4-значный PIN-код руководителя защищает параметры мониторинга и отчёты, которые можно вручную отправить по Email или WhatsApp."
+      },
+      {
+        "problem": "Приложения с подпиской, загружающие историю ваших поездок в облако.",
+        "solution": "100% локальная конфиденциальность: без облачной слежки, аккаунтов и подписок. Отчёты покидают телефон только по вашей команде."
+      }
+    ],
+    "he": [
+      {
+        "problem": "גלישה לא מורגשת מעל המהירות המותרת בכבישים פתוחים או בירידות.",
+        "solution": "מאמן קולי רגוע ללא ידיים מתריע מיד כשמהירות ה-GPS חוצה את התקרה שהגדרתם — ומאפשר להאט בבטחה כשהעיניים נשארות על הכביש."
+      },
+      {
+        "problem": "בלימות חדות או האצות פתאומיות שמעלות את סיכון התאונות ואת שחיקת הרכב.",
+        "solution": "זיהוי נהיגה אגרסיבית מובנה מנטר בלימות והאצות בזמן אמת ומעודד הרגלי נהיגה יציבים ובטוחים יותר."
+      },
+      {
+        "problem": "שכחה להפעיל את האפליקציה לפני הנסיעה — או ריקון סוללה מ-GPS בזמן חניה.",
+        "solution": "הפעלה אוטומטית מלאה מזהה תחילת וסיום נסיעה (או פועלת לפי לוח זמנים) ונכנסת לשינה חסכונית עם כיבוי GPS בחניה."
+      },
+      {
+        "problem": "נהגים צעירים או נהגי צי המשנים ספי מהירות או מבטלים התראות.",
+        "solution": "קוד PIN בן 4 ספרות למפקח נועל הגדרות קריטיות ודוחות נסיעה מקומיים שניתן לייצא ידנית במייל או בוואטסאפ."
+      },
+      {
+        "problem": "אפליקציות מעקב בתשלום חודשי שמעלות את היסטוריית הנסיעות שלכם לענן.",
+        "solution": "פרטיות מלאה במכשיר בלבד — ללא מעקב בענן, ללא הרשמה וללא מנוי חודשי. הדוחות משותפים רק כשאתם בוחרים לשלוח אותם."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "고속도로나 내리막길에서 자신도 모르게 제한 속도를 초과하는 상황.",
+        "solution": "차분한 핸즈프리 음성 코치가 설정한 GPS 속도를 넘는 즉시 알려주어 도로에서 눈을 떼지 않고 안전하게 감속할 수 있습니다."
+      },
+      {
+        "problem": "사고 위험과 차량 마모를 높이는 잦은 급제동 및 급가속.",
+        "solution": "실시간 거친 운전 감지 기능이 급제동과 급가속을 모니터링해 더욱 안정적인 운전 습관을 길러줍니다."
+      },
+      {
+        "problem": "출발 전 앱 켜는 것을 잊거나 주차 중 GPS로 배터리가 소모되는 문제.",
+        "solution": "완전 자동 감지 기능이 주행 시작·종료를 인식하거나 예약된 시간에만 작동하며, 주차 시 GPS를 끄고 저전력 대기 모드로 전환합니다."
+      },
+      {
+        "problem": "초보 자녀 운전자나 차량 운전자가 속도 기준을 임의로 바꾸거나 경고를 끄는 우려.",
+        "solution": "4자리 관리자 PIN으로 핵심 설정과 리포트를 잠글 수 있으며, 로컬 안전 리포트를 이메일이나 WhatsApp으로 직접 공유할 수 있습니다."
+      },
+      {
+        "problem": "개인 주행 기록을 외부 서버로 업로드하고 월간 구독을 요구하는 앱.",
+        "solution": "100% 기기 내 프라이버시 보호: 클라우드 추적, 계정 가입, 월간 구독 없이 원할 때만 직접 리포트를 공유합니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "高速道路や下り坂で気づかないうちに制限速度を超えてしまう。",
+        "solution": "落ち着いたハンズフリー音声コーチが設定速度超過を即座に通知し、視線を道路から逸らさずに減速できます。"
+      },
+      {
+        "problem": "事故リスクや車両の摩耗を高める急ブレーキや急加速。",
+        "solution": "急操作検知機能が急ブレーキ・急加速をリアルタイムで監視し、安定した安全運転を促します。"
+      },
+      {
+        "problem": "出発前の起動忘れや、駐車中のGPSによるバッテリー消耗。",
+        "solution": "完全自動運転モードが走行の開始・終了を自動検知（または設定時間帯で稼働）し、駐車時はGPSをオフにして省電力スリープに入ります。"
+      },
+      {
+        "problem": "若年ドライバーや業務ドライバーが速度設定を変更・無効化してしまう。",
+        "solution": "4桁の管理者PINで重要設定とレポートを保護し、ローカル保存された安全レポートをメールやWhatsAppで手動共有できます。"
+      },
+      {
+        "problem": "走行履歴をクラウドに送信し高額な月額課金を求める追跡アプリ。",
+        "solution": "100%端末内プライバシー保護。クラウド追跡・アカウント登録・月額課金は一切なく、共有も手動操作時のみ行われます。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "在高速公路或下坡路段不知不觉超过限速。",
+        "solution": "冷静的免提语音教练在 GPS 车速超过设定上限时立即提醒，让您目不离路、平稳减速。"
+      },
+      {
+        "problem": "未察觉的急刹车或急加速，增加事故风险与车辆损耗。",
+        "solution": "内置急驾监测实时识别急刹与急加速，培养更平稳、更安全的驾驶习惯。"
+      },
+      {
+        "problem": "出发前忘记打开安全应用，或停车时 GPS 持续耗电。",
+        "solution": "全自动运行可自动识别行程起止（或按设定时段工作），停车后关闭 GPS 进入低功耗休眠。"
+      },
+      {
+        "problem": "青少年或车队驾驶员擅自修改限速阈值或关闭提醒。",
+        "solution": "4 位管理员 PIN 可锁定关键监控参数与行程报告，并支持通过邮件或 WhatsApp 手动导出本地安全报告。"
+      },
+      {
+        "problem": "需要月度订阅并将隐私行程上传到云端服务器的追踪应用。",
+        "solution": "100% 本地隐私保护：无云端追踪、无需账号、无月费，报告仅在您主动点击分享时发送。"
+      }
     ]
   },
   "features": {
@@ -46,13 +286,93 @@
       "Built-in 4-digit Supervisor PIN to protect Monitoring Parameters and Drive Reports from unauthorized changes or deletion",
       "Local trip safety reports and sample logs with manual sharing via Email or WhatsApp and 1-tap deletion after sending",
       "100% on-device privacy—no cloud tracking, no accounts, and no monthly subscriptions"
+    ],
+    "es": [
+      "Entrenador de voz manos libres con alertas habladas tranquilas al superar tu límite de velocidad",
+      "Detección de conducción brusca con límites personalizables para frenado y aceleración repentinos",
+      "Detección automática de viajes y horarios programados con modo de espera de bajo consumo",
+      "PIN de supervisor de 4 dígitos integrado para proteger parámetros e informes frente a cambios o borrados no autorizados",
+      "Informes locales de seguridad y registros de ejemplo con envío manual por correo o WhatsApp y borrado en 1 toque",
+      "Privacidad 100% local: sin rastreo en la nube, sin cuentas ni suscripciones mensuales"
+    ],
+    "fr": [
+      "Coach vocal mains libres avec alertes parlées calmes dès le dépassement de votre limite",
+      "Détection de conduite brusque avec seuils personnalisables pour freinage et accélération soudains",
+      "Détection automatique des trajets et plages horaires programmées avec veille basse consommation",
+      "Code PIN superviseur à 4 chiffres intégré pour protéger les paramètres et rapports de conduite",
+      "Rapports de sécurité locaux avec partage manuel par e-mail ou WhatsApp et suppression en 1 geste après envoi",
+      "Confidentialité 100% sur l’appareil : aucun suivi cloud, aucun compte, aucun abonnement mensuel"
+    ],
+    "de": [
+      "Freihändiger Sprach-Coach mit ruhigen Sprachwarnungen beim Überschreiten Ihres Tempolimits",
+      "Erkennung harter Fahrmanöver mit anpassbaren Grenzwerten für starkes Bremsen und Beschleunigen",
+      "Vollautomatische Fahrterkennung und geplante Überwachungszeiten mit sparsamem Standby-Modus",
+      "Integrierter 4-stelliger Supervisor-PIN zum Schutz von Parametern und Fahrtberichten vor unbefugter Änderung oder Löschung",
+      "Lokale Sicherheitsberichte mit manuellem Teilen per E-Mail oder WhatsApp und 1-Tipp-Löschung nach dem Versand",
+      "100% lokaler Datenschutz – kein Cloud-Tracking, keine Konten und keine Monatsabos"
+    ],
+    "pt": [
+      "Treinador de voz sem usar as mãos com alertas falados calmos ao ultrapassar seu limite de velocidade",
+      "Detecção de direção brusca com limites personalizáveis para freadas e acelerações repentinas",
+      "Detecção automática de viagens e horários programados com modo de espera econômico",
+      "PIN de supervisor de 4 dígitos integrado para proteger parâmetros e relatórios contra alterações ou exclusões",
+      "Relatórios locais de segurança com envio manual por e-mail ou WhatsApp e exclusão em 1 toque após o envio",
+      "Privacidade 100% no dispositivo: sem rastreamento na nuvem, sem contas e sem assinaturas mensais"
+    ],
+    "it": [
+      "Coach vocale a mani libere con avvisi parlati discreti ogni volta che superi la velocità limite",
+      "Rilevamento guida brusca con soglie personalizzabili per frenate e accelerazioni improvvise",
+      "Rilevamento automatico dei viaggi e fasce orarie programmate con Standby a basso consumo",
+      "PIN supervisore a 4 cifre integrato per proteggere parametri e report di guida da modifiche o eliminazioni",
+      "Report locali di sicurezza con condivisione manuale via Email o WhatsApp ed eliminazione in 1 tocco",
+      "Privacy 100% sul dispositivo: nessun tracciamento cloud, nessun account e nessun abbonamento mensile"
+    ],
+    "ru": [
+      "Голосовой помощник со спокойными уведомлениями при превышении установленного лимита скорости",
+      "Контроль резкого вождения с настраиваемыми порогами резкого торможения и ускорения",
+      "Автоматическое определение поездок и работа по расписанию с энергосберегающим режимом сна",
+      "Встроенный 4-значный PIN-код руководителя для защиты настроек и отчётов от изменений и удаления",
+      "Локальные отчёты о безопасности поездок с ручной отправкой по Email или WhatsApp и удалением в 1 касание",
+      "100% локальная приватность — без облачной слежки, аккаунтов и ежемесячных подписок"
+    ],
+    "he": [
+      "מאמן קולי ללא ידיים עם התראות דיבור רגועות בכל חצייה של תקרת המהירות",
+      "זיהוי נהיגה אגרסיבית עם ספים מותאמים אישית לבלימות חדות ולהאצות פתאומיות",
+      "זיהוי נסיעות אוטומטי מלא וחלונות ניטור מתוזמנים עם מצב שינה חסכוני בסוללה",
+      "קוד PIN מובנה בן 4 ספרות למפקח להגנה על פרמטרי הניטור ודוחות הנסיעה מפני שינוי או מחיקה",
+      "דוחות בטיחות מקומיים עם שיתוף ידני במייל או בוואטסאפ ומחיקה בלחיצה אחת לאחר השליחה",
+      "פרטיות 100% במכשיר — ללא מעקב בענן, ללא חשבונות וללא מנויים חודשיים"
+    ],
+    "ko": [
+      "설정 속도를 넘을 때마다 차분하게 알려주는 핸즈프리 음성 코치",
+      "급제동 및 급가속 기준을 직접 설정할 수 있는 거친 운전 감지 기능",
+      "완전 자동 주행 감지, 사용자 지정 모니터링 시간 및 저전력 대기 모드",
+      "모니터링 설정과 주행 리포트의 무단 변경·삭제를 막는 4자리 관리자 PIN",
+      "이메일·WhatsApp 수동 공유 및 전송 후 원탭 삭제를 지원하는 로컬 안전 리포트",
+      "100% 기기 내 개인정보 보호 — 클라우드 추적, 계정, 월간 구독 없음"
+    ],
+    "ja": [
+      "設定上限速度を超えた瞬間に穏やかに知らせるハンズフリー音声コーチ",
+      "急ブレーキ・急加速のしきい値を自由に設定できる急操作検知機能",
+      "完全自動の走行検知と時間帯スケジュール、省電力スタンバイモード",
+      "監視パラメータや走行レポートの無断変更・削除を防ぐ4桁の管理者PIN",
+      "メール・WhatsAppで手動共有でき送信後にワンタップ削除できるローカル安全レポート",
+      "100%端末内プライバシー保護 — クラウド追跡・アカウント・月額課金なし"
+    ],
+    "zh": [
+      "免提语音教练，超过速度上限时发出冷静清晰的语音提醒",
+      "急驾监测功能，可自定义急刹车与急加速触发阈值",
+      "全自动行程识别、自定义监控时段以及低功耗停车休眠",
+      "内置 4 位管理员 PIN，防止监控参数与驾驶报告被擅自修改或删除",
+      "本地行程安全报告与示例日志，支持通过邮件或 WhatsApp 手动分享及发送后一键删除",
+      "100% 本地隐私保护——无云端追踪、无需账号、无月度订阅"
     ]
   },
   "instructions": {
     "en": [
       {
         "title": "Install & Grant Location (GPS) Permission",
-        "details": "Download SpeedWarn - Speed Guardian from Google Play and open the app. Grant Location permission (Allow all the time) and all other permissions required during the app's setup so the app can run its foreground driving service and measure real-time GPS speed accurately while on the road."
+        "details": "Download SpeedWarn - Speed Guardian from Google Play and open the app. Grant Location permission (Allow all the time) and all other permissions required during the app’s setup so the app can run its foreground driving service and measure real-time GPS speed accurately while on the road."
       },
       {
         "title": "Set Your Speed Ceiling & Alert Preferences",
@@ -69,6 +389,226 @@
       {
         "title": "Review & Export Local Trip Safety Reports",
         "details": "After any trip, open your locally stored trip safety reports and sample logs inside the app. All data stays privately on your phone—and whenever you want to share a summary, tap Email or WhatsApp to send it. Every driving report can be deleted after it is sent."
+      }
+    ],
+    "es": [
+      {
+        "title": "Instala y concede el permiso de ubicación (GPS)",
+        "details": "Descarga SpeedWarn - Speed Guardian de Google Play y abre la app. Concede el permiso de ubicación (Permitir siempre) y los demás permisos solicitados durante la configuración para medir con precisión la velocidad GPS en tiempo real."
+      },
+      {
+        "title": "Configura tu límite de velocidad y alertas",
+        "details": "Elige la unidad de velocidad (km/h o mph), define tu límite máximo y ajusta el entrenador de voz y los límites de frenado brusco y aceleración repentina."
+      },
+      {
+        "title": "Activa la detección automática o ventanas programadas",
+        "details": "Habilita el inicio/fin automático de viaje o establece horarios diarios de supervisión. Fuera de esos horarios o al estacionar, SpeedWarn entra en espera y apaga el GPS para ahorrar batería."
+      },
+      {
+        "title": "Protege los ajustes con un PIN de supervisor de 4 dígitos",
+        "details": "Si configuras SpeedWarn para un conductor joven o un vehículo de flota, establece un PIN de 4 dígitos para evitar cambios o borrados no autorizados en parámetros e informes."
+      },
+      {
+        "title": "Revisa y exporta informes locales de viaje",
+        "details": "Tras cualquier trayecto, consulta tus informes locales en la app. Todos los datos permanecen en tu teléfono y puedes enviar un resumen por correo o WhatsApp cuando quieras, y borrar cada informe tras enviarlo."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Installez et autorisez la localisation (GPS)",
+        "details": "Téléchargez SpeedWarn - Speed Guardian sur Google Play et ouvrez l’app. Accordez l’autorisation de localisation (Toujours autoriser) et les autres autorisations requises afin de mesurer précisément la vitesse GPS en temps réel."
+      },
+      {
+        "title": "Définissez votre seuil de vitesse et vos alertes",
+        "details": "Choisissez votre unité (km/h ou mph), fixez la vitesse maximale et personnalisez le coach vocal ainsi que les seuils de freinage brusque et d’accélération soudaine."
+      },
+      {
+        "title": "Configurez la détection automatique ou les plages horaires",
+        "details": "Activez la détection automatique des trajets ou définissez des horaires quotidiens. En dehors de ces plages ou à l’arrêt, SpeedWarn passe en veille et coupe le GPS pour préserver la batterie."
+      },
+      {
+        "title": "Verrouillez les réglages avec un PIN superviseur à 4 chiffres",
+        "details": "Pour un jeune conducteur ou une petite flotte, créez un code PIN à 4 chiffres empêchant toute modification ou suppression non autorisée des paramètres et rapports."
+      },
+      {
+        "title": "Consultez et exportez vos rapports locaux",
+        "details": "Après chaque trajet, consultez vos rapports stockés localement dans l’app. Partagez un résumé par e-mail ou WhatsApp uniquement quand vous le souhaitez, puis supprimez chaque rapport après envoi si vous le désirez."
+      }
+    ],
+    "de": [
+      {
+        "title": "Installieren & Standortberechtigung (GPS) erteilen",
+        "details": "Laden Sie SpeedWarn - Speed Guardian bei Google Play herunter, öffnen Sie die App und gewähren Sie den Standortzugriff (Immer zulassen) sowie die bei der Einrichtung benötigten Berechtigungen für genaue Echtzeit-GPS-Messung."
+      },
+      {
+        "title": "Tempolimit & Warnpräferenzen festlegen",
+        "details": "Wählen Sie Ihre Einheit (km/h oder mph), stellen Sie Ihre Höchstgeschwindigkeit ein und passen Sie Sprach-Coach sowie Grenzwerte für starkes Bremsen und Beschleunigen an."
+      },
+      {
+        "title": "Automatische Fahrterkennung oder Zeitfenster einrichten",
+        "details": "Aktivieren Sie automatischen Fahrtstart/-stopp oder tägliche Überwachungszeiten. Außerhalb aktiver Zeiten oder beim Parken wechselt SpeedWarn in den Standby-Modus und schaltet GPS stromsparend ab."
+      },
+      {
+        "title": "Einstellungen mit 4-stelligem Supervisor-PIN sperren",
+        "details": "Für Fahranfänger oder Firmenfahrzeuge legen Sie eine 4-stellige PIN fest, damit Überwachungsparameter und Fahrtberichte nicht unbefugt geändert oder gelöscht werden können."
+      },
+      {
+        "title": "Lokale Fahrtberichte prüfen & exportieren",
+        "details": "Öffnen Sie nach jeder Fahrt Ihre lokal gespeicherten Sicherheitsberichte in der App. Alle Daten bleiben privat auf dem Smartphone – bei Bedarf senden Sie sie per E-Mail oder WhatsApp und löschen sie danach mit einem Tipp."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Instale e conceda permissão de localização (GPS)",
+        "details": "Baixe o SpeedWarn - Speed Guardian no Google Play, abra o app e conceda permissão de localização (Permitir o tempo todo) e demais permissões necessárias para medir a velocidade GPS em tempo real com precisão."
+      },
+      {
+        "title": "Defina seu limite de velocidade e alertas",
+        "details": "Escolha a unidade (km/h ou mph), defina a velocidade máxima e personalize o treinador de voz e os limites de freada brusca e aceleração repentina."
+      },
+      {
+        "title": "Configure a detecção automática ou horários agendados",
+        "details": "Ative o início/fim automático da viagem ou defina horários diários de monitoramento. Fora desses horários ou ao estacionar, o SpeedWarn entra em espera e desliga o GPS para economizar bateria."
+      },
+      {
+        "title": "Bloqueie os ajustes com um PIN de supervisor de 4 dígitos",
+        "details": "Ao configurar para um motorista jovem ou frota, defina um PIN de 4 dígitos para impedir alterações ou exclusões não autorizadas nos parâmetros e relatórios."
+      },
+      {
+        "title": "Revise e exporte relatórios locais de viagem",
+        "details": "Após qualquer trajeto, abra os relatórios armazenados localmente no app. Os dados ficam privados no aparelho — compartilhe por e-mail ou WhatsApp quando quiser e exclua cada relatório após o envio."
+      }
+    ],
+    "it": [
+      {
+        "title": "Installa e concedi l’autorizzazione posizione (GPS)",
+        "details": "Scarica SpeedWarn - Speed Guardian da Google Play, apri l’app e concedi l’accesso alla posizione (Consenti sempre) e le altre autorizzazioni richieste per misurare con precisione la velocità GPS in tempo reale."
+      },
+      {
+        "title": "Imposta soglia di velocità e preferenze di avviso",
+        "details": "Scegli l’unità (km/h o mph), imposta la velocità massima e personalizza il coach vocale e i limiti di frenata brusca e accelerazione improvvisa."
+      },
+      {
+        "title": "Configura rilevamento automatico o fasce orarie",
+        "details": "Attiva avvio/arresto automatico del viaggio o imposta fasce giornaliere. Fuori fascia o da parcheggiato, SpeedWarn entra in Standby spegnendo il GPS per preservare la batteria."
+      },
+      {
+        "title": "Blocca le impostazioni con un PIN supervisore a 4 cifre",
+        "details": "Per neopatentati o veicoli aziendali, imposta un PIN a 4 cifre così che parametri di monitoraggio e report di guida non possano essere modificati o eliminati."
+      },
+      {
+        "title": "Consulta ed esporta i report locali di sicurezza",
+        "details": "Dopo ogni viaggio, apri i report salvati in locale nell’app. Tutti i dati restano sul telefono: condividili via Email o WhatsApp quando vuoi ed elimina ogni report dopo l’invio."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Установите приложение и предоставьте доступ к GPS",
+        "details": "Скачайте SpeedWarn - Speed Guardian из Google Play, откройте приложение и выдайте разрешение на геолокацию (Разрешить всегда) и остальные необходимые права для точного измерения скорости в реальном времени."
+      },
+      {
+        "title": "Задайте лимит скорости и параметры оповещений",
+        "details": "Выберите единицы измерения (км/ч или миль/ч), установите порог скорости и настройте голосового помощника и пределы резкого торможения и ускорения."
+      },
+      {
+        "title": "Настройте автоопределение поездок или расписание",
+        "details": "Включите автоматический старт/стоп поездок или задайте ежедневные временные окна. Вне расписания и на парковке SpeedWarn переходит в режим сна и отключает GPS для экономии заряда."
+      },
+      {
+        "title": "Защитите настройки 4-значным PIN-кодом",
+        "details": "Если вы настраиваете SpeedWarn для молодого водителя или служебной машины, задайте 4-значный PIN-код, чтобы никто не мог изменить параметры или удалить отчёты."
+      },
+      {
+        "title": "Просматривайте и отправляйте локальные отчёты",
+        "details": "После поездки откройте сохранённые на телефоне отчёты о безопасности. При желании отправьте сводку по Email или WhatsApp — любой отчёт можно удалить сразу после отправки."
+      }
+    ],
+    "he": [
+      {
+        "title": "התקינו ואשרו הרשאת מיקום (GPS)",
+        "details": "הורידו את SpeedWarn - Speed Guardian מ-Google Play, פתחו את האפליקציה ואשרו גישה למיקום (אפשר תמיד) ושאר ההרשאות הנדרשות בהגדרה כדי למדוד מהירות GPS בזמן אמת בדיוק גבוה."
+      },
+      {
+        "title": "הגדירו תקרת מהירות והעדפות התראה",
+        "details": "בחרו יחידת מהירות (קמ״ש או מייל לשעה), קבעו סף מהירות מרבי והתאימו את המאמן הקולי ואת גבולות הבלימה החדה וההאצה הפתאומית."
+      },
+      {
+        "title": "הגדירו זיהוי נסיעה אוטומטי או חלונות זמן",
+        "details": "הפעילו זיהוי התחלה וסיום אוטומטי — או קבעו חלונות ניטור יומיים. מחוץ לשעות הפעילות או בחניה, SpeedWarn עובר למצב שינה ומכבה את ה-GPS לחיסכון בסוללה."
+      },
+      {
+        "title": "נעלו הגדרות עם קוד PIN בן 4 ספרות למפקח",
+        "details": "בהגדרה עבור נהג צעיר או רכב צי, הגדירו קוד PIN בן 4 ספרות כדי שלא ניתן יהיה לשנות את פרמטרי הניטור או למחוק דוחות ללא אישור."
+      },
+      {
+        "title": "עיינו וייצאו דוחות בטיחות מקומיים",
+        "details": "לאחר כל נסיעה פתחו את דוחות הבטיחות השמורים מקומית באפליקציה. כל הנתונים נשארים בפרטיות בטלפון — לשיתוף הקישו על מייל או וואטסאפ, וניתן למחוק כל דוח לאחר השליחה."
+      }
+    ],
+    "ko": [
+      {
+        "title": "설치 및 위치(GPS) 권한 허용",
+        "details": "Google Play에서 SpeedWarn - Speed Guardian을 설치하고 실행한 뒤, 실시간 GPS 속도를 정확히 측정할 수 있도록 위치 권한(항상 허용) 및 설정 중 요청되는 권한을 허용하세요."
+      },
+      {
+        "title": "최고 속도 및 경고 설정",
+        "details": "속도 단위(km/h 또는 mph)와 최대 속도 기준을 선택하고, 핸즈프리 음성 코치와 급제동·급가속 감지 기준을 원하는 대로 조정하세요."
+      },
+      {
+        "title": "자동 주행 감지 또는 예약 시간 설정",
+        "details": "자동 주행 시작/종료를 켜거나 일일 모니터링 시간을 설정하세요. 비활성 시간이나 주차 중에는 GPS를 끄고 저전력 대기 모드로 전환되어 배터리를 절약합니다."
+      },
+      {
+        "title": "4자리 관리자 PIN으로 설정 잠금",
+        "details": "초보 자녀 운전자나 소규모 차량용으로 설정하는 경우 4자리 PIN을 지정해 모니터링 설정과 주행 리포트의 무단 변경 및 삭제를 방지하세요."
+      },
+      {
+        "title": "로컬 주행 안전 리포트 확인 및 공유",
+        "details": "주행 후 앱 내 로컬 안전 리포트를 확인하세요. 모든 데이터는 휴대폰에만 저장되며, 필요할 때 이메일이나 WhatsApp으로 공유하고 전송 후 바로 삭제할 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "インストールと位置情報（GPS）権限の許可",
+        "details": "Google PlayからSpeedWarn - Speed Guardianをインストールして開き、リアルタイムのGPS速度を正確に計測するため位置情報（常に許可）と必要な権限を許可します。"
+      },
+      {
+        "title": "上限速度と警告設定を行う",
+        "details": "速度単位（km/hまたはmph）と上限速度を設定し、音声コーチおよび急ブレーキ・急加速の検知しきい値を好みに合わせて調整します。"
+      },
+      {
+        "title": "自動走行検知または監視時間帯を設定",
+        "details": "走行の自動開始・終了を有効にするか、毎日の監視時間帯を設定します。時間外や駐車時はGPSを自動でオフにしてバッテリーを節約します。"
+      },
+      {
+        "title": "4桁の管理者PINで設定をロック",
+        "details": "若年ドライバーや業務車両向けに使う場合は4桁のPINを設定し、監視パラメータや走行レポートの無断変更・削除を防ぎます。"
+      },
+      {
+        "title": "ローカル走行安全レポートの確認・共有",
+        "details": "走行後、端末内に保存された安全レポートをアプリで確認できます。必要なときだけメールやWhatsAppで共有でき、送信後に削除することも可能です。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "安装并授予位置（GPS）权限",
+        "details": "从 Google Play 下载并打开 SpeedWarn - Speed Guardian，授予位置权限（始终允许）及引导流程所需的各项权限，以便准确实时测量 GPS 车速。"
+      },
+      {
+        "title": "设置限速上限与提醒偏好",
+        "details": "选择速度单位（km/h 或 mph），设定最高速度阈值，并自定义免提语音教练及急刹车、急加速检测灵敏度。"
+      },
+      {
+        "title": "配置自动行程检测或定时监控时段",
+        "details": "启用自动行程起止识别，或设置每日监控时段。在非活跃时段或停车时，SpeedWarn 会自动关闭 GPS 进入休眠以节省电量。"
+      },
+      {
+        "title": "使用 4 位管理员 PIN 锁定设置",
+        "details": "如果用于青少年或小型车队车辆，可设置 4 位 PIN 密码，防止监控参数与驾驶报告被擅自修改或删除。"
+      },
+      {
+        "title": "查看并导出本地行程安全报告",
+        "details": "每次行程结束后，可在应用内查看本地保存的安全报告。数据全程留在手机本地，需要分享时点击邮件或 WhatsApp 发送，发送后可一键删除。"
       }
     ]
   }
