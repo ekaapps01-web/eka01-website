@@ -1,0 +1,33 @@
+{
+  "slug": "voicelist",
+  "name": "VoiceList — Smart Voice Checklists",
+  "icon": "",
+  "tagline": {
+    "en": "Speak to build shopping, travel, and check lists from your saved master list.",
+    "es": "Dicta listas de compras, viajes o tareas reutilizando tu lista maestra guardada.",
+    "fr": "Dictez vos listes de courses, voyage ou contrôle depuis votre liste principale.",
+    "de": "Erstellen Sie Einkaufs-, Reise- und Checklisten per Sprache aus Ihrer Stammliste.",
+    "pt": "Fale para montar listas de compras, viagem e tarefas a partir da sua lista mestre.",
+    "it": "Crea a voce liste della spesa, di viaggio e checklist dalla tua lista principale.",
+    "ru": "Создавайте списки покупок и поездок голосом из сохранённой базы товаров.",
+    "he": "בנו רשימות קניות, נסיעות ובדיקה בקולכם מתוך רשימת האב השמורה בטלפון.",
+    "ko": "저장된 마스터 목록에서 음성으로 쇼핑·여행·체크리스트를 빠르게 만들어 보세요.",
+    "ja": "保存済みのマスターリストから音声で買い物・旅行チェックリストを作成。",
+    "zh": "用语音从本地主清单快速生成购物、旅行与日常检查清单。"
+  },
+  "description": {
+    "en": "A voice-first multilingual checklist organizer with sublists. Say the list type (buying, checking, or traveling) and speak your items: matching items are pulled automatically from your saved on-device master list while new items are created instantly—then simply tap to check items off.",
+    "es": "Un organizador multilingüe de listas y sublistas controlado por voz. Di el tipo de lista (compras, verificación o viaje) y dicta los artículos: los existentes se copian de tu base maestra local y los nuevos se crean al instante; luego solo toca para tacharlos.",
+    "fr": "Un gestionnaire multilingue de listes et sous-listes par la voix. Annoncez le type de liste (courses, contrôle ou voyage) et dictez vos articles : ceux déjà enregistrés sont repris de votre liste principale locale et les nouveaux sont créés aussitôt, puis cochez d’un simple geste.",
+    "de": "Ein sprachgesteuerter, mehrsprachiger Checklisten-Helfer mit Unterlisten. Nennen Sie den Listentyp (Einkauf, Prüfung, Reise) und sprechen Sie die Einträge ein: bekannte Artikel werden aus Ihrer lokalen Stammliste übernommen, neue sofort angelegt – und unterwegs per Tipp abgehakt.",
+    "pt": "Um organizador multilíngue de listas e sublistas por voz. Diga o tipo de lista (compras, conferência ou viagem) e fale os itens: os já cadastrados são puxados automaticamente da sua lista mestre local e os novos são criados na hora — depois basta tocar para marcar.",
+    "it": "Un gestore multilingue di liste e sottoliste controllato con la voce. Indica il tipo di lista (spesa, controllo o viaggio) e detta gli articoli: quelli già presenti vengono recuperati dall’elenco principale sul telefono e i nuovi creati subito, poi spunta tutto con un tocco.",
+    "ru": "Голосовой органайзер списков и подсписков на любом языке. Назовите тип списка (покупки, проверка, поездка) и продиктуйте пункты: знакомые позиции подтянутся из основной базы на телефоне, а новые создадутся автоматически — отмечайте выполненное одним касанием.",
+    "he": "מנהל רשימות ותתי-רשימות רב-לשוני בהפעלה קולית. אמרו איזו רשימה ליצור (קניות, בדיקה או נסיעה) ודברו את הפריטים: פריטים קיימים נשלפים אוטומטית מהרשימה הראשית השמורה בטלפון ופריטים חדשים נוצרים מיד — ובקניות פשוט מקישים כדי לסמן שבוצע.",
+    "ko": "하위 목록을 지원하는 다국어 음성 우선 체크리스트입니다. 쇼핑·점검·여행 목록을 말하고 항목을 불러주면 휴대폰에 저장된 마스터 목록에서 기존 항목을 자동으로 가져오고 새 항목은 즉시 추가합니다. 사용할 때는 탭 한 번으로 간편하게 체크하세요.",
+    "ja": "サブリスト対応の多言語音声チェックリスト。買い物・確認・旅行リストを声で作成して項目を読み上げると、端末内のマスターリストから既存項目を自動引用し、新規項目は即座に登録。使うときはタップで簡単にチェックできます。",
+    "zh": "支持多语言与子清单的语音清单助手。说出清单类型（购物、核对或旅行）并念出物品：本地主数据库中的已有物品会自动复用，新物品即时创建，使用时只需轻点即可逐项勾选。"
+  },
+  "order": 10,
+  "visible": true
+}
