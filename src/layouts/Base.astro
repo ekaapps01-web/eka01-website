@@ -24,6 +24,32 @@ const activeNav = Astro.props.activeNav || "home";
 const homeHref = lang === "en" ? "/" : `/${lang}/`;
 const privacyHref = "/privacy/";
 const year = new Date().getFullYear();
+
+const siteOrigin = "https://eka01.com";
+const pathname = Astro.url?.pathname || "/";
+const canonicalUrl = `${siteOrigin}${pathname}`;
+const isHome = activeNav === "home" || pageTitle === "Home";
+const fullTitle = isHome
+  ? `EKA01 — ${t.headline || "Android Applications"}`
+  : `${pageTitle} | EKA01`;
+const metaDescription = Astro.props.description || t.intro;
+const rawOgImage = Astro.props.ogImage || "/images/og-preview.jpg";
+const ogImageUrl = rawOgImage.startsWith("http")
+  ? rawOgImage
+  : `${siteOrigin}${rawOgImage}`;
+const structuredData = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: "EKA01",
+  url: siteOrigin,
+  description: metaDescription,
+  publisher: {
+    "@type": "Organization",
+    name: "EKA01",
+    url: siteOrigin,
+    logo: `${siteOrigin}/images/eka01-logo.svg`,
+  },
+};
 ---
 <!doctype html>
 <html lang={lang} dir={rtl ? "rtl" : "ltr"}>
@@ -31,10 +57,25 @@ const year = new Date().getFullYear();
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#071832" />
-  <meta name="description" content={t.intro} />
-  <meta property="og:title" content={`${pageTitle} | EKA01`} />
-  <meta property="og:description" content={t.intro} />
-  <title>{pageTitle} | EKA01</title>
+  <title>{fullTitle}</title>
+  <meta name="description" content={metaDescription} />
+  <link rel="canonical" href={canonicalUrl} />
+  <link rel="icon" type="image/svg+xml" href="/images/eka01-logo.svg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="EKA01" />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={metaDescription} />
+  <meta property="og:image" content={ogImageUrl} />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content={fullTitle} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={fullTitle} />
+  <meta name="twitter:description" content={metaDescription} />
+  <meta name="twitter:image" content={ogImageUrl} />
+  <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
