@@ -65,6 +65,20 @@ const year = new Date().getFullYear();
 
     <div class="eka-lang-wrap">
       <label class="sr-only" for="eka-lang-select">Language</label>
+      <svg
+        class="eka-lang-globe"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="2.4"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        aria-hidden="true"
+      >
+        <circle cx="12" cy="12" r="10"></circle>
+        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path>
+        <path d="M2 12h20"></path>
+      </svg>
       <select id="eka-lang-select" class="eka-lang-select" aria-label="Select language">
         {locales.map((code) => (
           <option value={code} selected={code === lang}>
