@@ -9,10 +9,30 @@
   "instructionalVideoUrl": "",
   "featured": true,
   "tagline": {
-    "en": "Offline eyes-free speed guard to stop unnoticed speeding & help avoid tickets."
+    "en": "Offline eyes-free speed guard to stop unnoticed speeding & help avoid tickets.",
+    "es": "Controlador de velocidad adaptativo sin conexión y sin mirar la pantalla para evitar excesos involuntarios y multas.",
+    "fr": "Gardien de vitesse adaptatif hors ligne et sans écran pour éviter les excès involontaires et les amendes.",
+    "de": "Offline-Tempoguard ohne Blick aufs Display, um unbemerktes Rasen zu stoppen und Bußgelder zu vermeiden.",
+    "pt": "Guardião de velocidade adaptativo offline e sem olhar para a tela para evitar excessos involuntários e multas.",
+    "it": "Guardiano di velocità adattivo offline e senza guardare lo schermo per evitare eccessi involontari e multe.",
+    "ru": "Офлайн-контроль скорости без взгляда на экран — защищает от незаметного превышения и штрафов.",
+    "he": "שומר מהירות אדפטיבי אופליין ללא מבט במסך — למניעת חריגת מהירות לא מורגשת ודוחות.",
+    "ko": "화면을 보지 않고도 무의식적 과속과 범칙금을 막아주는 100% 오프라인 적응형 속도 가드.",
+    "ja": "画面を見ずに無意識の速度超過と違反切符を防ぐ、完全オフラインの適応型スピードガード。",
+    "zh": "无需看屏幕的 100% 离线自适应限速守护，防止无意超速并远离罚单。"
   },
   "description": {
-    "en": "SpeedPace is a 100% offline, eyes-free adaptive speed range guard built to help prevent drivers from unknowingly creeping above their intended speed and avoid getting speeding tickets—all without ever looking at your phone screen.\n\nUnlike traditional map-based speed cameras or noisy radar apps, SpeedPace creates a calm, adaptive speed envelope that automatically adjusts as you transition between city streets, arterial roads, and highways—delivering a gentle two-stage audio cue only when your speed drifts above your active comfort range or exceeds your personal maximum speed ceiling.\n\n100% Offline Privacy: SpeedPace does not request the Android INTERNET permission."
+    "en": "SpeedPace is a 100% offline, eyes-free adaptive speed range guard built to help prevent drivers from unknowingly creeping above their intended speed and avoid getting speeding tickets—all without ever looking at your phone screen.\n\nUnlike traditional map-based speed cameras or noisy radar apps, SpeedPace creates a calm, adaptive speed envelope that automatically adjusts as you transition between city streets, arterial roads, and highways—delivering a gentle two-stage audio cue only when your speed drifts above your active comfort range or exceeds your personal maximum speed ceiling.\n\n100% Offline Privacy: SpeedPace does not request the Android INTERNET permission.",
+    "es": "SpeedPace es un protector de rango de velocidad adaptativo 100% sin conexión y sin mirar la pantalla, diseñado para evitar que aceleres sin darte cuenta y ayudarte a evitar multas de velocidad sin apartar la vista de la carretera.\n\nA diferencia de las apps de radares ruidosas basadas en mapas, SpeedPace crea un margen de velocidad tranquilo y adaptativo que se ajusta automáticamente al pasar de calles urbanas a avenidas y autopistas, emitiendo un aviso sonoro suave en dos etapas solo cuando superas tu rango cómodo o tu límite máximo personal.\n\nPrivacidad 100% sin conexión: SpeedPace ni siquiera solicita el permiso INTERNET de Android.",
+    "fr": "SpeedPace est un gardien de plage de vitesse adaptatif 100 % hors ligne et sans regard à l'écran, conçu pour éviter de dépasser involontairement votre vitesse souhaitée et limiter les risques d'amendes sans jamais quitter la route des yeux.\n\nContrairement aux applications radars bruyantes basées sur des cartes, SpeedPace crée une enveloppe de vitesse calme et adaptative qui s'ajuste automatiquement entre rues urbaines, grands axes et autoroutes, en diffusant un signal audio doux en deux étapes uniquement lorsque vous dépassez votre plage de confort ou votre plafond personnel.\n\nConfidentialité 100 % hors ligne : SpeedPace ne demande même pas l'autorisation INTERNET d'Android.",
+    "de": "SpeedPace ist ein 100 % offline arbeitender, blickfreier adaptiver Geschwindigkeitswächter, der verhindert, dass Sie unbemerkt zu schnell fahren und Bußgelder riskieren—ganz ohne Blick aufs Smartphone.\n\nAnders als laute kartenbasierte Radar-Apps erzeugt SpeedPace einen ruhigen, adaptiven Geschwindigkeitsbereich, der sich beim Wechsel zwischen Stadtstraßen, Hauptstraßen und Autobahnen automatisch anpasst—mit einem sanften zweistufigen Audiosignal nur dann, wenn Sie Ihren Komfortbereich oder Ihr persönliches Tempolimit überschreiten.\n\n100 % Offline-Privatsphäre: SpeedPace fordert nicht einmal die Android-INTERNET-Berechtigung an.",
+    "pt": "O SpeedPace é um protetor de faixa de velocidade adaptativo 100% offline e sem precisar olhar para a tela, criado para impedir que você acelere sem perceber e ajudar a evitar multas sem tirar os olhos da via.\n\nDiferente de aplicativos barulhentos de radar baseados em mapas, o SpeedPace cria uma faixa de velocidade calma e adaptativa que se ajusta automaticamente entre ruas urbanas, avenidas e rodovias—emitindo um aviso sonoro suave em duas etapas apenas quando você passa da sua faixa de conforto ou do seu limite máximo pessoal.\n\nPrivacidade 100% offline: o SpeedPace nem sequer solicita a permissão INTERNET do Android.",
+    "it": "SpeedPace è un guardiano di velocità adattivo 100% offline e senza distrazioni visive, pensato per impedirti di superare involontariamente la velocità desiderata ed evitare multe senza mai guardare il telefono.\n\nA differenza delle rumorose app autovelox basate su mappe, SpeedPace crea un intervallo di velocità calmo e adattivo che si regola automaticamente passando da strade urbane a strade principali e autostrade, emettendo un avviso audio delicato in due fasi solo quando superi la tua fascia di comfort o il limite massimo personale.\n\nPrivacy 100% offline: SpeedPace non richiede nemmeno il permesso INTERNET di Android.",
+    "ru": "SpeedPace — 100% офлайн адаптивный контроллер диапазона скорости без взгляда на экран, созданный чтобы вы незаметно не превышали выбранную скорость и избегали штрафов, не отводя глаз от дороги.\n\nВ отличие от шумных радар-приложений с картами, SpeedPace формирует спокойный адаптивный коридор скорости, который сам подстраивается при переходе между городскими улицами, магистралями и трассами — подавая мягкий двухэтапный звуковой сигнал только при выходе за комфортный диапазон или ваш личный предел скорости.\n\n100% офлайн-приватность: SpeedPace даже не запрашивает разрешение Android INTERNET.",
+    "he": "SpeedPace היא אפליקציית שומר מהירות אדפטיבי 100% אופליין וללא מבט במסך, שנועדה למנוע זליגה לא מורגשת מעל המהירות הרצויה ולסייע בהימנעות מדוחות מהירות — מבלי להסתכל על מסך הטלפון.\n\nבניגוד לאפליקציות מכ\"ם ומפות רועשות, SpeedPace יוצרת מעטפת מהירות רגועה ואדפטיבית שמתאימה את עצמה אוטומטית במעבר בין רחובות עירוניים, צירים ראשיים וכבישים מהירים — עם חיווי שמע עדין בשני שלבים רק כשחוצים את טווח הנוחות או את תקרת המהירות האישית.\n\nפרטיות 100% אופליין: SpeedPace כלל אינה מבקשת את הרשאת ה-INTERNET של אנדרואיד.",
+    "ko": "SpeedPace는 스마트폰 화면을 보지 않고도 의도한 속도를 무의식적으로 넘겨 과속 범칙금을 받는 일을 막아주는 100% 오프라인·아이즈프리 적응형 속도 가드입니다.\n\n시끄러운 지도 기반 단속 카메라 앱과 달리, 도심 도로·간선도로·고속도로를 오갈 때 자동으로 맞춰지는 차분한 적응형 속도 범위를 만들어 편안한 속도 구간이나 개인 최대 속도 한도를 넘을 때만 부드러운 2단계 오디오 알림을 제공합니다.\n\n100% 오프라인 개인정보 보호: SpeedPace는 Android INTERNET 권한조차 요청하지 않습니다.",
+    "ja": "SpeedPaceは、スマホ画面を見ることなく無意識の速度超過やスピード違反切符を防ぐ、100％オフライン・アイズフリーの適応型スピードレンジガードです。\n\n騒がしい地図ベースのオービスアプリとは異なり、市街地・幹線道路・高速道路の移動に合わせて自動で調整される穏やかな適応速度レンジを構築し、快適レンジや個人設定の上限を超えたときだけ優しい2段階オーディオ通知を行います。\n\n100％オフラインプライバシー：SpeedPaceはAndroidのINTERNET権限すら要求しません。",
+    "zh": "SpeedPace 是一款 100% 离线、无需看屏的自适应速度区间守护应用，旨在防止驾驶者在不知不觉中超过预期车速并避免超速罚单——全程无需低头看手机。\n\n与嘈杂的地图测速或雷达应用不同，SpeedPace 会随着您在城市道路、主干道和高速公路之间切换自动调整温和的自适应速度区间，仅当车速超出当前舒适区间或个人最高限速时发出柔和的两阶段语音提示。\n\n100% 离线隐私：SpeedPace 甚至不申请 Android INTERNET 网络权限。"
   },
   "problemsSolved": {
     "en": [
@@ -22,7 +42,7 @@
       },
       {
         "problem": "Noisy map or radar apps that blast harsh sirens, abruptly cut off music or podcasts, or keep warning you even after you ease off the accelerator.",
-        "solution": "Delivers calm two-stage eyes-free audio cues: a gentle Stage 1 soft double-chime after 5 seconds (configurable 2–7s), followed by a clear Stage 2 voice alert (\"Above speed range!\") with Audio Ducking, Deceleration Auto-Silence when you are already slowing down, and a configurable repeat cooldown (default 60s)."
+        "solution": "Delivers calm two-stage eyes-free audio cues: a gentle Stage 1 soft double-chime after 5 seconds (configurable 2–7s), followed by a clear Stage 2 voice alert ('Above speed range!') with Audio Ducking, Deceleration Auto-Silence when you are already slowing down, and a configurable repeat cooldown (default 60s)."
       },
       {
         "problem": "Forgetting to turn on a speed guard before your commute—or suffering overnight GPS battery drain when background apps stay active all night.",
@@ -32,6 +52,186 @@
         "problem": "Driving utilities that demand internet access, cloud accounts, or silently log and upload your GPS driving history.",
         "solution": "Works 100% offline without even requesting the Android INTERNET permission—real-time 1 Hz GPS speed is calculated strictly on your device with zero location data stored, logged, or transmitted, and full UI plus offline voice alerts in 11 built-in languages."
       }
+    ],
+    "es": [
+      {
+        "problem": "Superar sin darte cuenta la velocidad prevista entre calles urbanas, avenidas y autopistas, arriesgándote a multas o mirando constantemente el teléfono.",
+        "solution": "Crea un rango adaptativo a partir de tu umbral urbano (30, 40 o 50 km/h) más tu margen de confort, subiendo automáticamente en tramos de 10 km/h en autopista y bajando con suavidad en tráfico urbano."
+      },
+      {
+        "problem": "Apps de mapas o radares ruidosas que lanzan sirenas estridentes, cortan tu música o pódcast o siguen avisando cuando ya estás frenando.",
+        "solution": "Emite avisos suaves en dos fases sin mirar la pantalla: un doble tono suave tras 5 s (ajustable 2–7 s) y una alerta de voz clara ('¡Por encima del rango de velocidad!') con atenuación de audio, silencio automático al desacelerar y espera configurable (60 s por defecto)."
+      },
+      {
+        "problem": "Olvidar activar la app antes de salir o sufrir consumo nocturno de batería por GPS activo toda la noche.",
+        "solution": "El modo de espera híbrido inteligente limita la vigilancia a tu franja horaria activa (HH:mm, p. ej. 06:00–23:00) con 0% de gasto nocturno, despierta mediante Bluetooth del coche, movimiento en vehículo (con filtro Wi-Fi en casa), cargador o soporte, se duerme tras 5 min aparcado e incluye recordatorio diario opcional que se omite si ya conduces."
+      },
+      {
+        "problem": "Apps de conducción que exigen internet, cuentas en la nube o registran y suben en secreto tu historial GPS.",
+        "solution": "Funciona 100% sin conexión sin pedir el permiso INTERNET: la velocidad GPS a 1 Hz se calcula localmente sin guardar, registrar ni enviar ubicación, con interfaz completa y voz offline en 11 idiomas."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Dépasser sans s'en rendre compte sa vitesse cible entre ville, grands axes et autoroutes—au risque d'une amende ou de quitter la route des yeux.",
+        "solution": "Crée une plage adaptative à partir de votre seuil urbain (30, 40 ou 50 km/h) plus votre marge de confort, montant automatiquement par paliers de 10 km/h sur autoroute et redescendant en ville."
+      },
+      {
+        "problem": "Applications radars bruyantes qui déclenchent des sirènes agressives, coupent brutalement la musique ou continuent d'alerter même quand vous ralentissez.",
+        "solution": "Diffuse un guidage audio calme en deux étapes : double carillon doux après 5 s (réglable 2–7 s), puis alerte vocale claire ('Au-dessus de la plage de vitesse !') avec baisse douce du son média, silence automatique à la décélération et délai de répétition réglable (60 s par défaut)."
+      },
+      {
+        "problem": "Oublier d'activer la surveillance avant de partir ou subir une perte de batterie nocturne due au GPS.",
+        "solution": "La veille hybride intelligente limite la veille à votre plage horaire active (HH:mm, ex. 06:00–23:00) avec 0 % de drainage nocturne, réveille en mains libres via Bluetooth voiture, détection véhicule (avec garde Wi-Fi domicile), chargeur ou support, s'endort après 5 min stationné et propose une alarme quotidienne qui s'ignore si vous conduisez déjà."
+      },
+      {
+        "problem": "Outils de conduite exigeant internet, des comptes cloud ou enregistrant secrètement vos trajets GPS.",
+        "solution": "Fonctionne 100 % hors ligne sans même demander la permission INTERNET : vitesse GPS 1 Hz calculée uniquement sur l'appareil sans aucun stockage ni envoi, avec interface et alertes vocales hors ligne en 11 langues."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Unbemerkt über die gewünschte Geschwindigkeit in Stadt, Landstraße und Autobahn hinauszugleiten—mit Bußgeldrisiko oder ständigen Blicken aufs Display.",
+        "solution": "Erstellt einen ruhigen, adaptiven Geschwindigkeitsbereich ab Ihrem Stadt-Basiswert (30, 40 oder 50 km/h) plus Komfortspielraum, der bei konstantem Autobahntempo in 10-km/h-Schritten mitsteigt und im Stadtverkehr sanft zurückgeht."
+      },
+      {
+        "problem": "Laute Karten- oder Radar-Apps, die schrille Sirenen abspielen, Musik oder Podcasts abwürgen oder weiter warnen, obwohl Sie bereits verlangsamen.",
+        "solution": "Bietet ruhige zweistufige Audiohinweise ohne Displayblick: sanfter Doppelton nach 5 s (2–7 s wählbar), danach klare Sprachansage ('Geschwindigkeitsbereich überschritten!') mit Audio-Ducking, automatischer Stummschaltung beim Bremsen und anpassbarer Wiederholpause (Standard 60 s)."
+      },
+      {
+        "problem": "Den Tempoguard vor der Fahrt zu vergessen oder nachts hohen Akkuverbrauch durch dauerhaftes GPS zu erleben.",
+        "solution": "Smart Hybrid Standby begrenzt den Hintergrund-Standby strikt auf Ihre aktive Zeitspanne (HH:mm, z. B. 06:00–23:00) mit 0 % Nachtverbrauch, weckt per Auto-Bluetooth, Fahrzeugbewegung (mit Heim-WLAN-Schutz), Ladegerät oder Halterung, schläft nach 5 Min. Parken ein und bietet eine tägliche Erinnerung, die sich beim Fahren selbst überspringt."
+      },
+      {
+        "problem": "Fahr-Apps, die Internetzugang oder Cloud-Konten verlangen und Ihren GPS-Verlauf heimlich aufzeichnen.",
+        "solution": "Arbeitet 100 % offline ohne die Android-INTERNET-Berechtigung—1-Hz-GPS-Tempo wird rein lokal berechnet ohne Speicherung oder Übertragung, mit kompletter Oberfläche und Offline-Sprachausgabe in 11 Sprachen."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Ultrapassar sem perceber a velocidade desejada entre ruas urbanas, avenidas e rodovias—arriscando multas ou olhando toda hora para o celular.",
+        "solution": "Cria uma faixa adaptativa a partir do seu piso urbano (30, 40 ou 50 km/h) mais sua margem de conforto, subindo automaticamente em zonas de 10 km/h na estrada e descendo suavemente no trânsito urbano."
+      },
+      {
+        "problem": "Apps de mapas ou radares barulhentos que tocam sirenes irritantes, cortam músicas ou podcasts ou continuam alertando quando você já está desacelerando.",
+        "solution": "Fornece alertas calmos em duas etapas sem olhar para a tela: toque duplo suave após 5 s (configurável de 2 a 7 s) seguido de aviso de voz claro ('Acima da faixa de velocidade!') com redução suave do áudio, silêncio automático ao desacelerar e intervalo de repetição configurável (padrão 60 s)."
+      },
+      {
+        "problem": "Esquecer de ligar o protetor antes de dirigir ou sofrer consumo de bateria à noite com GPS ativo em segundo plano.",
+        "solution": "O Standby Híbrido Inteligente restringe o monitoramento ao seu horário ativo (HH:mm, ex. 06:00–23:00) com 0% de gasto noturno, desperta via Bluetooth do carro, movimento veicular (com proteção Wi-Fi de casa), carregador ou suporte, hiberna após 5 min estacionado e oferece alarme diário opcional que se pula se você já estiver dirigindo."
+      },
+      {
+        "problem": "Utilitários de direção que exigem internet, contas na nuvem ou registram e enviam seu histórico de GPS.",
+        "solution": "Funciona 100% offline sem nem pedir permissão INTERNET—velocidade GPS em 1 Hz calculada localmente sem salvar, registrar ou transmitir dados, com interface e avisos de voz offline em 11 idiomas."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Superare involontariamente la velocità prevista tra strade urbane, arterie principali e autostrade—rischiando multe o distogliendo lo sguardo dalla strada.",
+        "solution": "Crea un intervallo adattivo a partire dalla soglia urbana scelta (30, 40 o 50 km/h) più il tuo margine di comfort, salendo automaticamente a scatti di 10 km/h in autostrada e scendendo dolcemente nel traffico cittadino."
+      },
+      {
+        "problem": "App mappe o autovelox rumorose che sparano sirene fastidiose, interrompono musica o podcast o continuano ad avvisarti mentre stai già rallentando.",
+        "solution": "Offre segnali audio calmi in due fasi: doppio rintocco delicato dopo 5 s (2–7 s configurabili), seguito da un chiaro avviso vocale ('Sopra l'intervallo di velocità!') con attenuazione audio, silenzio automatico in decelerazione e intervallo ripetizione configurabile (60 s predefiniti)."
+      },
+      {
+        "problem": "Dimenticare di attivare l'app prima di partire o consumare batteria di notte con il GPS sempre attivo.",
+        "solution": "Lo Standby Ibrido Intelligente limita lo standby alla fascia oraria attiva (HH:mm, es. 06:00–23:00) con 0% consumo notturno, si risveglia via Bluetooth auto, movimento in veicolo (con blocco Wi-Fi domestico), caricatore o supporto, si spegne dopo 5 minuti fermo e include un promemoria giornaliero che si salta se stai già guidando."
+      },
+      {
+        "problem": "App di guida che richiedono internet, account cloud o registrano e inviano la tua cronologia GPS.",
+        "solution": "Funziona 100% offline senza richiedere il permesso INTERNET: la velocità GPS a 1 Hz è calcolata solo sul dispositivo senza salvare né inviare dati, con interfaccia e voce offline in 11 lingue."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Незаметно превышать выбранную скорость на городских улицах, магистралях и трассах — рискуя штрафом или постоянно отвлекаясь на экран.",
+        "solution": "Создаёт спокойный адаптивный коридор скорости от выбранного городского минимума (30, 40 или 50 км/ч) плюс комфортный запас, автоматически повышаясь шагами по 10 км/ч на трассе и плавно снижаясь в городе."
+      },
+      {
+        "problem": "Шумные карты и радары с резкими сиренами, которые грубо обрывают музыку или подкасты и продолжают кричать, когда вы уже сбрасываете газ.",
+        "solution": "Подаёт спокойные двухэтапные сигналы без взгляда на экран: мягкий двойной звонок через 5 с (настраивается 2–7 с), затем чёткое голосовое уведомление («Превышен диапазон скорости!») с приглушением музыки, автотишиной при замедлении и настраиваемой паузой повтора (по умолчанию 60 с)."
+      },
+      {
+        "problem": "Забывать включать контроль перед поездкой или терять заряд батареи за ночь из-за фонового GPS.",
+        "solution": "Умный гибридный режим ожидания работает строго в выбранные активные часы (ЧЧ:мм, например 06:00–23:00) с 0% расхода ночью, пробуждается по Bluetooth авто, движению в машине (с защитой домашнего Wi-Fi), зарядке или установке в держатель, засыпает через 5 минут парковки и предлагает ежедневный будильник-напоминание, который сам пропускается, если вы уже в пути."
+      },
+      {
+        "problem": "Автомобильные приложения, требующие интернет, облачные аккаунты или тайно записывающие и отправляющие ваши GPS-маршруты.",
+        "solution": "Работает 100% офлайн, даже не запрашивая разрешение INTERNET — GPS-скорость 1 Гц вычисляется только на устройстве без сохранения, логирования и передачи данных, с полным интерфейсом и офлайн-озвучкой на 11 языках."
+      }
+    ],
+    "he": [
+      {
+        "problem": "גלישה לא מורגשת מעל המהירות הרצויה בין רחובות עירוניים, צירים ראשיים וכבישים מהירים — עם סיכון לדוחות או מבטים חוזרים במסך.",
+        "solution": "יוצרת מעטפת מהירות אדפטיבית המתחילה מרף העיר שבחרתם (30, 40 או 50 קמ\"ש) בתוספת מרווח נוחות, עולה אוטומטית בקפיצות של 10 קמ\"ש בכביש מהיר ויורדת בחזרה בצורה חלקה בתנועה עירונית."
+      },
+      {
+        "problem": "אפליקציות מפות או מכ\"ם רועשות עם סירנות צורמות שקוטעות מוזיקה או פודקאסטים וממשיכות להתריע גם כשכבר מאטים.",
+        "solution": "מספקת חיווי שמע רגוע בשני שלבים ללא מבט במסך: צלצול כפול עדין לאחר 5 שניות (ניתן להגדרה 2–7 שנ'), ולאחריו התראה קולית ברורה ('מעל טווח המהירות!') עם הנמכת שמע עדינה, השתקת האטה אוטומטית ומרווח חזרה מותאם (ברירת מחדל 60 שנ')."
+      },
+      {
+        "problem": "לשכוח להפעיל שומר מהירות לפני הנסיעה — או לסבול מריקון סוללה בלילה בגלל GPS פתוח ברקע.",
+        "solution": "המתנה היברידית חכמה מגבילה את הפעילות בדיוק לשעות הפעילות שלכם (HH:mm, למשל 06:00–23:00) עם 0% צריכת GPS בלילה, מתעוררת אוטומטית דרך Bluetooth לרכב, תנועה ברכב (עם הגנת Wi-Fi ביתי), מטען או מתקן, נרדמת לאחר 5 דקות חניה וכוללת תזכורת נסיעה יומית שמדלגת אוטומטית אם אתם כבר נוהגים."
+      },
+      {
+        "problem": "אפליקציות נהיגה שדורשות אינטרנט, חשבונות ענן או שומרות ומעלות את היסטוריית ה-GPS שלכם.",
+        "solution": "פועלת 100% אופליין בלי לבקש כלל הרשאת INTERNET — מהירות GPS בקצב 1 Hz מחושבת אך ורק על המכשיר ללא שמירה, רישום או שידור מיקום, עם ממשק מלא והתראות קוליות אופליין ב-11 שפות."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "도심 도로, 간선도로, 고속도로를 오가며 무의식중에 속도가 올라 범칙금 위험이 생기거나 스마트폰 화면을 계속 내려다보게 됩니다.",
+        "solution": "선택한 도심 기준(30·40·50 km/h)과 여유 폭으로 시작하는 차분한 적응형 속도 범위를 만들어 고속도로 정속 주행 시 10 km/h 단위로 자동 상향되고 시내 주행 시 부드럽게 하향됩니다."
+      },
+      {
+        "problem": "날카로운 사이렌을 울리거나 음악·팟캐스트를 뚝 끊고, 이미 감속 중인데도 계속 경고하는 시끄러운 지도·단속 앱.",
+        "solution": "화면 없이도 차분한 2단계 오디오 알림을 제공합니다: 5초 후 부드러운 1단계 더블 차임(2~7초 설정 가능), 이어서 오디오 덕킹·감속 자동 무음·반복 쿨다운(기본 60초)이 적용된 명확한 2단계 음성 알림('속도 범위 초과!')."
+      },
+      {
+        "problem": "출근 전 앱 켜는 것을 깜빡하거나 백그라운드 GPS로 인해 밤새 배터리가 닳는 문제.",
+        "solution": "스마트 하이브리드 대기가 설정한 활성 시간대(HH:mm, 예: 06:00~23:00)에만 동작해 야간 GPS 소모 0%를 실현하며, 차량 블루투스, 차량 이동(집 Wi-Fi 보호 포함), 충전기 연결, 거치 동작으로 자동 깨어나고 주차 5분 후 자동 절전되며 이미 운전 중이면 건너뛰는 일일 주행 알림도 지원합니다."
+      },
+      {
+        "problem": "인터넷 연결이나 클라우드 계정을 요구하고 GPS 주행 기록을 몰래 수집·전송하는 운전 앱.",
+        "solution": "Android INTERNET 권한조차 요청하지 않는 100% 오프라인 동작으로, 1Hz 실시간 GPS 속도를 기기 내에서만 계산해 위치 데이터를 저장·기록·전송하지 않으며 11개 언어 UI와 오프라인 음성을 내장했습니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "市街地・幹線道路・高速道路を走るうちに無意識に速度が上がり、違反切符のリスクやスマホ画面への視線移動が増える。",
+        "solution": "設定した市街地ベース（30・40・50 km/h）＋余裕幅から始まる穏やかな適応レンジを作成し、高速巡航では10 km/h刻みで自動上昇、市街地では滑らかに下降します。"
+      },
+      {
+        "problem": "甲高いサイレンを鳴らし音楽やポッドキャストを途切れさせ、減速中でも鳴り続ける騒がしいマップ・レーダーアプリ。",
+        "solution": "画面を見ずに使える2段階の穏やかな音声通知：5秒後（2〜7秒で調整可）の優しい2連チャイムに続き、オーディオダッキング・減速時自動サイレンス・再通知間隔（既定60秒）付きの明瞭な音声通知（「速度レンジ超過！」）を届けます。"
+      },
+      {
+        "problem": "出発前に起動し忘れたり、夜間バックグラウンドGPSでバッテリーを消耗してしまう。",
+        "solution": "スマートハイブリッド待機がアクティブ時間帯（HH:mm、例：06:00〜23:00）のみ待機し夜間GPS消費0％。車載Bluetooth・車内移動（自宅Wi-Fiガード付き）・充電接続・ホルダー装着で自動起動し、駐車5分で自動スリープ、運転中は自動スキップする毎日のリマインダーも搭載。"
+      },
+      {
+        "problem": "インターネット接続やクラウドアカウントを要求し、GPS走行履歴を密かに記録・送信する運転アプリ。",
+        "solution": "AndroidのINTERNET権限すら要求しない100％オフライン動作。1Hz GPS速度を端末内のみで計算し位置データの保存・記録・送信は一切ゼロ、11言語のUIとオフライン音声を内蔵しています。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "在城市街道、主干道和高速公路间行驶时不知不觉越开越快，面临超速罚单风险或不得不频繁低头看手机。",
+        "solution": "以您选定的城市起步值（30、40 或 50 km/h）加舒适余量建立温和的自适应速度区间，高速稳定巡航时按 10 km/h 区间自动上调，回到市区车流时平滑下调。"
+      },
+      {
+        "problem": "嘈杂的地图或雷达应用发出刺耳警报、粗暴打断音乐或播客，甚至在您已经松油门减速后仍响个不停。",
+        "solution": "提供温和的两阶段免看屏音频提示：超速 5 秒（可设 2–7 秒）后发出轻柔双音提示，随后播报清晰语音（「超出速度区间！」），支持音频自动闪避、减速自动静音以及可调重复冷却时间（默认 60 秒）。"
+      },
+      {
+        "problem": "通勤前忘记打开限速守护，或者后台 GPS 整晚运行导致夜间耗电严重。",
+        "solution": "智能混合待机将后台待机严格限定在您的活跃时段（精确到 HH:mm，如 06:00–23:00），实现夜间 0% GPS 耗电；支持车载蓝牙白名单、车载移动检测（带家用 Wi-Fi 防误触）、连接充电或上车放置自动唤醒，停车 5 分钟自动休眠，并提供正在驾驶时自动跳过的每日出行提醒。"
+      },
+      {
+        "problem": "要求联网、登录云端账号或偷偷记录并上传 GPS 行车轨迹的驾驶工具。",
+        "solution": "100% 离线运行且不申请 Android INTERNET 权限——仅在设备本地实时计算 1 Hz GPS 车速，零位置数据存储、记录或传输，并内置 11 种语言的完整界面与离线语音提示。"
+      }
     ]
   },
   "features": {
@@ -39,9 +239,89 @@
       "Adaptive Speed Range Guard (No Maps or Internet Required)—starts at your chosen City Floor (30, 40, or 50 km/h) + Comfort Margin and smoothly steps up or down in 10 km/h zones as road speeds change",
       "Calm Two-Stage Eyes-Free Audio Cues—Stage 1 soft double-chime (configurable 2–7s) followed by Stage 2 clear voice alerts with Deceleration Auto-Silence, Audio Ducking, and configurable repeat cooldown (default 60s)",
       "Smart Hybrid Standby & Auto-Wake Triggers—HH:mm Active Time Range (0% overnight GPS drain), Car Bluetooth whitelist, In-Vehicle motion with driveway Wi-Fi guard, Charger Connected, Walk-to-Mount, Manual Start/Stop & Quick Settings Tile, plus 5-minute automatic parked sleep",
-      "Daily Drive Reminder Alarm—customizable Sun–Sat weekday schedule with up to 5 daily reminder times (default 08:30) and a lock-screen pop-up (\"Open SpeedPace\" / \"Stop Alarm\") that auto-skips if you are already driving",
+      "Daily Drive Reminder Alarm—customizable Sun–Sat weekday schedule with up to 5 daily reminder times (default 08:30) and a lock-screen pop-up ('Open SpeedPace' / 'Stop Alarm') that auto-skips if you are already driving",
       "11 Built-In Languages (Full UI & Offline Voice Alerts): English, Français, Deutsch, עברית (Hebrew RTL), Italiano, Português, 日本語, 한국어, Русский, Español, and 中文",
       "100% Offline Privacy—does not request the Android INTERNET permission; calculates real-time 1 Hz on-device GPS speed with the screen off or alongside navigation apps with zero location data stored, logged, or transmitted"
+    ],
+    "es": [
+      "Protector de rango de velocidad adaptativo (sin mapas ni internet): parte de tu umbral urbano (30, 40 o 50 km/h) + margen de confort y ajusta suavemente en tramos de 10 km/h",
+      "Avisos de audio tranquilos en dos fases sin mirar la pantalla: doble tono suave (2–7 s) seguido de alerta de voz clara con silencio al desacelerar, atenuación de audio y pausa configurable (60 s por defecto)",
+      "Espera híbrida inteligente y autoactivación: franja horaria HH:mm (0% gasto nocturno), lista blanca Bluetooth del coche, movimiento en vehículo con filtro Wi-Fi, cargador, soporte, inicio manual/icono rápido y reposo tras 5 min aparcado",
+      "Alarma diaria de recordatorio de conducción: programación personalizada de domingo a sábado con hasta 5 horarios diarios (08:30 por defecto) y ventana emergente en pantalla bloqueada que se omite si ya conduces",
+      "11 idiomas integrados (interfaz completa y voz offline): English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español y 中文",
+      "Privacidad 100% sin conexión: no solicita el permiso INTERNET; calcula velocidad GPS a 1 Hz con la pantalla apagada o junto a apps de navegación sin guardar ni enviar datos de ubicación"
+    ],
+    "fr": [
+      "Gardien de plage de vitesse adaptatif (sans cartes ni internet) : démarre à votre seuil urbain (30, 40 ou 50 km/h) + marge de confort et s'adapte par paliers de 10 km/h",
+      "Signaux audio calmes en deux étapes sans écran : double carillon doux (2–7 s) puis alerte vocale claire avec silence à la décélération, atténuation audio et délai réglable (60 s par défaut)",
+      "Veille hybride intelligente et réveil automatique : plage horaire HH:mm (0 % drainage nocturne), liste blanche Bluetooth voiture, détection véhicule avec garde Wi-Fi, chargeur, support, tuile rapide et veille auto après 5 min",
+      "Alarme quotidienne de rappel de conduite : planning personnalisable dim.–sam. jusqu'à 5 horaires (08:30 par défaut) avec fenêtre sur écran verrouillé s'ignorant si vous conduisez déjà",
+      "11 langues intégrées (interface complète et voix hors ligne) : English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español et 中文",
+      "Confidentialité 100 % hors ligne : ne demande pas l'autorisation INTERNET ; calcule la vitesse GPS 1 Hz écran éteint ou avec vos GPS sans jamais stocker ni transmettre votre position"
+    ],
+    "de": [
+      "Adaptiver Geschwindigkeitswächter (ohne Karten oder Internet)—startet bei Ihrem Stadt-Basiswert (30, 40 oder 50 km/h) + Komfortspielraum und passt sich in 10-km/h-Zonen an",
+      "Ruhige zweistufige Audiohinweise ohne Displayblick—sanfter Doppelton (2–7 s) gefolgt von klarer Sprachwarnung mit Brems-Auto-Stumm, Audio-Ducking und wählbarer Pause (Standard 60 s)",
+      "Smart Hybrid Standby & Auto-Wake—HH:mm Aktivzeitraum (0 % Nachtverbrauch), Auto-Bluetooth-Whitelist, Fahrzeugbewegung mit Heim-WLAN-Schutz, Ladegerät, Halterung, Schnellkachel & 5-Min.-Park-Standby",
+      "Täglicher Fahr-Erinnerungsalarm—anpassbarer So–Sa-Wochenplan mit bis zu 5 Uhrzeiten täglich (Standard 08:30) und Sperrbildschirm-Popup, das beim Fahren automatisch überspringt",
+      "11 integrierte Sprachen (komplette UI & Offline-Sprachansagen): English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español und 中文",
+      "100 % Offline-Privatsphäre—fordert keine Android-INTERNET-Berechtigung an; berechnet 1-Hz-GPS-Tempo auch bei ausgeschaltetem Bildschirm oder neben Navigations-Apps ohne Speicherung oder Übertragung"
+    ],
+    "pt": [
+      "Guardião de faixa de velocidade adaptativo (sem mapas nem internet)—parte do seu piso urbano (30, 40 ou 50 km/h) + margem de conforto e ajusta em zonas de 10 km/h",
+      "Avisos de áudio calmos em duas etapas sem olhar para a tela—toque duplo suave (2–7 s) seguido de alerta de voz claro com silêncio na desaceleração, atenuação de áudio e pausa configurável (padrão 60 s)",
+      "Standby híbrido inteligente e despertar automático—faixa horária HH:mm (0% gasto noturno), lista Bluetooth do carro, movimento veicular com filtro Wi-Fi, carregador, suporte, bloco rápido e repouso após 5 min parado",
+      "Alarme diário de lembrete de direção—agenda personalizável dom.–sáb. com até 5 horários diários (padrão 08:30) e pop-up na tela bloqueada que se pula se você já estiver dirigindo",
+      "11 idiomas integrados (interface completa e voz offline): English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español e 中文",
+      "Privacidade 100% offline—não solicita permissão INTERNET; calcula velocidade GPS em 1 Hz com tela apagada ou junto a apps de navegação sem salvar nem enviar localização"
+    ],
+    "it": [
+      "Guardiano di velocità adattivo (senza mappe né internet)—parte dalla soglia urbana (30, 40 o 50 km/h) + margine di comfort e si regola in zone da 10 km/h",
+      "Avvisi audio calmi in due fasi senza guardare lo schermo—doppio rintocco morbido (2–7 s) seguito da avviso vocale chiaro con silenzio in decelerazione, attenuazione audio e pausa configurabile (60 s)",
+      "Standby ibrido intelligente e risveglio automatico—fascia oraria HH:mm (0% consumo notturno), whitelist Bluetooth auto, movimento in veicolo con filtro Wi-Fi, caricatore, supporto, riquadro rapido e spegnimento dopo 5 min fermo",
+      "Promemoria giornaliero di guida—programma personalizzabile dom–sab con fino a 5 orari al giorno (08:30 predefinito) e pop-up su schermata di blocco che si salta se stai già guidando",
+      "11 lingue integrate (interfaccia completa e voce offline): English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español e 中文",
+      "Privacy 100% offline—non richiede il permesso INTERNET; calcola velocità GPS 1 Hz a schermo spento o insieme ai navigatori senza mai archiviare o trasmettere dati"
+    ],
+    "ru": [
+      "Адаптивный контроль диапазона скорости (без карт и интернета) — стартует от городского минимума (30, 40 или 50 км/ч) + комфортный запас и плавно меняется шагами по 10 км/ч",
+      "Спокойные двухэтапные сигналы без взгляда на экран — мягкий двойной звонок (2–7 с) и чёткое голосовое оповещение с автотишиной при замедлении, приглушением медиа и настраиваемой паузой (по умолчанию 60 с)",
+      "Умный гибридный standby и автопробуждение — активные часы ЧЧ:мм (0% расхода ночью), белый список Bluetooth авто, движение в авто с защитой домашнего Wi-Fi, зарядка, держатель, плитка быстрых настроек и сон через 5 мин парковки",
+      "Ежедневный будильник-напоминание — расписание Вс–Сб до 5 напоминаний в день (08:30 по умолчанию) со всплывающим окном на экране блокировки, которое пропускается, если вы уже за рулём",
+      "11 встроенных языков (полный интерфейс и офлайн-озвучка): English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español и 中文",
+      "100% офлайн-приватность — не запрашивает разрешение INTERNET; вычисляет GPS-скорость 1 Гц при выключенном экране или поверх навигаторов без хранения и передачи данных"
+    ],
+    "he": [
+      "שומר טווח מהירות אדפטיבי (ללא מפות או אינטרנט) — מתחיל מרף העיר (30, 40 או 50 קמ\"ש) + מרווח נוחות ועולה או יורד בצורה חלקה באזורים של 10 קמ\"ש",
+      "חיוויי שמע רגועים בשני שלבים ללא מבט במסך — צלצול כפול עדין (2–7 שנ') ואחריו התראה קולית ברורה עם השתקת האטה, הנמכת שמע ומרווח חזרה מותאם (60 שנ')",
+      "המתנה היברידית חכמה והתעוררות אוטומטית — טווח שעות HH:mm (0% צריכת GPS בלילה), רשימת Bluetooth לרכב, תנועה ברכב עם הגנת Wi-Fi ביתי, מטען, מתקן, אריח הגדרות מהירות ושינה אוטומטית לאחר 5 דקות חניה",
+      "התראת תזכורת נסיעה יומית — לוח זמנים א'–ש' עד 5 תזכורות ביום (08:30 ברירת מחדל) עם חלון קופץ במסך הנעילה שמדלג אוטומטית אם אתם כבר נוהגים",
+      "11 שפות מובנות (ממשק מלא והתראות קוליות אופליין): English, Français, Deutsch, עברית (RTL), Italiano, Português, 日本語, 한국어, Русский, Español ו-中文",
+      "פרטיות 100% אופליין — אינה מבקשת הרשאת INTERNET; מחשבת מהירות GPS בקצב 1 Hz עם מסך כבוי או לצד אפליקציות ניווט ללא שמירה, תיעוד או שידור מיקום"
+    ],
+    "ko": [
+      "적응형 속도 범위 가드(지도·인터넷 불필요)—도심 기준(30·40·50 km/h) + 여유 폭에서 시작해 도로 속도에 맞춰 10 km/h 단위로 자동 조절",
+      "차분한 2단계 아이즈프리 오디오 알림—1단계 부드러운 더블 차임(2~7초 설정) 후 감속 자동 무음·오디오 덕킹·반복 쿨다운(기본 60초)이 포함된 2단계 음성 알림",
+      "스마트 하이브리드 대기 & 자동 기상—HH:mm 활성 시간(야간 GPS 소모 0%), 차량 블루투스, 집 Wi-Fi 보호 차량 이동 감지, 충전기, 거치, 빠른 설정 타일 및 주차 5분 후 자동 절전",
+      "일일 주행 알림 알람—일~토 맞춤 요일별 최대 5개 알림(기본 08:30)과 이미 주행 중이면 자동 건너뛰는 잠금화면 팝업",
+      "11개 내장 언어(전체 UI 및 오프라인 음성): English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español, 中文",
+      "100% 오프라인 개인정보 보호—Android INTERNET 권한 미요청; 화면이 꺼졌거나 내비게이션과 함께 쓸 때도 1Hz GPS 속도를 기기 내에서만 계산하며 위치 데이터를 저장·전송하지 않음"
+    ],
+    "ja": [
+      "適応型スピードレンジガード（地図・ネット不要）—市街地ベース（30・40・50 km/h）＋余裕幅から開始し、道路速度に応じて10 km/h刻みで滑らかに調整",
+      "穏やかな2段階アイズフリー音声通知—第1段階の優しい2連チャイム（2〜7秒設定）に続き、減速時自動サイレンス・オーディオダッキング・再通知間隔（既定60秒）付き音声アラート",
+      "スマートハイブリッド待機＆自動起動—HH:mmアクティブ時間帯（夜間GPS消費0％）、車載Bluetooth、自宅Wi-Fiガード付き車内移動検知、充電、ホルダー、クイック設定タイル、駐車5分後自動スリープ",
+      "毎日の運転リマインダーアラーム—日〜土カスタム設定・1日最大5回（既定08:30）、運転中は自動スキップするロック画面ポップアップ付き",
+      "11言語内蔵（フルUI＆オフライン音声）：English, Français, Deutsch, עברית, Italiano, Português, 日本語, 한국어, Русский, Español, 中文",
+      "100％オフラインプライバシー—AndroidのINTERNET権限を要求せず、画面オフ時やナビ併用時でも1Hz GPS速度を端末内のみで計算し位置データの保存・送信は一切なし"
+    ],
+    "zh": [
+      "自适应速度区间守护（无需地图与网络）——从您设定的城市起步值（30、40 或 50 km/h）+ 舒适余量开始，随路况按 10 km/h 区间平滑升降",
+      "温和的两阶段免看屏音频提示——第 1 阶段轻柔双音（可设 2–7 秒），第 2 阶段清晰语音提示，支持减速自动静音、音频闪避与可调重复冷却（默认 60 秒）",
+      "智能混合待机与自动唤醒——HH:mm 活跃时段（夜间 0% GPS 耗电）、车载蓝牙白名单、带家用 Wi-Fi 防误触的车载移动检测、充电唤醒、上车放置、快捷磁贴与停车 5 分钟自动休眠",
+      "每日出行提醒闹钟——可自定义周日至周六日程、每日最多 5 个提醒时间（默认 08:30），带锁屏弹窗且正在驾驶时自动跳过",
+      "内置 11 种语言（完整界面与离线语音提示）：English、Français、Deutsch、עברית、Italiano、Português、日本語、한국어、Русский、Español 与 中文",
+      "100% 离线隐私——不申请 Android INTERNET 权限；熄屏或搭配导航使用时均在本地实时计算 1 Hz GPS 车速，零位置数据存储、记录或传输"
     ]
   },
   "instructions": {
@@ -65,6 +345,226 @@
       {
         "title": "Drive Eyes-Free with Automatic Parked Sleep",
         "details": "Keep your eyes on the road—SpeedPace starts hands-free when you drive, plays a gentle chime or clear voice cue only when your speed drifts above your comfort range or hard ceiling, and automatically ends the trip and turns off GPS after 5 minutes stationary."
+      }
+    ],
+    "es": [
+      {
+        "title": "Instala y concede permisos locales de ubicación",
+        "details": "Instala SpeedPace: Adaptive Speed Guard, abre la app y concede Ubicación precisa y Ubicación en segundo plano para calcular la velocidad GPS a 1 Hz con la pantalla apagada o junto al navegador. SpeedPace nunca pide permiso INTERNET."
+      },
+      {
+        "title": "Define tu umbral urbano, margen de confort y límite máximo",
+        "details": "Elige tu umbral urbano inicial (30, 40 o 50 km/h), tu margen de confort y tu límite máximo personal. SpeedPace adapta automáticamente tu rango en tramos de 10 km/h entre ciudad, avenidas y autopistas."
+      },
+      {
+        "title": "Personaliza los avisos en dos fases y el idioma de voz offline",
+        "details": "Elige tu idioma entre 11 disponibles para toda la interfaz y la voz offline, ajusta la espera del doble tono (2–7 s, 5 s por defecto) y la repetición de voz (60 s por defecto), y disfruta del silencio al desacelerar y la atenuación de audio."
+      },
+      {
+        "title": "Configura horas activas, autoactivación y recordatorios diarios",
+        "details": "Define tu franja horaria activa (HH:mm, p. ej. 06:00–23:00) para 0% gasto nocturno, elige los disparadores automáticos (Bluetooth del coche, movimiento en vehículo con filtro Wi-Fi, cargador, soporte o acceso rápido) y hasta 5 recordatorios diarios."
+      },
+      {
+        "title": "Conduce sin mirar la pantalla con reposo automático al aparcar",
+        "details": "Mantén la vista en la carretera: SpeedPace arranca solo al conducir, avisa con un tono suave o voz clara solo al exceder tu rango o límite, y finaliza el trayecto apagando el GPS tras 5 minutos detenido."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Installez et accordez les autorisations de localisation",
+        "details": "Installez SpeedPace: Adaptive Speed Guard, ouvrez l'app et accordez Position précise et Position en arrière-plan pour calculer la vitesse GPS 1 Hz écran éteint ou en parallèle d'un GPS. SpeedPace ne demande jamais l'autorisation INTERNET."
+      },
+      {
+        "title": "Définissez votre seuil urbain, marge de confort et plafond maximal",
+        "details": "Choisissez votre seuil urbain de départ (30, 40 ou 50 km/h), votre marge de confort et votre plafond personnel. SpeedPace adapte automatiquement votre plage par paliers de 10 km/h entre ville, axes et autoroutes."
+      },
+      {
+        "title": "Personnalisez les alertes en deux étapes et la langue vocale hors ligne",
+        "details": "Sélectionnez l'une des 11 langues intégrées pour l'interface et la voix hors ligne, réglez le délai du carillon (2–7 s, 5 s par défaut) et la répétition vocale (60 s), avec silence à la décélération et baisse douce du volume média."
+      },
+      {
+        "title": "Configurez horaires actifs, réveil auto et rappels quotidiens",
+        "details": "Réglez votre plage active (HH:mm, ex. 06:00–23:00) pour 0 % de consommation nocturne, sélectionnez vos déclencheurs (Bluetooth voiture, détection véhicule avec garde Wi-Fi, chargeur, support ou tuile rapide) et jusqu'à 5 rappels quotidiens."
+      },
+      {
+        "title": "Conduisez sans quitter la route des yeux avec veille auto à l'arrêt",
+        "details": "SpeedPace démarre automatiquement lorsque vous roulez, émet un carillon ou une alerte vocale uniquement en cas de dépassement et coupe le GPS après 5 minutes à l'arrêt."
+      }
+    ],
+    "de": [
+      {
+        "title": "Installieren & lokale Standortberechtigungen erteilen",
+        "details": "Installieren Sie SpeedPace: Adaptive Speed Guard, öffnen Sie die App und gewähren Sie Genauen Standort sowie Hintergrundstandort, damit 1-Hz-GPS-Tempo auch bei ausgeschaltetem Display oder neben Navi-Apps funktioniert. SpeedPace fordert niemals INTERNET-Zugriff an."
+      },
+      {
+        "title": "Stadt-Basiswert, Komfortspielraum & Höchstgeschwindigkeit festlegen",
+        "details": "Wählen Sie Ihren Stadt-Basiswert (30, 40 oder 50 km/h), Ihren Komfortspielraum und Ihr persönliches Maximum. SpeedPace passt Ihren aktiven Bereich automatisch in 10-km/h-Schritten zwischen Stadt, Landstraße und Autobahn an."
+      },
+      {
+        "title": "Zweistufige Audiohinweise & Offline-Sprache anpassen",
+        "details": "Wählen Sie aus 11 Sprachen für UI und Offline-Sprachansagen, stellen Sie die Verzögerung des Doppeltons (2–7 s, Standard 5 s) und die Sprachpause (Standard 60 s) ein und nutzen Sie Brems-Auto-Stumm sowie Audio-Ducking."
+      },
+      {
+        "title": "Aktivzeiten, Auto-Wake-Auslöser & Erinnerungen einrichten",
+        "details": "Legen Sie Ihren Aktivzeitraum (HH:mm, z. B. 06:00–23:00) für 0 % Nachtverbrauch fest, wählen Sie Auto-Wake-Auslöser (Auto-Bluetooth, Fahrzeugbewegung mit Heim-WLAN-Schutz, Ladegerät, Halterung oder Schnellkachel) und optional bis zu 5 tägliche Erinnerungen."
+      },
+      {
+        "title": "Blickfrei fahren mit automatischem Park-Standby",
+        "details": "Behalten Sie die Straße im Blick: SpeedPace startet automatisch beim Losfahren, warnt sanft per Ton oder Stimme nur bei Überschreitung und schaltet das GPS nach 5 Minuten Stillstand automatisch ab."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Instale e conceda as permissões de localização no dispositivo",
+        "details": "Instale o SpeedPace: Adaptive Speed Guard, abra o app e conceda Localização precisa e Localização em segundo plano para calcular velocidade GPS de 1 Hz com tela desligada ou junto a navegadores. O SpeedPace nunca pede permissão INTERNET."
+      },
+      {
+        "title": "Defina piso urbano, margem de conforto e limite máximo",
+        "details": "Escolha o piso urbano inicial (30, 40 ou 50 km/h), sua margem de conforto e seu limite máximo pessoal. O SpeedPace adapta automaticamente sua faixa em zonas de 10 km/h entre cidade, avenidas e rodovias."
+      },
+      {
+        "title": "Personalize os alertas em duas etapas e o idioma de voz offline",
+        "details": "Escolha entre 11 idiomas integrados para toda a interface e voz offline, ajuste o atraso do toque duplo (2–7 s, padrão 5 s) e o intervalo da voz (padrão 60 s), contando com silêncio na desaceleração e atenuação de áudio."
+      },
+      {
+        "title": "Configure horários ativos, gatilhos automáticos e lembretes",
+        "details": "Defina sua faixa ativa (HH:mm, ex. 06:00–23:00) para 0% gasto noturno, escolha seus gatilhos (Bluetooth do carro, movimento veicular com proteção Wi-Fi, carregador, suporte ou bloco rápido) e configure até 5 lembretes diários."
+      },
+      {
+        "title": "Dirija sem olhar para a tela com repouso automático ao estacionar",
+        "details": "Mantenha os olhos na via: o SpeedPace inicia sozinho ao dirigir, toca um aviso suave ou voz clara apenas quando você ultrapassa sua faixa ou teto e desliga o GPS automaticamente após 5 minutos parado."
+      }
+    ],
+    "it": [
+      {
+        "title": "Installa e concedi i permessi di posizione sul dispositivo",
+        "details": "Installa SpeedPace: Adaptive Speed Guard, apri l'app e concedi Posizione precisa e Posizione in background per calcolare la velocità GPS a 1 Hz anche a schermo spento o insieme ai navigatori. SpeedPace non richiede mai il permesso INTERNET."
+      },
+      {
+        "title": "Imposta soglia urbana, margine di comfort e limite massimo",
+        "details": "Scegli la soglia urbana iniziale (30, 40 o 50 km/h), il margine di comfort e il limite massimo personale. SpeedPace adatta automaticamente l'intervallo in zone da 10 km/h tra città, strade principali e autostrade."
+      },
+      {
+        "title": "Personalizza i segnali in due fasi e la lingua vocale offline",
+        "details": "Seleziona la tua lingua tra 11 disponibili per UI e voce offline, regola il ritardo del doppio rintocco (2–7 s, predefinito 5 s) e l'intervallo vocale (60 s), affidandoti al silenzio in decelerazione e all'attenuazione audio."
+      },
+      {
+        "title": "Configura orari attivi, risveglio automatico e promemoria",
+        "details": "Imposta la fascia oraria attiva (HH:mm, es. 06:00–23:00) per 0% consumo notturno, scegli i trigger di risveglio (Bluetooth auto, movimento con filtro Wi-Fi domestico, caricatore, supporto o riquadro rapido) e fino a 5 promemoria giornalieri."
+      },
+      {
+        "title": "Guida senza distrazioni con spegnimento automatico in sosta",
+        "details": "Tieni gli occhi sulla strada: SpeedPace si avvia da solo alla partenza, emette un segnale delicato o vocale solo se superi l'intervallo o il tetto massimo e spegne il GPS dopo 5 minuti fermo."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Установите приложение и выдайте локальные разрешения геолокации",
+        "details": "Установите SpeedPace: Adaptive Speed Guard, откройте приложение и предоставьте доступ к точной и фоновой геолокации для расчёта GPS-скорости 1 Гц при выключенном экране или поверх навигаторов. SpeedPace никогда не запрашивает разрешение INTERNET."
+      },
+      {
+        "title": "Задайте городской минимум, комфортный запас и верхний предел",
+        "details": "Выберите стартовый городской минимум (30, 40 или 50 км/ч), комфортный запас и личный предел скорости. SpeedPace автоматически адаптирует диапазон шагами по 10 км/ч при переходе между городом, магистралями и трассами."
+      },
+      {
+        "title": "Настройте двухэтапные сигналы и язык офлайн-озвучки",
+        "details": "Выберите язык из 11 встроенных для интерфейса и офлайн-голоса, настройте задержку двойного звонка (2–7 с, по умолчанию 5 с) и паузу повтора голоса (60 с), используя автотишину при замедлении и приглушение музыки."
+      },
+      {
+        "title": "Настройте активные часы, автопробуждение и напоминания",
+        "details": "Укажите активные часы (ЧЧ:мм, например 06:00–23:00) для 0% расхода ночью, выберите триггеры пробуждения (Bluetooth авто, движение с защитой домашнего Wi-Fi, зарядка, держатель или плитка) и до 5 ежедневных напоминаний."
+      },
+      {
+        "title": "Водите не глядя на экран с автосном на парковке",
+        "details": "Не отводите глаз от дороги: SpeedPace включается сам в начале движения, подаёт мягкий сигнал или голос только при превышении диапазона или предела и автоматически отключает GPS через 5 минут остановки."
+      }
+    ],
+    "he": [
+      {
+        "title": "התקינו ואשרו הרשאות מיקום מקומיות",
+        "details": "התקינו את SpeedPace: Adaptive Speed Guard, פתחו את האפליקציה ואשרו מיקום מדויק ומיקום ברקע כדי לחשב מהירות GPS בזמן אמת (1 Hz) גם כשהמסך כבוי או לצד אפליקציות ניווט. SpeedPace לעולם אינה מבקשת הרשאת INTERNET."
+      },
+      {
+        "title": "הגדירו רף עירוני, מרווח נוחות ותקרת מהירות מרבית",
+        "details": "בחרו את רף העיר ההתחלתי (30, 40 או 50 קמ\"ש), מרווח הנוחות ותקרת המהירות האישית. SpeedPace מתאימה אוטומטית את הטווח באזורים של 10 קמ\"ש במעבר בין עיר, צירים ראשיים וכבישים מהירים."
+      },
+      {
+        "title": "התאימו חיוויי שמע בשני שלבים ושפת קול אופליין",
+        "details": "בחרו את השפה המועדפת מתוך 11 שפות מובנות לממשק מלא ולקול אופליין, כוונו את השהיית הצלצול הכפול (2–7 שנ', ברירת מחדל 5 שנ') ואת מרווח החזרה הקולי (60 שנ'), ותהנו מהשתקת האטה והנמכת שמע."
+      },
+      {
+        "title": "הגדירו שעות פעילות, טריגרי התעוררות ותזכורות יומיות",
+        "details": "קבעו טווח שעות פעיל (HH:mm, למשל 06:00–23:00) ל-0% צריכת GPS בלילה, בחרו טריגרים (Bluetooth רכב, תנועה ברכב עם הגנת Wi-Fi ביתי, מטען, מתקן או אריח מהיר) ועד 5 תזכורות נסיעה יומיות."
+      },
+      {
+        "title": "נהגו ללא מבט במסך עם שינה אוטומטית בחניה",
+        "details": "שמרו על העיניים בכביש — SpeedPace מתחילה אוטומטית כשמתחילים לנסוע, משמיעה צלצול עדין או התראה קולית רק בחריגה מהטווח או התקרה, ומכבה את ה-GPS אוטומטית לאחר 5 דקות עצירה."
+      }
+    ],
+    "ko": [
+      {
+        "title": "설치 및 기기 내 위치 권한 허용",
+        "details": "SpeedPace: Adaptive Speed Guard를 설치하고 실행해 정확한 위치 및 백그라운드 위치 권한을 허용하세요. 화면이 꺼져 있거나 내비게이션 사용 중에도 1Hz 실시간 GPS 속도를 계산하며, INTERNET 권한은 절대 요청하지 않습니다."
+      },
+      {
+        "title": "도심 기준, 여유 폭 및 최대 속도 한도 설정",
+        "details": "시작 도심 기준(30·40·50 km/h), 여유 폭, 개인 최대 속도 한도를 선택하면 도심·간선도로·고속도로 전환에 맞춰 10 km/h 단위로 자동 적응합니다."
+      },
+      {
+        "title": "2단계 오디오 알림 및 오프라인 음성 언어 맞춤 설정",
+        "details": "11개 내장 언어 중 원하는 UI·오프라인 음성 언어를 선택하고 1단계 더블 차임 지연(2~7초, 기본 5초)과 2단계 음성 반복 간격(기본 60초)을 조정하세요. 감속 자동 무음과 오디오 덕킹이 차분한 알림을 유지합니다."
+      },
+      {
+        "title": "활성 시간, 자동 기상 트리거 및 일일 주행 알림 구성",
+        "details": "야간 GPS 소모 0%를 위한 활성 시간대(HH:mm, 예: 06:00~23:00)와 자동 기상 조건(차량 블루투스, 집 Wi-Fi 보호 차량 이동 감지, 충전기, 거치, 빠른 설정 타일)을 선택하고 필요시 최대 5개 일일 알림을 설정하세요."
+      },
+      {
+        "title": "자동 주차 절전으로 화면 없이 안전 운전",
+        "details": "도로에만 집중하세요. 운전 시 핸즈프리로 자동 시작해 허용 범위나 최대 한도를 넘길 때만 부드럽게 알려주며, 5분 정차 후 자동으로 주행을 종료하고 GPS를 끕니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "インストールと端末内位置情報の許可",
+        "details": "SpeedPace: Adaptive Speed Guardをインストールして開き、正確な位置情報とバックグラウンド位置情報を許可します。画面オフ時やナビ使用中でも1Hz GPS速度を計測でき、INTERNET権限は一切要求しません。"
+      },
+      {
+        "title": "市街地ベース・余裕幅・最高速度上限を設定",
+        "details": "開始時の市街地ベース（30・40・50 km/h）、余裕幅、個人上限速度を設定します。市街地・幹線道路・高速道路の切り替わりに合わせて10 km/h刻みで自動調整されます。"
+      },
+      {
+        "title": "2段階オーディオ通知とオフライン音声言語をカスタマイズ",
+        "details": "11言語からUIとオフライン音声言語を選び、第1段階チャイム遅延（2〜7秒・既定5秒）と第2段階音声の繰り返し間隔（既定60秒）を調整します。減速時自動サイレンスとオーディオダッキングで穏やかに通知します。"
+      },
+      {
+        "title": "アクティブ時間帯・自動起動トリガー・運転リマインダー設定",
+        "details": "夜間GPS消費0％のアクティブ時間帯（HH:mm、例：06:00〜23:00）や自動起動トリガー（車載Bluetooth、自宅Wi-Fiガード付き車内移動、充電、ホルダー、クイック設定タイル）、最大5件の日次アラームを設定できます。"
+      },
+      {
+        "title": "自動駐車スリープ付きでアイズフリー運転",
+        "details": "前方に集中したまま運転できます。走行開始で自動起動し、快適レンジや上限を超えたときだけ優しく知らせ、5分間停車すると自動でGPSをオフにします。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "安装并授予本地位置权限",
+        "details": "安装并打开 SpeedPace: Adaptive Speed Guard，授予精确位置和后台位置权限，以便在熄屏或导航前台运行时实时计算 1 Hz GPS 车速。SpeedPace 绝不申请 INTERNET 权限。"
+      },
+      {
+        "title": "设置城市起步值、舒适余量与最高限速",
+        "details": "选择起始城市起步值（30、40 或 50 km/h）、舒适余量及个人最高限速。随您在市区、主干道和高速间切换，SpeedPace 会按 10 km/h 区间自动调整当前范围。"
+      },
+      {
+        "title": "自定义两阶段音频提示与离线语音语言",
+        "details": "从 11 种内置语言中选择界面与离线语音语言，调节第 1 阶段双音延迟（2–7 秒，默认 5 秒）和第 2 阶段语音冷却间隔（默认 60 秒），搭配减速自动静音与音频闪避获得温和无打扰的体验。"
+      },
+      {
+        "title": "配置活跃时段、自动唤醒与每日提醒",
+        "details": "设定活跃时间范围（精确至 HH:mm，如 06:00–23:00）以实现夜间 0% GPS 耗电，选择自动唤醒方式（车载蓝牙白名单、带家用 Wi-Fi 防误触的车载移动检测、连接充电、上车放置或快捷磁贴），并可设置最多 5 个周日至周六每日提醒。"
+      },
+      {
+        "title": "免看屏驾驶与停车自动休眠",
+        "details": "专注前方路况——行车时自动免手启动，仅在超出舒适区间或最高限速时发出柔和提示音或清晰语音，并在静止停车 5 分钟后自动结束行程并关闭 GPS。"
       }
     ]
   }
