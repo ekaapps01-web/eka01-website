@@ -1,0 +1,571 @@
+{
+  "slug": "peace",
+  "name": "Peace — AI Mediation Assistant",
+  "status": "in-development",
+  "order": 1,
+  "icon": "/images/peace-icon.jpg",
+  "playStoreUrl": "",
+  "marketingVideoUrl": "",
+  "instructionalVideoUrl": "",
+  "featured": true,
+  "tagline": {
+    "en": "Peace is a private, hands-free AI voice mediation app for Android that helps couples and families resolve arguments calmly, feel heard, and find fair compromises—with nothing ever saved.",
+    "es": "Peace es una app privada de mediación por voz con IA sin manos para Android que ayuda a parejas y familias a resolver discusiones con calma, sentirse escuchadas y encontrar acuerdos justos, sin guardar nada.",
+    "fr": "Peace est une application Android privée de médiation vocale par IA mains libres qui aide les couples et les familles à résoudre les conflits calmement, se sentir écoutés et trouver des compromis équitables, sans rien enregistrer.",
+    "de": "Peace ist eine private, freihändige KI-Sprachmediations-App für Android, die Paaren und Familien hilft, Streitigkeiten ruhig zu lösen, sich gehört zu fühlen und faire Kompromisse zu finden – ohne jemals etwas zu speichern.",
+    "pt": "Peace é um app privado de mediação por voz com IA viva-voz para Android que ajuda casais e famílias a resolver discussões com calma, se sentirem ouvidos e encontrarem acordos justos — sem salvar nada.",
+    "it": "Peace è un’app Android privata di mediazione vocale IA a mani libere che aiuta coppie e famiglie a risolvere le discussioni con calma, sentirsi ascoltate e trovare compromessi equi — senza salvare nulla.",
+    "ru": "Peace — приватное голосовое Android-приложение для ИИ-медиации без помощи рук, которое помогает парам и семьям спокойно разрешать споры, слышать друг друга и находить честные компромиссы — ничего не сохраняя.",
+    "he": "Peace היא אפליקציית גישור קולי פרטית מבוססת בינה מלאכותית לאנדרואיד, ללא מגע יד, שעוזרת לזוגות ולמשפחות ליישב ויכוחים ברוגע, להרגיש שמקשיבים להם ולמצוא פשרות הוגנות — בלי לשמור דבר.",
+    "ko": "Peace는 부부와 가족이 갈등을 차분하게 풀고 서로의 마음을 이해하며 공정한 타협점을 찾도록 돕는 안드로이드용 비공개 핸즈프리 AI 음성 중재 앱으로, 어떤 내용도 저장하지 않습니다.",
+    "ja": "Peaceは、カップルや家族が言い争いを落ち着いて解決し、お互いの気持ちを理解して公平な妥協点を見つけられるAndroid向けの完全プライベート・ハンズフリーAI音声調停アプリです。履歴は一切保存されません。",
+    "zh": "Peace 是一款私密、免提的 Android AI 语音调解应用，帮助伴侣和家庭冷静化解争执、彼此倾听并找到公平的折中方案——绝不保存任何记录。"
+  },
+  "description": {
+    "en": "When emotions run high during a family disagreement or couples argument, it is hard to truly hear each other. Peace is a simple, hands-free AI mediation app for Android that helps two people slow down, feel heard, and find a fair compromise—using only your voice.\n\nJust place one phone between you, tap your spoken language, and talk naturally. You never have to type or press buttons while you are upset. Peace listens quietly like a calm, neutral voice in the room. When there is a natural pause—or when you ask for help—it gently steps in to reflect both sides, uncover what matters most to each person, suggest a short breathing pause if tension gets too high, and speak fair middle-ground options aloud.\n\nMost importantly, Peace is completely private. No account is required, and nothing is ever saved—no recordings, no transcripts, and no cloud history. Every conversation disappears automatically the moment you close the app or leave it for 30 minutes.",
+    "es": "Cuando las emociones se intensifican durante una discusión familiar o de pareja, resulta difícil escucharse de verdad. Peace es una aplicación sencilla y manos libres de mediación con IA para Android que ayuda a dos personas a bajar el ritmo, sentirse escuchadas y encontrar un acuerdo justo usando solo la voz.\n\nSolo coloca un teléfono entre los dos, elige tu idioma hablado y conversa con naturalidad. Nunca tendrás que escribir ni pulsar botones cuando estés molesto. Peace escucha en silencio como una voz tranquila y neutral en la habitación. Cuando hay una pausa natural —o cuando pides ayuda— interviene suavemente para reflejar ambos puntos de vista, descubrir qué es lo más importante para cada persona, sugerir una breve pausa para respirar si sube la tensión y proponer opciones equilibradas en voz alta.\n\nLo más importante: Peace es completamente privada. No requiere cuenta y nunca guarda nada: sin grabaciones, sin transcripciones y sin historial en la nube. Cada conversación desaparece automáticamente en cuanto cierras la app o la dejas inactiva durante 30 minutos.",
+    "fr": "Lorsque les émotions montent lors d’un désaccord familial ou d’une dispute de couple, il devient difficile de vraiment s’écouter. Peace est une application Android simple et mains libres de médiation par IA qui aide deux personnes à ralentir, se sentir écoutées et trouver un compromis équitable — uniquement par la voix.\n\nPosez simplement un téléphone entre vous, choisissez votre langue parlée et parlez naturellement. Vous n’avez jamais besoin de taper ou d’appuyer sur des boutons lorsque vous êtes contrarié. Peace écoute tranquillement comme une voix calme et neutre dans la pièce. Lors d’une pause naturelle — ou lorsque vous demandez de l’aide — elle intervient avec douceur pour reformuler les deux points de vue, mettre en lumière ce qui compte le plus pour chacun, proposer une courte pause respiratoire si la tension monte et énoncer à voix haute des solutions équilibrées.\n\nPlus important encore, Peace est totalement privée. Aucun compte n’est requis et rien n’est jamais sauvegardé : aucun enregistrement, aucune transcription et aucun historique dans le cloud. Chaque conversation disparaît automatiquement dès que vous fermez l’application ou après 30 minutes d’inactivité.",
+    "de": "Wenn bei einem Familienstreit oder einer Diskussion zwischen Partnern die Emotionen hochkochen, fällt es schwer, einander wirklich zuzuhören. Peace ist eine einfache, freihändige KI-Mediations-App für Android, die zwei Menschen hilft, durchzuatmen, sich gehört zu fühlen und einen fairen Kompromiss zu finden – ganz einfach per Stimme.\n\nLegen Sie einfach ein Smartphone zwischen sich, wählen Sie Ihre gesprochene Sprache und reden Sie ganz natürlich. Niemand muss tippen oder Tasten drücken, während man aufgewühlt ist. Peace hört still zu wie eine ruhige, neutrale Stimme im Raum. Bei einer natürlichen Pause – oder wenn Sie um Hilfe bitten – greift die App behutsam ein, fasst beide Sichtweisen zusammen, arbeitet heraus, was jedem am wichtigsten ist, schlägt bei hoher Anspannung eine kurze Atempause vor und nennt faire Mittelwege laut.\n\nAm wichtigsten ist: Peace ist vollkommen privat. Es wird kein Konto benötigt und nichts wird jemals gespeichert – keine Aufnahmen, keine Transkripte und kein Cloud-Verlauf. Jedes Gespräch verschwindet automatisch, sobald Sie die App schließen oder 30 Minuten lang nicht nutzen.",
+    "pt": "Quando as emoções ficam à flor da pele durante uma discussão familiar ou de casal, fica difícil realmente ouvir o outro. Peace é um aplicativo simples e viva-voz de mediação com IA para Android que ajuda duas pessoas a desacelerar, se sentirem ouvidas e encontrarem um acordo justo — usando apenas a voz.\n\nBasta colocar um celular entre vocês, tocar no idioma falado e conversar naturalmente. Você nunca precisa digitar nem apertar botões enquanto está chateado. O Peace ouve em silêncio como uma voz calma e neutra no ambiente. Quando há uma pausa natural — ou quando você pede ajuda — ele intervém suavemente para refletir os dois lados, revelar o que mais importa para cada pessoa, sugerir uma breve pausa para respirar se a tensão subir e falar em voz alta opções equilibradas de meio-termo.\n\nAcima de tudo, o Peace é totalmente privado. Não exige conta e nada é salvo jamais — sem gravações, sem transcrições e sem histórico na nuvem. Cada conversa desaparece automaticamente no instante em que você fecha o app ou o deixa inativo por 30 minutos.",
+    "it": "Quando le emozioni si accendono durante un disaccordo familiare o una discussione di coppia, è difficile ascoltarsi davvero. Peace è un’app Android semplice e a mani libere di mediazione con IA che aiuta due persone a rallentare, sentirsi ascoltate e trovare un compromesso equo — usando solo la voce.\n\nAppoggia semplicemente un telefono tra voi, seleziona la lingua parlata e parlate in modo naturale. Non dovrai mai scrivere o premere pulsanti mentre sei agitato. Peace ascolta in silenzio come una voce calma e neutrale nella stanza. Durante una pausa naturale — o quando chiedi aiuto — interviene delicatamente per rispecchiare entrambi i punti di vista, mettere in luce ciò che conta di più per ciascuno, suggerire una breve pausa di respiro se la tensione sale ed esporre ad alta voce opzioni equilibrate.\n\nSoprattutto, Peace è completamente privata. Non richiede account e non salva mai nulla: nessuna registrazione, nessuna trascrizione e nessuna cronologia nel cloud. Ogni conversazione scompare automaticamente nel momento in cui chiudi l’app o la lasci inattiva per 30 minuti.",
+    "ru": "Когда эмоции накаляются во время семейного разногласия или ссоры в паре, по-настоящему услышать друг друга очень трудно. Peace — простое голосовое приложение для ИИ-медиации на Android без помощи рук, которое помогает двум людям сбавить темп, почувствовать, что их слышат, и найти честный компромисс — используя только голос.\n\nПросто положите один телефон между собой, выберите разговорный язык и общайтесь естественно. Вам не нужно ничего печатать или нажимать кнопки в напряжённый момент. Peace тихо слушает, словно спокойный и нейтральный собеседник в комнате. В естественной паузе — или когда вы просите о помощи — приложение мягко подключается, отражает обе точки зрения, выявляет самое важное для каждого, предлагает короткую дыхательную паузу при росте напряжения и озвучивает справедливые компромиссные варианты.\n\nСамое главное — Peace полностью приватно. Аккаунт не нужен, и ничего никогда не сохраняется: ни записей, ни расшифровок, ни облачной истории. Каждый разговор исчезает автоматически сразу после закрытия приложения или через 30 минут бездействия.",
+    "he": "כשהרגשות מתלהטים במהלך ויכוח משפחתי או מחלוקת זוגית, קשה באמת להקשיב זה לזה. Peace היא אפליקציית גישור קולי פשוטה וללא מגע יד לאנדרואיד, מבוססת בינה מלאכותית, שעוזרת לשני אנשים להאט את הקצב, להרגיש שמבינים אותם ולמצוא פשרה הוגנת — באמצעות הקול בלבד.\n\nפשוט מניחים טלפון אחד ביניכם, בוחרים את שפת הדיבור ומדברים באופן טבעי. אין צורך להקליד או ללחוץ על כפתורים כשכועסים. Peace מקשיבה בשקט כמו קול רגוע וניטרלי בחדר. כשנוצרת הפסקה טבעית — או כשמבקשים עזרה — היא מצטרפת בעדינות כדי לשקף את שני הצדדים, לחשוף מה הכי חשוב לכל אחד, להציע הפסקת נשימה קצרה אם המתח עולה, ולהציע בקול אפשרויות הוגנות לדרך אמצע.\n\nוהכי חשוב: Peace פרטית לחלוטין. אין צורך בחשבון ושום דבר אינו נשמר לעולם — ללא הקלטות, ללא תמלולים וללא היסטוריה בענן. כל שיחה נעלמת אוטומטית ברגע שסוגרים את האפליקציה או עוזבים אותה ל-30 דקות.",
+    "ko": "가족 간의 의견 충돌이나 부부 싸움으로 감정이 격해지면 서로의 말을 진심으로 듣기 어렵습니다. Peace는 두 사람이 속도를 늦추고 서로의 입장을 이해하며 공정한 타협점을 찾도록 돕는 간편한 안드로이드용 핸즈프리 AI 음성 중재 앱입니다.\n\n두 사람 사이에 휴대폰 한 대만 올려두고 사용 언어를 선택한 뒤 자연스럽게 대화하세요. 화가 난 상태에서 글자를 입력하거나 버튼을 누를 필요가 없습니다. Peace는 방 안의 차분하고 중립적인 목소리처럼 조용히 경청하다가, 자연스러운 침묵이 흐르거나 도움을 요청하면 부드럽게 개입해 양측의 입장을 정리하고 각자에게 가장 중요한 가치를 짚어주며, 긴장이 높아지면 짧은 호흡 휴식을 권하고 공정한 절충안을 음성으로 제안합니다.\n\n무엇보다 Peace는 완벽한 프라이버시를 보장합니다. 계정이 필요 없으며 녹음, 대화 기록, 클라우드 저장 등 어떤 정보도 남기지 않습니다. 앱을 닫거나 30분간 사용하지 않으면 모든 대화 내용이 자동으로 사라집니다.",
+    "ja": "家族の意見の食い違いやパートナーとの言い争いで感情が高ぶると、お互いの本音をしっかり聞くことは難しくなります。Peaceは、声だけで二人が落ち着きを取り戻し、理解し合い、公平な妥協点を見つけられるシンプルなAndroid向けハンズフリーAI音声調停アプリです。\n\n二人の間にスマートフォンを1台置き、話す言語をタップして自然に会話するだけ。感情的なときに文字入力やボタン操作をする必要はありません。Peaceは部屋にいる穏やかで中立な進行役のように静かに耳を傾け、自然な間が生まれたときや助けを求めたときに優しく介入して双方の視点を整理し、それぞれにとって本当に大切な点を明確にしながら、緊張が高まれば短い深呼吸の休憩を提案し、公平な折衷案を音声で伝えます。\n\n何より重要なのは完全なプライバシーです。アカウント登録は不要で、録音・文字起こし・クラウド履歴は一切保存されません。アプリを閉じるか30分間操作しないだけで、会話は自動的に消去されます。",
+    "zh": "当家庭分歧或伴侣争执让情绪高涨时，双方很难真正听进彼此的心声。Peace 是一款简洁的免提 Android AI 语音调解应用，仅靠自然对话，帮助两个人放慢节奏、感到被倾听，并找到公平的折中方案。\n\n只需将一部手机放在两人中间，轻点你们使用的语言，然后自然交谈即可。情绪激动时完全不必打字或按按钮。Peace 就像房间里一位冷静、中立的倾听者静静聆听；当出现自然停顿或你们寻求帮助时，它会温和介入，复述双方观点，梳理各自最在意的核心诉求，在气氛过于紧张时建议短暂深呼吸，并大声说出公平平衡的折中建议。\n\n最重要的是，Peace 完全保护隐私。无需注册账号，绝不保存任何内容——没有录音、没有文字记录、也没有云端历史。只要关闭应用或离开 30 分钟，所有对话都会自动彻底消失。"
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Arguments escalate quickly when both people feel unheard, interrupted, or defensive during tense moments.",
+        "solution": "Listens quietly without interrupting and gently reflects both sides during natural pauses, uncovering what matters most to each person without judging or taking sides."
+      },
+      {
+        "problem": "Typing long messages or tapping screens in the middle of an emotional conversation feels awkward and distracting.",
+        "solution": "Works 100% hands-free with one phone placed between you—just select your spoken language and talk naturally while Peace speaks calm guidance aloud."
+      },
+      {
+        "problem": "Heated discussions stall when neither side can see a fair middle ground or tension gets too high to keep talking.",
+        "solution": "Recognizes heightened emotions to suggest a short cool-down breathing pause and offers balanced, practical compromise options that respect both people’s needs."
+      },
+      {
+        "problem": "People avoid using mediation or relationship tools out of fear that personal arguments will be recorded, logged, or stored in the cloud.",
+        "solution": "Requires zero accounts and saves nothing at all—no recordings, no transcripts, and no cloud history. Every session vanishes automatically on close or after 30 minutes."
+      }
+    ],
+    "es": [
+      {
+        "problem": "Las discusiones escalan rápido cuando ambas personas se sienten ignoradas, interrumpidas o a la defensiva.",
+        "solution": "Escucha en silencio sin interrumpir y refleja con calma ambos puntos de vista en las pausas naturales, sin juzgar ni tomar partido."
+      },
+      {
+        "problem": "Escribir mensajes o tocar la pantalla en medio de una conversación tensa resulta incómodo y distrae.",
+        "solution": "Funciona 100% manos libres con un solo teléfono entre los dos: elige tu idioma y habla con naturalidad mientras Peace responde en voz alta."
+      },
+      {
+        "problem": "Las charlas acaloradas se estancan cuando la tensión sube demasiado o nadie ve un punto medio justo.",
+        "solution": "Detecta la tensión elevada para sugerir una breve pausa de respiración y propone acuerdos prácticos que respetan las necesidades de ambos."
+      },
+      {
+        "problem": "Muchas personas evitan estas herramientas por temor a que sus discusiones privadas queden grabadas o guardadas en la nube.",
+        "solution": "No requiere cuenta y no guarda grabaciones, transcripciones ni historial en la nube; todo desaparece al cerrar la app o tras 30 minutos."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Les disputes s’enveniment vite lorsque chacun se sent incompris, interrompu ou sur la défensive.",
+        "solution": "Écoute calmement sans interrompre et reformule les deux points de vue lors des pauses naturelles, sans juger ni prendre parti."
+      },
+      {
+        "problem": "Taper du texte ou manipuler un écran pendant un échange émotionnel est maladroit et distrayant.",
+        "solution": "Fonctionne 100 % mains libres avec un seul téléphone posé entre vous : choisissez la langue et parlez naturellement pendant que Peace vous guide à voix haute."
+      },
+      {
+        "problem": "Les échanges tendus restent bloqués quand l’émotion déborde ou qu’aucun terrain d’entente n’apparaît.",
+        "solution": "Repère la montée de tension pour proposer une courte pause respiratoire et suggère des compromis concrets respectant les besoins de chacun."
+      },
+      {
+        "problem": "On hésite à utiliser un outil de médiation par crainte que des conflits privés soient enregistrés ou conservés dans le cloud.",
+        "solution": "Aucun compte requis et rien n’est enregistré : ni audio, ni transcription, ni historique cloud. Tout disparaît à la fermeture ou après 30 minutes."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Streitgespräche eskalieren schnell, wenn sich beide Seiten ungehört, unterbrochen oder in die Defensive gedrängt fühlen.",
+        "solution": "Hört ruhig zu, ohne zu unterbrechen, und spiegelt in natürlichen Pausen beide Sichtweisen neutral und wertfrei wider."
+      },
+      {
+        "problem": "In einer angespannten Situation zu tippen oder Knöpfe zu drücken, fühlt sich unnatürlich an und lenkt ab.",
+        "solution": "Funktioniert zu 100 % freihändig mit einem einzigen Smartphone zwischen Ihnen – Sprache wählen, natürlich sprechen und ruhige Impulse per Stimme hören."
+      },
+      {
+        "problem": "Hitzige Gespräche drehen sich im Kreis, wenn die Spannung zu hoch wird oder kein fairer Mittelweg sichtbar ist.",
+        "solution": "Erkennt starke Anspannung, schlägt eine kurze Atempause vor und nennt ausgewogene, praktische Kompromisse für beide Seiten."
+      },
+      {
+        "problem": "Viele meiden Mediations-Apps aus Sorge, dass private Streitigkeiten aufgezeichnet oder in der Cloud gespeichert werden.",
+        "solution": "Kein Konto, keine Aufnahmen, keine Transkripte und kein Cloud-Verlauf – jedes Gespräch verschwindet automatisch beim Schließen oder nach 30 Minuten."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "As discussões escalam rápido quando ambos se sentem sem voz, interrompidos ou na defensiva.",
+        "solution": "Ouve em silêncio sem interromper e reflete os dois lados nas pausas naturais, sem julgar nem tomar partido."
+      },
+      {
+        "problem": "Digitar ou tocar na tela no meio de uma conversa tensa é incômodo e tira o foco do diálogo.",
+        "solution": "Funciona 100% viva-voz com um celular entre vocês: basta escolher o idioma e falar naturalmente enquanto o Peace orienta em voz alta."
+      },
+      {
+        "problem": "Conversas acaloradas travam quando a tensão sobe demais ou ninguém enxerga um meio-termo justo.",
+        "solution": "Percebe a emoção elevada para sugerir uma breve pausa para respirar e apresenta acordos práticos que respeitam as necessidades de ambos."
+      },
+      {
+        "problem": "Muitas pessoas evitam apps de mediação por medo de que conversas íntimas sejam gravadas ou salvas na nuvem.",
+        "solution": "Sem conta, sem gravações, sem transcrições e sem histórico na nuvem — tudo desaparece ao fechar o app ou após 30 minutos."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Le discussioni degenerano in fretta quando entrambi si sentono inascoltati, interrotti o sulla difensiva.",
+        "solution": "Ascolta in silenzio senza interrompere e rispecchia con calma entrambi i lati nelle pause naturali, senza giudicare né schierarsi."
+      },
+      {
+        "problem": "Scrivere o premere tasti durante un momento emotivo risulta scomodo e distrae dal confronto.",
+        "solution": "Funziona al 100% a mani libere con un solo telefono tra voi: seleziona la lingua e parla naturalmente mentre Peace risponde ad alta voce."
+      },
+      {
+        "problem": "I confronti accesi si bloccano quando la tensione è troppo alta o non si intravede una soluzione equa.",
+        "solution": "Riconosce la tensione crescente proponendo una breve pausa di respiro e suggerisce compromessi pratici che rispettano i bisogni di entrambi."
+      },
+      {
+        "problem": "Si evita di usare strumenti di mediazione per timore che i litigi privati vengano registrati o salvati nel cloud.",
+        "solution": "Nessun account e nessun dato salvato: zero registrazioni, zero trascrizioni e zero cronologia cloud. Tutto scompare alla chiusura o dopo 30 minuti."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Споры быстро обостряются, когда оба участника чувствуют, что их перебивают и не слышат.",
+        "solution": "Спокойно слушает без перебиваний и в естественных паузах мягко отражает обе стороны — без оценок и предвзятости."
+      },
+      {
+        "problem": "Печатать текст или нажимать кнопки во время напряжённого разговора неудобно и отвлекает.",
+        "solution": "Работает полностью без рук на одном телефоне между вами — выберите язык и говорите естественно, пока Peace озвучивает подсказки."
+      },
+      {
+        "problem": "Эмоциональные разговоры заходят в тупик, когда напряжение зашкаливает и компромисс не виден.",
+        "solution": "Распознаёт рост напряжения, мягко предлагает короткую дыхательную паузу и озвучивает взвешенные компромиссные решения для обеих сторон."
+      },
+      {
+        "problem": "Люди опасаются доверять личные споры приложениям из-за страха записей и хранения данных в облаке.",
+        "solution": "Никаких аккаунтов, записей, расшифровок и облачной истории — сессия автоматически исчезает при закрытии или через 30 минут."
+      }
+    ],
+    "he": [
+      {
+        "problem": "ויכוחים מסלימים מהר כששני הצדדים מרגישים שקוטעים אותם ולא באמת מקשיבים להם.",
+        "solution": "מקשיבה בשקט בלי להפריע ומשקפת בעדינות את שני הצדדים בהפסקות טבעיות, בלי לשפוט ובלי לתפוס צד."
+      },
+      {
+        "problem": "הקלדה או לחיצה על כפתורים באמצע שיחה טעונה מרגישה מסורבלת ומסיחה את הדעת.",
+        "solution": "עובדת 100% ללא מגע יד עם טלפון אחד ביניכם — פשוט בוחרים שפה ומדברים בטבעיות בזמן ש-Peace מנחה בקול."
+      },
+      {
+        "problem": "שיחות סוערות נתקעות כשהמתח עולה מדי או כשאף צד לא רואה דרך אמצע הוגנת.",
+        "solution": "מזהה עליית מתח ומציעה הפסקת נשימה קצרה, ולאחר מכן מציעה פשרות מאוזנות ומעשיות שמכבדות את הצרכים של שניהם."
+      },
+      {
+        "problem": "אנשים נמנעים מכלי גישור מתוך חשש ששיחות אישיות יוקלטו או יישמרו בענן.",
+        "solution": "ללא חשבון ושום דבר לא נשמר לעולם — בלי הקלטות, בלי תמלולים ובלי היסטוריה בענן. הכול נעלם בסגירה או אחרי 30 דקות."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "긴장된 순간에 서로 말을 끊거나 방어적으로 반응하면 갈등이 빠르게 커집니다.",
+        "solution": "방해하지 않고 조용히 경청하다 자연스러운 틈에 양측 입장을 공정하게 정리해, 판단이나 편들기 없이 핵심 욕구를 짚어줍니다."
+      },
+      {
+        "problem": "감정이 격해진 대화 중에 글을 입력하거나 화면을 조작하는 것은 어색하고 집중을 흐트러뜨립니다.",
+        "solution": "휴대폰 한 대만 사이에 두면 100% 핸즈프리로 작동합니다. 언어만 선택하고 자연스럽게 말하면 Peace가 음성으로 차분히 안내합니다."
+      },
+      {
+        "problem": "감정이 지나치게 고조되거나 공정한 절충안이 보이지 않으면 대화가 막혀 버립니다.",
+        "solution": "고조된 감정을 감지해 짧은 호흡 휴식을 권하고, 두 사람의 필요를 모두 존중하는 현실적인 타협안을 제안합니다."
+      },
+      {
+        "problem": "개인적인 다툼이 녹음되거나 클라우드에 저장될까 봐 중재 앱 사용을 꺼리게 됩니다.",
+        "solution": "계정이 필요 없고 녹음·텍스트 기록·클라우드 저장이 전혀 없으며, 앱을 닫거나 30분이 지나면 모든 대화가 자동 삭제됩니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "緊張した場面で話を遮られたり理解されないと感じると、言い争いは一気にエスカレートします。",
+        "solution": "話を遮らず静かに傾聴し、自然な間で双方の気持ちを中立に整理して、批判や肩入れをせずに本音を引き出します。"
+      },
+      {
+        "problem": "感情的なやり取りの最中に文字を打ったり画面を操作したりするのは不自然で気が散ります。",
+        "solution": "間にスマートフォンを1台置くだけの100%ハンズフリー設計。言語を選んで自然に話すだけで、Peaceが穏やかに音声で導きます。"
+      },
+      {
+        "problem": "緊張が高まりすぎたり公平な折衷案が見えなくなったりすると、話し合いが行き詰まります。",
+        "solution": "感情の高ぶりを察知して短い深呼吸の休憩を促し、双方のニーズを尊重した実践的でバランスの取れた妥協案を提案します。"
+      },
+      {
+        "problem": "プライベートな口論が録音されたりクラウドに保存されたりする不安から、調停アプリを避けがちです。",
+        "solution": "アカウント不要で録音・文字起こし・クラウド履歴は一切保存なし。アプリを閉じるか30分経過すると自動的に消去されます。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "情绪紧张时彼此打断、感到不被理解，争执很容易迅速升级。",
+        "solution": "安静倾听而不打断，在自然停顿时温和复述双方想法，不评判、不偏袒，帮助看清各自最在意的需求。"
+      },
+      {
+        "problem": "在情绪激动的对话中打字或频繁点按屏幕既别扭又容易分心。",
+        "solution": "只需将一部手机放在两人之间即可全程免提使用，选好语言自然开口，Peace 会用平和的语音提供引导。"
+      },
+      {
+        "problem": "当气氛过热或双方看不到公平折中方案时，沟通往往陷入僵局。",
+        "solution": "敏锐识别高涨情绪并建议短暂深呼吸冷静一下，随后给出兼顾双方诉求的务实折中选项。"
+      },
+      {
+        "problem": "许多人担心私人争执会被录音、留档或上传云端而不敢使用调解工具。",
+        "solution": "无需账号且绝不保存任何内容——无录音、无文字记录、无云端历史，关闭应用或静置 30 分钟即自动清空。"
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Hands-Free Voice Mediation: Place one phone on the table and talk naturally—no typing or distracting buttons during tense moments.",
+      "Calm, Neutral Active Listening: Helps both sides feel heard and understood without judging or taking sides.",
+      "Fair Compromise Ideas: Offers balanced, practical middle-ground solutions that respect both people’s needs.",
+      "Built-In Cool-Down Pause: Recognizes heightened emotions and gently suggests taking a breath before moving forward.",
+      "100% Private — Nothing Saved: Zero accounts, zero saved transcripts, and zero cloud storage for your conversations.",
+      "Multilingual Support: App interface available in 11 languages (including Hebrew RTL) and live voice mediation in over 40 spoken languages."
+    ],
+    "es": [
+      "Mediación por voz manos libres: Coloca un teléfono sobre la mesa y habla con naturalidad, sin escribir ni pulsar botones en momentos tensos.",
+      "Escucha activa tranquila y neutral: Ayuda a ambas partes a sentirse escuchadas y comprendidas sin juzgar ni tomar partido.",
+      "Ideas de acuerdo justas: Ofrece soluciones prácticas y equilibradas que respetan las necesidades de ambos.",
+      "Pausa de calma integrada: Reconoce las emociones intensas y sugiere suavemente respirar antes de continuar.",
+      "100% privada — Nada se guarda: Sin cuentas, sin transcripciones guardadas y sin almacenamiento en la nube.",
+      "Soporte multilingüe: Interfaz disponible en 11 idiomas (incluido hebreo RTL) y mediación por voz en vivo en más de 40 idiomas."
+    ],
+    "fr": [
+      "Médiation vocale mains libres : Posez un téléphone sur la table et parlez naturellement — sans taper ni appuyer sur des boutons dans les moments tendus.",
+      "Écoute active calme et neutre : Aide chaque personne à se sentir entendue et comprise sans juger ni prendre parti.",
+      "Propositions de compromis équitables : Offre des solutions équilibrées et concrètes respectant les besoins de chacun.",
+      "Pause d’apaisement intégrée : Reconnaît les émotions fortes et propose doucement de souffler avant de poursuivre.",
+      "100 % privée — Rien n’est enregistré : Zéro compte, zéro transcription sauvegardée et zéro stockage dans le cloud.",
+      "Support multilingue : Interface disponible en 11 langues (dont l’hébreu RTL) et médiation vocale en direct dans plus de 40 langues parlées."
+    ],
+    "de": [
+      "Freihändige Sprachmediation: Legen Sie ein Smartphone auf den Tisch und sprechen Sie natürlich – kein Tippen und keine ablenkenden Tasten.",
+      "Ruhiges, neutrales aktives Zuhören: Hilft beiden Seiten, sich gehört und verstanden zu fühlen – ohne zu urteilen oder Partei zu ergreifen.",
+      "Faire Kompromissvorschläge: Bietet ausgewogene, praktische Mittelwege, die die Bedürfnisse beider respektieren.",
+      "Integrierte Beruhigungspause: Erkennt starke Emotionen und schlägt sanft vor, kurz durchzuatmen, bevor es weitergeht.",
+      "100 % privat – Nichts wird gespeichert: Keine Konten, keine gespeicherten Transkripte und kein Cloud-Speicher für Ihre Gespräche.",
+      "Mehrsprachige Unterstützung: App-Oberfläche in 11 Sprachen (inkl. Hebräisch RTL) und Live-Sprachmediation in über 40 gesprochenen Sprachen."
+    ],
+    "pt": [
+      "Mediação por voz viva-voz: Coloque um celular na mesa e converse naturalmente — sem digitar nem apertar botões em momentos tensos.",
+      "Escuta ativa calma e neutra: Ajuda ambos os lados a se sentirem ouvidos e compreendidos sem julgar nem tomar partido.",
+      "Ideias de acordo justas: Oferece soluções equilibradas e práticas que respeitam as necessidades de cada pessoa.",
+      "Pausa integrada para acalmar: Reconhece emoções intensas e sugere suavemente respirar fundo antes de seguir adiante.",
+      "100% privado — Nada salvo: Zero contas, zero transcrições salvas e zero armazenamento em nuvem para suas conversas.",
+      "Suporte multilíngue: Interface disponível em 11 idiomas (incluindo hebraico RTL) e mediação por voz ao vivo em mais de 40 idiomas falados."
+    ],
+    "it": [
+      "Mediazione vocale a mani libere: Appoggia un telefono sul tavolo e parla naturalmente — senza scrivere né premere tasti nei momenti tesi.",
+      "Ascolto attivo calmo e neutrale: Aiuta entrambe le parti a sentirsi ascoltate e comprese senza giudicare né prendere posizione.",
+      "Proposte di compromesso eque: Offre soluzioni pratiche ed equilibrate che rispettano i bisogni di entrambi.",
+      "Pausa di calma integrata: Riconosce le emozioni intense e suggerisce con delicatezza di fare un respiro prima di continuare.",
+      "100% privata — Nulla viene salvato: Zero account, zero trascrizioni salvate e zero archiviazione cloud per le tue conversazioni.",
+      "Supporto multilingue: Interfaccia disponibile in 11 lingue (incluso l’ebraico RTL) e mediazione vocale dal vivo in oltre 40 lingue parlate."
+    ],
+    "ru": [
+      "Голосовая медиация без рук: Положите один телефон на стол и говорите естественно — без набора текста и лишних кнопок в напряжённые моменты.",
+      "Спокойное нейтральное слушание: Помогает обеим сторонам почувствовать, что их слышат и понимают, без осуждения и предвзятости.",
+      "Справедливые варианты компромисса: Предлагает взвешенные практичные решения, учитывающие потребности обоих.",
+      "Встроенная пауза для успокоения: Распознаёт сильные эмоции и мягко предлагает перевести дыхание, прежде чем продолжить.",
+      "100% приватность — ничего не сохраняется: Без аккаунтов, без сохранённых расшифровок и без облачного хранения разговоров.",
+      "Многоязычная поддержка: Интерфейс на 11 языках (включая иврит RTL) и живая голосовая медиация более чем на 40 разговорных языках."
+    ],
+    "he": [
+      "גישור קולי ללא מגע יד: מניחים טלפון אחד על השולחן ומדברים בטבעיות — ללא הקלדה וללא כפתורים מסיחי דעת ברגעים מתוחים.",
+      "הקשבה פעילה רגועה וניטרלית: עוזרת לשני הצדדים להרגיש מובנים ושמקשיבים להם בלי לשפוט ובלי לתפוס צד.",
+      "רעיונות לפשרה הוגנת: מציעה פתרונות ביניים מאוזנים ומעשיים שמכבדים את הצרכים של שניהם.",
+      "הפסקת הרגעה מובנית: מזהה רגשות סוערים ומציעה בעדינות לקחת נשימה לפני שממשיכים.",
+      "פרטיות 100% — שום דבר לא נשמר: אפס חשבונות, אפס תמלולים שמורים ואפס אחסון בענן לשיחות שלכם.",
+      "תמיכה רב-לשונית: ממשק האפליקציה ב-11 שפות (כולל עברית RTL) וגישור קולי חי ביותר מ-40 שפות מדוברות."
+    ],
+    "ko": [
+      "핸즈프리 음성 중재: 테이블 위에 휴대폰 한 대만 올려두고 자연스럽게 대화하세요 — 긴장된 순간에 타이핑이나 버튼 조작이 필요 없습니다.",
+      "차분하고 중립적인 경청: 판단하거나 편들지 않고 양측 모두가 존중받고 이해받는다고 느끼게 돕습니다.",
+      "공정한 타협안 제시: 두 사람의 필요를 모두 존중하는 균형 잡히고 실용적인 절충안을 제안합니다.",
+      "내장 진정 휴식 안내: 감정이 고조되면 이를 알아채고 대화를 이어가기 전에 잠시 숨을 고르도록 부드럽게 권합니다.",
+      "100% 프라이버시 — 저장 없음: 계정 없음, 대화 기록 저장 없음, 클라우드 보관 없음.",
+      "다국어 지원: 11개 언어 앱 인터페이스(히브리어 RTL 포함) 및 40개 이상의 구어 실시간 음성 중재 지원."
+    ],
+    "ja": [
+      "ハンズフリー音声調停：テーブルにスマートフォンを1台置いて自然に話すだけ。緊張した場面での文字入力やボタン操作は不要です。",
+      "穏やかで中立な傾聴：批判したり肩入れしたりせず、双方が理解され受け止められたと感じられるようサポートします。",
+      "公平な妥協案の提案：お互いのニーズを尊重した、実践的でバランスの取れた解決策を提示します。",
+      "クールダウン休憩ガイド：感情の高ぶりを察知し、話を進める前にひと呼吸おくよう優しく促します。",
+      "完全プライベート・保存ゼロ：アカウント不要、文字起こし保存ゼロ、クラウド保存ゼロ。",
+      "多言語対応：11言語のアプリ画面（ヘブライ語RTL対応）と40以上の話し言葉によるライブ音声調停に対応。"
+    ],
+    "zh": [
+      "免提语音调解：只需把一部手机放在桌上自然交谈，紧张时刻无需打字或按按钮分心。",
+      "冷静中立的积极倾听：不评判、不偏袒，让双方都感到被真正听见与理解。",
+      "公平折中建议：提供平衡、务实的折中方案，尊重双方的核心需求。",
+      "内置冷静暂停提醒：识别到情绪高涨时，温和建议先深呼吸放松再继续沟通。",
+      "100% 私密——绝不保存：无需账号、零文字留存、零云端存储。",
+      "多语言支持：应用界面支持 11 种语言（含希伯来语 RTL），实时语音调解覆盖 40 多种口语。"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Place One Phone Between You",
+        "details": "Set a single Android phone comfortably on the table between both people so Peace can hear each voice clearly without anyone holding the screen."
+      },
+      {
+        "title": "Tap Your Spoken Language",
+        "details": "Choose your preferred interface language (11 languages supported, including Hebrew RTL) and select from over 40 spoken languages for live voice mediation."
+      },
+      {
+        "title": "Talk Naturally—Completely Hands-Free",
+        "details": "Speak openly without typing or pressing buttons. Peace listens quietly like a calm, neutral presence and avoids interrupting while you express yourself."
+      },
+      {
+        "title": "Pause or Ask for Calm Guidance",
+        "details": "During a natural pause—or whenever you ask Peace for help—it reflects both sides, highlights what matters most to each person, suggests a brief breathing pause if tension rises, and speaks fair compromise options aloud."
+      },
+      {
+        "title": "Close Anytime with Zero Trace Left Behind",
+        "details": "No account is ever needed, and nothing is recorded or saved. Your conversation disappears automatically as soon as you close the app or leave it for 30 minutes."
+      }
+    ],
+    "es": [
+      {
+        "title": "Coloca un teléfono entre los dos",
+        "details": "Pon un solo teléfono Android sobre la mesa entre ambos para que Peace escuche con claridad cada voz sin tener que sostener la pantalla."
+      },
+      {
+        "title": "Elige tu idioma hablado",
+        "details": "Selecciona tu idioma de interfaz preferido (11 idiomas, incluido hebreo RTL) y elige entre más de 40 idiomas hablados para la mediación por voz en vivo."
+      },
+      {
+        "title": "Habla con naturalidad y sin usar las manos",
+        "details": "Exprésate libremente sin escribir ni pulsar botones. Peace escucha en silencio como una presencia tranquila y neutral."
+      },
+      {
+        "title": "Haz una pausa o pide orientación",
+        "details": "En una pausa natural —o cuando pidas ayuda— Peace refleja ambos puntos de vista, sugiere respirar si sube la tensión y propone acuerdos justos en voz alta."
+      },
+      {
+        "title": "Cierra en cualquier momento sin dejar rastro",
+        "details": "Sin cuenta y sin nada guardado: toda la conversación desaparece automáticamente al cerrar la app o tras 30 minutos de inactividad."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Posez un téléphone entre vous",
+        "details": "Placez un seul téléphone Android sur la table entre vous deux afin que Peace entende clairement chaque voix sans manipuler l’écran."
+      },
+      {
+        "title": "Choisissez votre langue parlée",
+        "details": "Sélectionnez la langue de l’interface (11 langues, dont l’hébreu RTL) puis choisissez parmi plus de 40 langues parlées pour la médiation vocale en direct."
+      },
+      {
+        "title": "Parlez naturellement, les mains libres",
+        "details": "Exprimez-vous librement sans taper ni appuyer sur aucun bouton. Peace écoute calmement et sans interrompre."
+      },
+      {
+        "title": "Faites une pause ou demandez de l’aide",
+        "details": "Lors d’une pause naturelle ou sur demande, Peace reformule chaque point de vue, propose une courte respiration si besoin et énonce des compromis équilibrés à voix haute."
+      },
+      {
+        "title": "Fermez à tout moment sans laisser de trace",
+        "details": "Aucun compte requis et rien n’est enregistré : la conversation disparaît automatiquement dès la fermeture ou après 30 minutes."
+      }
+    ],
+    "de": [
+      {
+        "title": "Ein Smartphone zwischen sich legen",
+        "details": "Legen Sie ein Android-Gerät gut hörbar auf den Tisch zwischen beiden Personen, ohne dass jemand den Bildschirm halten muss."
+      },
+      {
+        "title": "Gesprochene Sprache antippen",
+        "details": "Wählen Sie Ihre bevorzugte App-Sprache (11 Sprachen inkl. Hebräisch RTL) und eine von über 40 gesprochenen Sprachen für die Live-Mediation."
+      },
+      {
+        "title": "Ganz natürlich und freihändig sprechen",
+        "details": "Reden Sie offen ohne Tippen oder Tasten. Peace hört ruhig und neutral zu, ohne Sie zu unterbrechen."
+      },
+      {
+        "title": "Pausieren oder um ruhige Hilfe bitten",
+        "details": "Bei einer natürlichen Pause oder auf Wunsch fasst Peace beide Seiten zusammen, regt bei hoher Spannung eine Atempause an und nennt faire Kompromisse laut."
+      },
+      {
+        "title": "Jederzeit spurlos beenden",
+        "details": "Kein Konto, keine Aufnahmen, kein Verlauf: Das Gespräch verschwindet automatisch beim Schließen oder nach 30 Minuten Inaktivität."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Coloque um celular entre vocês",
+        "details": "Deixe um único celular Android sobre a mesa entre os dois para que o Peace ouça cada voz com clareza sem precisar segurar o aparelho."
+      },
+      {
+        "title": "Toque no idioma falado",
+        "details": "Escolha o idioma da interface (11 idiomas, incluindo hebraico RTL) e selecione entre mais de 40 idiomas falados para mediação por voz ao vivo."
+      },
+      {
+        "title": "Converse naturalmente, 100% viva-voz",
+        "details": "Fale abertamente sem digitar nem apertar botões. O Peace escuta em silêncio como uma presença calma e neutra."
+      },
+      {
+        "title": "Faça uma pausa ou peça ajuda",
+        "details": "Em uma pausa natural — ou quando você pedir — o Peace reflete os dois lados, sugere respirar se a tensão subir e fala opções justas de acordo em voz alta."
+      },
+      {
+        "title": "Feche quando quiser sem deixar rastros",
+        "details": "Sem conta e sem nada salvo: toda a conversa desaparece automaticamente ao fechar o app ou após 30 minutos."
+      }
+    ],
+    "it": [
+      {
+        "title": "Appoggia un telefono tra di voi",
+        "details": "Posiziona un solo telefono Android sul tavolo tra entrambe le persone così Peace ascolta chiaramente ogni voce senza toccare lo schermo."
+      },
+      {
+        "title": "Seleziona la lingua parlata",
+        "details": "Scegli la lingua dell’interfaccia (11 lingue incluso l’ebraico RTL) e una delle oltre 40 lingue parlate per la mediazione vocale dal vivo."
+      },
+      {
+        "title": "Parla naturalmente, a mani libere",
+        "details": "Esprimiti liberamente senza scrivere o premere tasti. Peace ascolta in silenzio in modo calmo e neutrale."
+      },
+      {
+        "title": "Fai una pausa o chiedi supporto",
+        "details": "Durante una pausa naturale — o quando chiedi aiuto — Peace rispecchia entrambi i punti di vista, propone un respiro se la tensione sale e suggerisce compromessi equi ad alta voce."
+      },
+      {
+        "title": "Chiudi in qualsiasi momento senza lasciare traccia",
+        "details": "Nessun account e nessun salvataggio: la conversazione scompare automaticamente appena chiudi l’app o dopo 30 minuti."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Положите один телефон между собой",
+        "details": "Разместите один Android-телефон на столе между вами, чтобы Peace чётко слышало оба голоса без необходимости держать экран."
+      },
+      {
+        "title": "Выберите разговорный язык",
+        "details": "Выберите язык интерфейса (11 языков, включая иврит RTL) и один из более чем 40 разговорных языков для живой голосовой медиации."
+      },
+      {
+        "title": "Говорите естественно — полностью без рук",
+        "details": "Общайтесь свободно, ничего не печатая и не нажимая. Peace спокойно слушает и не перебивает."
+      },
+      {
+        "title": "Сделайте паузу или попросите помощи",
+        "details": "В естественной паузе или по вашему запросу Peace отразит обе позиции, предложит перевести дыхание при росте напряжения и озвучит справедливые компромиссы."
+      },
+      {
+        "title": "Закройте в любой момент без единого следа",
+        "details": "Без аккаунтов и сохранений: разговор исчезает автоматически сразу после закрытия приложения или через 30 минут."
+      }
+    ],
+    "he": [
+      {
+        "title": "מניחים טלפון אחד ביניכם",
+        "details": "הניחו מכשיר אנדרואיד אחד על השולחן בין שניכם כך ש-Peace תשמע כל קול בבירור בלי שאף אחד יצטרך להחזיק את המסך."
+      },
+      {
+        "title": "בוחרים את שפת הדיבור",
+        "details": "בחרו את שפת הממשק המועדפת (11 שפות כולל עברית RTL) ובחרו מבין יותר מ-40 שפות מדוברות לגישור קולי חי."
+      },
+      {
+        "title": "מדברים בטבעיות — ללא מגע יד",
+        "details": "דברו בחופשיות בלי להקליד ובלי ללחוץ על כפתורים. Peace מקשיבה בשקט כנוכחות רגועה וניטרלית בלי לקטוע אתכם."
+      },
+      {
+        "title": "עוצרים להפסקה או מבקשים עזרה",
+        "details": "בהפסקה טבעית או כשמבקשים עזרה, Peace משקפת את שני הצדדים, מציעה הפסקת נשימה אם המתח עולה, ומציעה בקול אפשרויות לפשרה הוגנת."
+      },
+      {
+        "title": "סוגרים בכל רגע בלי להשאיר זכר",
+        "details": "אין צורך בחשבון ושום דבר לא מוקלט או נשמר — השיחה נעלמת אוטומטית עם סגירת האפליקציה או אחרי 30 דקות."
+      }
+    ],
+    "ko": [
+      {
+        "title": "두 사람 사이에 휴대폰 한 대 놓기",
+        "details": "화면을 들지 않고도 Peace가 양쪽 목소리를 또렷하게 들을 수 있도록 테이블 가운데 안드로이드 휴대폰 한 대를 올려두세요."
+      },
+      {
+        "title": "사용할 언어 선택하기",
+        "details": "원하는 앱 언어(히브리어 RTL 포함 11개 언어)와 실시간 음성 중재에 사용할 40개 이상의 구어 중 하나를 선택하세요."
+      },
+      {
+        "title": "완전 핸즈프리로 자연스럽게 대화하기",
+        "details": "입력이나 버튼 조작 없이 편안히 이야기하세요. Peace는 방해하지 않고 차분하고 중립적으로 경청합니다."
+      },
+      {
+        "title": "잠시 멈추거나 차분한 조언 요청하기",
+        "details": "자연스러운 침묵이 흐르거나 도움을 요청하면 Peace가 양측의 입장을 정리하고, 긴장이 높아지면 호흡 휴식을 권하며 공정한 타협안을 음성으로 안내합니다."
+      },
+      {
+        "title": "흔적 없이 언제든 종료하기",
+        "details": "계정이나 저장 기록이 전혀 없으며, 앱을 닫거나 30분이 지나면 모든 대화가 자동으로 사라집니다."
+      }
+    ],
+    "ja": [
+      {
+        "title": "二人の間にスマートフォンを1台置く",
+        "details": "画面を持たずに双方の声をはっきり聞き取れるよう、テーブルの真ん中にAndroidスマートフォンを1台置きます。"
+      },
+      {
+        "title": "話す言語をタップする",
+        "details": "表示言語（ヘブライ語RTLを含む11言語）を選び、40以上の対応言語からライブ音声調停に使う言語を選択します。"
+      },
+      {
+        "title": "完全ハンズフリーで自然に話す",
+        "details": "文字入力やボタン操作は不要。Peaceは穏やかで中立な存在として話を遮らずに静かに傾聴します。"
+      },
+      {
+        "title": "間をおくか、穏やかなサポートを求める",
+        "details": "自然な間が生まれたときや助けを求めたとき、双方の視点を整理し、緊張が高まれば深呼吸を促し、公平な妥協案を音声で提案します。"
+      },
+      {
+        "title": "いつでも履歴を残さず終了する",
+        "details": "アカウント登録も保存も一切なし。アプリを閉じるか30分経過すると会話は自動的に消去されます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "将一部手机放在两人中间",
+        "details": "把一部 Android 手机平稳放在桌面上，让 Peace 清晰听见双方声音，无需任何人拿着手机。"
+      },
+      {
+        "title": "选择你们使用的语言",
+        "details": "选择界面语言（支持含希伯来语 RTL 在内的 11 种语言），并在 40 多种口语中选择实时语音调解语言。"
+      },
+      {
+        "title": "全程免提，自然表达",
+        "details": "不必打字也不必点按按钮，像平时一样敞开心扉交流。Peace 会如冷静中立的陪伴者一样静静倾听，不随意打断。"
+      },
+      {
+        "title": "自然停顿或主动寻求引导",
+        "details": "在自然停顿或需要帮助时，Peace 会复述双方立场、点明彼此最在意之处，气氛紧张时建议短暂深呼吸，并口头给出公平折中方案。"
+      },
+      {
+        "title": "随时关闭，不留任何痕迹",
+        "details": "无需账号，也不保存任何录音或记录；关闭应用或离开 30 分钟后，所有对话自动清空。"
+      }
+    ]
+  }
+}
