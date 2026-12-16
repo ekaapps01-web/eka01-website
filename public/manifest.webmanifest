@@ -1,0 +1,31 @@
+{
+  "id": "/",
+  "name": "EKA01 — Android Applications",
+  "short_name": "EKA01",
+  "description": "Discover smart, useful and innovative Android applications built for everyday clarity and reliability.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#071832",
+  "icons": [
+    {
+      "src": "/images/icon-192.png?v=3",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/icon-maskable-512.png?v=3",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
