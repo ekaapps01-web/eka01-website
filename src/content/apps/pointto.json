@@ -1,8 +1,8 @@
 {
   "slug": "pointto",
   "name": "PointTo: GPS Distance & Maps",
-  "status": "closed-testing",
-  "order": 1,
+  "status": "available",
+  "order": 5,
   "icon": "/uploads/PointTo-icon.png",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=app.pointto.georange",
   "marketingVideoUrl": "",
