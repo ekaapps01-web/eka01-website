@@ -1,9 +1,8 @@
 {
   "slug": "peace",
   "name": "Peace — AI Mediation Assistant",
-  "status": "in-development",
-  "order": 1,
-  "icon": "/images/peace-icon.jpg",
+  "status": "internal-testing",
+  "order": 2,
   "playStoreUrl": "",
   "marketingVideoUrl": "",
   "instructionalVideoUrl": "",
@@ -567,5 +566,6 @@
         "details": "无需账号，也不保存任何录音或记录；关闭应用或离开 30 分钟后，所有对话自动清空。"
       }
     ]
-  }
+  },
+  "icon": "/uploads/Secure Golden Shield Icon.png"
 }
