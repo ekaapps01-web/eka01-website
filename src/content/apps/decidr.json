@@ -1,0 +1,373 @@
+{
+  "slug": "decidr",
+  "name": "Decidr",
+  "status": "in-development",
+  "order": 3,
+  "icon": "",
+  "playStoreUrl": "",
+  "marketingVideoUrl": "",
+  "instructionalVideoUrl": "",
+  "featured": true,
+  "tagline": {
+    "en": "Make better decisions with a transparent weighted decision calculator.",
+    "es": "Toma mejores decisiones con una calculadora de decisiones ponderada y transparente.",
+    "fr": "Prenez de meilleures décisions grâce à un calculateur de décision pondéré et transparent.",
+    "de": "Bessere Entscheidungen treffen mit einem transparenten gewichteten Entscheidungsrechner.",
+    "pt": "Tome melhores decisões com uma calculadora de decisão ponderada e transparente.",
+    "it": "Prendi decisioni migliori con un calcolatore decisionale ponderato e trasparente.",
+    "ru": "Принимайте взвешенные решения с прозрачным калькулятором приоритетов.",
+    "he": "קבלו החלטות טובות יותר בעזרת מחשבון החלטות שקוף ומשוקלל.",
+    "ko": "투명한 가중치 의사결정 계산기로 더 나은 결정을 내리세요.",
+    "ja": "透明性の高い重み付け意思決定計算ツールで、より良い選択を。",
+    "zh": "用透明的加权决策计算器做出更好的决定。"
+  },
+  "description": {
+    "en": "Big choices are hard when every option has trade-offs. Decidr is a transparent weighted decision calculator that compares your options according to the priorities that matter most to you.\n\nList the choices you are weighing, define your own criteria with clear importance weights, score each option honestly, and immediately see a transparent side-by-side breakdown—removing guesswork and gut-feeling bias.",
+    "es": "Las decisiones importantes son difíciles cuando cada opción tiene ventajas y desventajas. Decidr es una calculadora de decisiones ponderada y transparente que compara tus opciones según las prioridades que más te importan.\n\nEnumera las alternativas, define tus propios criterios con pesos de importancia claros, puntúa cada opción y obtén al instante un desglose comparativo transparente.",
+    "fr": "Les choix importants sont difficiles lorsque chaque option comporte des compromis. Decidr est un calculateur de décision pondéré et transparent qui compare vos options selon vos vraies priorités.\n\nListez vos options, définissez vos critères avec des poids clairs, notez chaque choix et visualisez instantanément une comparaison transparente.",
+    "de": "Wichtige Entscheidungen fallen schwer, wenn jede Option Vor- und Nachteile hat. Decidr ist ein transparenter gewichteter Entscheidungsrechner, der Ihre Optionen anhand Ihrer persönlichen Prioritäten vergleicht.\n\nTragen Sie Ihre Alternativen ein, gewichten Sie die wichtigsten Kriterien, bewerten Sie jede Option und sehen Sie sofort einen klaren, nachvollziehbaren Vergleich.",
+    "pt": "Grandes escolhas são difíceis quando cada opção tem prós e contras. Decidr é uma calculadora de decisão ponderada e transparente que compara suas alternativas de acordo com suas reais prioridades.\n\nListe suas opções, defina critérios com pesos claros, avalie cada escolha e veja imediatamente uma comparação transparente lado a lado.",
+    "it": "Le scelte importanti sono difficili quando ogni opzione presenta compromessi. Decidr è un calcolatore decisionale ponderato e trasparente che confronta le opzioni in base alle tue priorità reali.\n\nElenca le alternative, definisci i criteri con pesi chiari, assegna un punteggio a ciascuna opzione e visualizza subito un confronto trasparente.",
+    "ru": "Сложные решения даются нелегко, когда у каждого варианта есть плюсы и минусы. Decidr — прозрачный калькулятор взвешенных решений, сравнивающий варианты по вашим реальным приоритетам.\n\nДобавьте варианты, задайте важные критерии и их веса, оцените каждый выбор и мгновенно получите понятное сравнение без догадок.",
+    "he": "החלטות חשובות הן קשות כשלכל אפשרות יש יתרונות וחסרונות. Decidr הוא מחשבון החלטות שקוף ומשוקלל המשווה בין האפשרויות שלכם לפי סדרי העדיפויות שבאמת חשובים לכם.\n\nרשמו את האפשרויות, הגדירו קריטריונים עם משקל ברור לכל אחד, דרגו כל אפשרות וראו מיד השוואה שקופה וברורה — בלי ניחושים.",
+    "ko": "모든 선택지에 장단점이 있을 때 중요한 결정을 내리기는 쉽지 않습니다. Decidr는 나에게 가장 중요한 우선순위에 따라 선택지를 투명하게 비교해 주는 가중치 의사결정 계산기입니다.\n\n고민 중인 후보를 적고 기준별 중요도 가중치를 정해 점수를 매기면, 추측과 편향을 덜어낸 명확한 비교 결과를 바로 확인할 수 있습니다.",
+    "ja": "どの選択肢にも一長一短があるとき、大きな決断は迷いがちです。Decidrは、あなたにとって本当に大切な優先順位に基づいて選択肢を比較する透明性の高い重み付け意思決定計算ツールです。\n\n候補を並べ、基準ごとの重要度と評価を入力するだけで、納得感のある比較結果をひと目で確認できます。",
+    "zh": "当每个方案都各有取舍时，做重要决定往往令人纠结。Decidr 是一款透明的加权决策计算器，根据您最看重的优先级客观比较不同方案。\n\n列出备选方案，设定清晰的标准与权重并逐项打分，即可立即看到透明直观的对比结果，告别凭感觉猜测。"
+  },
+  "problemsSolved": {
+    "en": [
+      {
+        "problem": "Going in circles over complex personal, career, or purchase choices because pros and cons feel impossible to weigh mentally.",
+        "solution": "Turns vague pros and cons into clear weighted criteria so every factor counts proportionally to how much it actually matters to you."
+      },
+      {
+        "problem": "Black-box recommendations that tell you what to pick without showing why.",
+        "solution": "Displays a 100% transparent mathematical score breakdown so you understand exactly why one option comes out ahead—and can adjust weights anytime."
+      }
+    ],
+    "es": [
+      {
+        "problem": "Dar vueltas a decisiones complejas porque cuesta sopesar mentalmente todos los pros y contras.",
+        "solution": "Convierte criterios difusos en pesos claros para que cada factor cuente según su importancia real."
+      },
+      {
+        "problem": "Recomendaciones opacas que no explican por qué una opción es mejor.",
+        "solution": "Muestra un desglose matemático 100% transparente que puedes ajustar en cualquier momento."
+      }
+    ],
+    "fr": [
+      {
+        "problem": "Tourner en rond face à un choix complexe aux multiples critères.",
+        "solution": "Transforme vos avantages et inconvénients en critères pondérés selon leur importance réelle."
+      },
+      {
+        "problem": "Des recommandations opaques qui n’expliquent pas le résultat.",
+        "solution": "Affiche un calcul 100 % transparent que vous pouvez ajuster à tout moment."
+      }
+    ],
+    "de": [
+      {
+        "problem": "Bei komplexen Entscheidungen im Kopf immer wieder im Kreis zu drehen.",
+        "solution": "Verwandelt vage Vor- und Nachteile in klar gewichtete Kriterien nach Ihrer echten Priorität."
+      },
+      {
+        "problem": "Intransparente Empfehlungen ohne nachvollziehbare Begründung.",
+        "solution": "Zeigt eine 100 % transparente Punkte-Aufschlüsselung, die Sie jederzeit anpassen können."
+      }
+    ],
+    "pt": [
+      {
+        "problem": "Ficar indeciso em escolhas complexas por não conseguir pesar prós e contras na cabeça.",
+        "solution": "Transforma critérios subjetivos em pesos claros proporcionais ao que realmente importa."
+      },
+      {
+        "problem": "Recomendações sem transparência que não mostram o porquê do resultado.",
+        "solution": "Exibe uma pontuação matemática 100% transparente e ajustável a qualquer momento."
+      }
+    ],
+    "it": [
+      {
+        "problem": "Restare bloccati su scelte complesse senza riuscire a pesare pro e contro a mente.",
+        "solution": "Trasforma pro e contro in criteri chiari con pesi proporzionati alle tue priorità."
+      },
+      {
+        "problem": "Suggerimenti opachi che non mostrano il motivo del risultato.",
+        "solution": "Offre un calcolo 100% trasparente con pesi modificabili in qualsiasi momento."
+      }
+    ],
+    "ru": [
+      {
+        "problem": "Бесконечные сомнения при сложных выборах, когда трудно удержать в голове все плюсы и минусы.",
+        "solution": "Превращает плюсы и минусы в чёткие критерии с весами, отражающими ваши реальные приоритеты."
+      },
+      {
+        "problem": "Непрозрачные советы, не объясняющие, почему один вариант лучше другого.",
+        "solution": "Показывает на 100% прозрачный расчёт баллов, где вес любого критерия можно менять в реальном времени."
+      }
+    ],
+    "he": [
+      {
+        "problem": "התלבטות אינסופית בהחלטות מורכבות כשקשה לשקלל בראש את כל היתרונות והחסרונות.",
+        "solution": "הופך שיקולים כלליים לקריטריונים ברורים עם משקלים לפי החשיבות האמיתית שלהם עבורכם."
+      },
+      {
+        "problem": "המלצות לא שקופות שלא מסבירות למה אפשרות אחת עדיפה על האחרת.",
+        "solution": "מציג חישוב שקוף ב-100% שמראה בדיוק איך התקבל הציון ומאפשר לשנות משקלים בכל רגע."
+      }
+    ],
+    "ko": [
+      {
+        "problem": "장단점을 머릿속으로만 저울질하다 복잡한 결정 앞에서 계속 망설이는 문제.",
+        "solution": "중요한 기준마다 가중치를 부여해 각 요소가 실제 중요도에 맞게 반영되도록 정리합니다."
+      },
+      {
+        "problem": "왜 특정 선택지가 좋은지 이유를 보여주지 않는 불투명한 추천.",
+        "solution": "점수 산출 과정을 100% 투명하게 공개하며 언제든 가중치를 조정해 비교할 수 있습니다."
+      }
+    ],
+    "ja": [
+      {
+        "problem": "頭の中だけでメリットとデメリットを比べてしまい、複雑な決断で迷い続ける悩み。",
+        "solution": "重要な基準に明確な重み付けを行い、優先度に応じて公平に比較できます。"
+      },
+      {
+        "problem": "なぜその選択肢が良いのか理由が見えない不透明な結果。",
+        "solution": "スコアの内訳を100%透明に表示し、重み付けをいつでも調整して検証できます。"
+      }
+    ],
+    "zh": [
+      {
+        "problem": "面对复杂选择时全靠脑子权衡利弊，反复犹豫难以拍板。",
+        "solution": "将模糊的利弊转化为清晰的加权标准，让每项因素按真实重要程度计分。"
+      },
+      {
+        "problem": "看不清计算逻辑、无法信服的黑箱推荐结果。",
+        "solution": "展示 100% 透明的得分明细，随时微调权重即可看到排序变化。"
+      }
+    ]
+  },
+  "features": {
+    "en": [
+      "Custom Options & Criteria: Compare any number of choices across the factors that matter most to you.",
+      "Weighted Priority Scoring: Assign clear importance weights so high-priority factors drive the result.",
+      "100% Transparent Breakdown: See exactly how every option scored with zero black-box math.",
+      "Instant What-If Adjustments: Tweak weights or scores anytime to test how sensitive your decision is."
+    ],
+    "es": [
+      "Opciones y criterios personalizados para cualquier decisión.",
+      "Puntuación ponderada por prioridades reales.",
+      "Desglose 100% transparente sin fórmulas ocultas.",
+      "Ajustes instantáneos para probar distintos escenarios."
+    ],
+    "fr": [
+      "Options et critères personnalisés pour tous types de décisions.",
+      "Notation pondérée selon vos priorités.",
+      "Calcul 100 % transparent et immédiatement compréhensible.",
+      "Ajustements instantanés pour tester différents scénarios."
+    ],
+    "de": [
+      "Eigene Optionen & Kriterien für jede Art von Entscheidung.",
+      "Gewichtete Prioritäten-Bewertung.",
+      "100 % transparente Punkteberechnung ohne Blackbox.",
+      "Sofortige Was-wäre-wenn-Anpassungen bei Gewichten und Punkten."
+    ],
+    "pt": [
+      "Opções e critérios personalizados para qualquer escolha.",
+      "Pontuação ponderada conforme suas prioridades.",
+      "Detalhamento 100% transparente sem caixa-preta.",
+      "Ajustes instantâneos para testar diferentes cenários."
+    ],
+    "it": [
+      "Opzioni e criteri personalizzati per qualsiasi decisione.",
+      "Punteggio ponderato in base alle tue priorità.",
+      "Calcolo 100% trasparente e chiaro.",
+      "Modifiche istantanee per testare scenari diversi."
+    ],
+    "ru": [
+      "Свои варианты и критерии для любых жизненных и рабочих решений.",
+      "Взвешенная оценка по вашим реальным приоритетам.",
+      "100% прозрачный расчёт без скрытых алгоритмов.",
+      "Мгновенная проверка сценариев при изменении весов."
+    ],
+    "he": [
+      "אפשרויות וקריטריונים מותאמים אישית לכל החלטה.",
+      "ניקוד משוקלל לפי סדרי העדיפויות שלכם.",
+      "פירוט חישוב שקוף ב-100% בלי קופסה שחורה.",
+      "שינוי משקלים מיידי לבדיקת תרחישים שונים."
+    ],
+    "ko": [
+      "원하는 선택지와 평가 기준 자유롭게 추가.",
+      "우선순위를 반영한 가중치 점수 계산.",
+      "블랙박스 없는 100% 투명한 결과 분석.",
+      "가중치를 실시간으로 바꿔 보는 간편한 시뮬레이션."
+    ],
+    "ja": [
+      "あらゆる意思決定に使える自由な選択肢・基準設定。",
+      "優先度を反映する重み付けスコアリング。",
+      "ブラックボックスなしの100%透明な計算内訳。",
+      "重みを変えて即座に比較できるシミュレーション。"
+    ],
+    "zh": [
+      "自定义备选方案与评估标准，适用各类个人与工作决策。",
+      "按真实优先级分配权重，重点因素更突出。",
+      "100% 透明得分明细，告别黑箱计算。",
+      "随时微调权重，即时验证不同偏好下的结果变化。"
+    ]
+  },
+  "instructions": {
+    "en": [
+      {
+        "title": "Add Your Options",
+        "details": "Enter the choices you are comparing—such as job offers, apartments, travel destinations, or major purchases."
+      },
+      {
+        "title": "Define Criteria & Priority Weights",
+        "details": "List what matters most to you and assign an importance weight to each criterion."
+      },
+      {
+        "title": "Score & Review the Transparent Ranking",
+        "details": "Rate each option per criterion and inspect the clear weighted total and side-by-side breakdown to make your choice with confidence."
+      }
+    ],
+    "es": [
+      {
+        "title": "Agrega tus opciones",
+        "details": "Introduce las alternativas que estás comparando."
+      },
+      {
+        "title": "Define criterios y pesos",
+        "details": "Indica qué factores son más importantes y asígnales su peso."
+      },
+      {
+        "title": "Puntúa y revisa el resultado transparente",
+        "details": "Evalúa cada opción y consulta la puntuación ponderada final para decidir con confianza."
+      }
+    ],
+    "fr": [
+      {
+        "title": "Ajoutez vos options",
+        "details": "Saisissez les choix que vous souhaitez comparer."
+      },
+      {
+        "title": "Définissez vos critères et poids",
+        "details": "Listez ce qui compte le plus et attribuez un poids d’importance à chaque critère."
+      },
+      {
+        "title": "Notez et consultez le classement",
+        "details": "Évaluez chaque option et examinez le total pondéré transparent pour décider sereinement."
+      }
+    ],
+    "de": [
+      {
+        "title": "Optionen hinzufügen",
+        "details": "Tragen Sie alle Alternativen ein, die Sie vergleichen möchten."
+      },
+      {
+        "title": "Kriterien und Gewichte festlegen",
+        "details": "Definieren Sie die wichtigsten Faktoren und deren Gewichtung."
+      },
+      {
+        "title": "Bewerten und klares Ergebnis prüfen",
+        "details": "Bewerten Sie jede Option je Kriterium und sehen Sie die transparente Gesamtwertung."
+      }
+    ],
+    "pt": [
+      {
+        "title": "Adicione suas opções",
+        "details": "Informe as alternativas que você está comparando."
+      },
+      {
+        "title": "Defina critérios e pesos",
+        "details": "Liste o que mais importa e atribua o peso de cada critério."
+      },
+      {
+        "title": "Avalie e veja o ranking transparente",
+        "details": "Dê notas para cada opção e compare o resultado ponderado com clareza."
+      }
+    ],
+    "it": [
+      {
+        "title": "Aggiungi le opzioni",
+        "details": "Inserisci le alternative che vuoi confrontare."
+      },
+      {
+        "title": "Definisci criteri e pesi",
+        "details": "Elenca ciò che conta di più e assegna un peso a ciascun criterio."
+      },
+      {
+        "title": "Assegna i punteggi e confronta",
+        "details": "Valuta ogni opzione e consulta il punteggio ponderato trasparente per decidere con sicurezza."
+      }
+    ],
+    "ru": [
+      {
+        "title": "Добавьте варианты",
+        "details": "Введите альтернативы, которые вы сравниваете."
+      },
+      {
+        "title": "Задайте критерии и веса",
+        "details": "Укажите самые важные факторы и назначьте их значимость."
+      },
+      {
+        "title": "Оцените и сравните итог",
+        "details": "Поставьте оценки каждому варианту и изучите прозрачный итоговый рейтинг."
+      }
+    ],
+    "he": [
+      {
+        "title": "הוסיפו את האפשרויות",
+        "details": "הזינו את האפשרויות שביניהן אתם מתלבטים."
+      },
+      {
+        "title": "הגדירו קריטריונים ומשקלים",
+        "details": "רשמו מה הכי חשוב לכם וקבעו משקל לכל קריטריון."
+      },
+      {
+        "title": "דרגו וצפו בתוצאה השקופה",
+        "details": "דרגו כל אפשרות וקבלו סיכום משוקלל וברור לקבלת החלטה בטוחה."
+      }
+    ],
+    "ko": [
+      {
+        "title": "선택지 추가하기",
+        "details": "비교하려는 후보들을 입력합니다."
+      },
+      {
+        "title": "기준과 중요도 가중치 설정하기",
+        "details": "중요하게 생각하는 요소와 각 기준의 가중치를 지정합니다."
+      },
+      {
+        "title": "점수 입력 후 투명한 순위 확인하기",
+        "details": "각 선택지를 평가하고 가중 합계와 세부 비교 결과를 확인해 자신 있게 결정하세요."
+      }
+    ],
+    "ja": [
+      {
+        "title": "選択肢を追加する",
+        "details": "比較したい候補を入力します。"
+      },
+      {
+        "title": "基準と重要度を設定する",
+        "details": "重視する項目とそれぞれの重み付けを設定します。"
+      },
+      {
+        "title": "採点して透明なランキングを確認",
+        "details": "各候補を採点し、重み付け合計と内訳を見て納得の決断ができます。"
+      }
+    ],
+    "zh": [
+      {
+        "title": "添加备选方案",
+        "details": "输入您正在对比的各项选择。"
+      },
+      {
+        "title": "设定评估标准与权重",
+        "details": "列出最看重的因素，并为每项标准分配权重。"
+      },
+      {
+        "title": "逐项打分并查看透明排名",
+        "details": "为各方案打分，查看清晰的加权总分与明细对比，从容做出决定。"
+      }
+    ]
+  }
+}
