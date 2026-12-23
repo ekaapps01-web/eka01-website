@@ -1,8 +1,8 @@
 {
   "slug": "speedpace",
   "name": "SpeedPace: Adaptive Speed Guard",
-  "status": "internal-testing",
-  "order": 1,
+  "status": "closed-testing",
+  "order": 2,
   "icon": "/uploads/SpeedPace-Icon-512-2.png",
   "playStoreUrl": "",
   "marketingVideoUrl": "",
