@@ -43,7 +43,7 @@ const STATUS_WINDOWS = [
   {
     status: "closed-testing",
     rank: "02",
-    title: t.closedTesting || "Closed Testing",
+    title: t.closedTesting || "Testing by Google Play",
     subtitle: t.closedTestingSub || "Active beta releases undergoing tester validation on Google Play.",
     accentClass: "accent-sky",
     maxLimit: 5,
@@ -51,7 +51,7 @@ const STATUS_WINDOWS = [
   {
     status: "internal-testing",
     rank: "03",
-    title: t.internalTesting || "Internal Testing",
+    title: t.internalTesting || "Testing by EKA01",
     subtitle: t.internalTestingSub || "Early builds in quality assurance and verification.",
     accentClass: "accent-ice",
     maxLimit: 5,
@@ -155,6 +155,7 @@ const INITIAL_VISIBLE = 5;
           const items = rawApps
             .filter((app: any) => (app.status || "available") === win.status)
             .slice(0, win.maxLimit);
+          const alwaysShowAll = win.status === "available";
 
           return (
             <div class="eka-status-window" data-window={win.status}>
@@ -176,7 +177,7 @@ const INITIAL_VISIBLE = 5;
                   {items.map((app: any, idx: number) => {
                     const href = `${appPrefix}${app.slug}/`;
                     const hook = pickLocalized(app.tagline, lang);
-                    const isHidden = idx >= INITIAL_VISIBLE;
+                    const isHidden = !alwaysShowAll && idx >= INITIAL_VISIBLE;
                     return (
                       <div class={`eka-app-row ${isHidden ? "is-extra-row" : ""}`}>
                         <a href={href} class="eka-app-row-main">
@@ -215,7 +216,7 @@ const INITIAL_VISIBLE = 5;
                 </div>
               )}
 
-              {items.length > INITIAL_VISIBLE && (
+              {!alwaysShowAll && items.length > INITIAL_VISIBLE && (
                 <div class="eka-window-footer">
                   <button
                     type="button"
