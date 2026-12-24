@@ -2,7 +2,7 @@
   "slug": "speedwarn",
   "name": "SpeedWarn - Speed Guardian",
   "status": "available",
-  "order": 1,
+  "order": 3,
   "icon": "/uploads/icon_512x512.png",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.aistudio.speedwarn.app",
   "marketingVideoUrl": "https://youtu.be/V6gDKui6Ih0",
