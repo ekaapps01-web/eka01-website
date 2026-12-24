@@ -1,8 +1,8 @@
 {
   "slug": "probbl",
   "name": "Probbl: AI Chance Calculator",
-  "status": "closed-testing",
-  "order": 2,
+  "status": "available",
+  "order": 6,
   "icon": "/uploads/Probbl-App-Icon-512x512.png",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.probbl.app",
   "marketingVideoUrl": "https://youtu.be/L1A_Z2rPDWo",
