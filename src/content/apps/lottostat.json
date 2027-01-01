@@ -9,7 +9,7 @@
   "instructionalVideoUrl": "",
   "featured": true,
   "tagline": {
-    "en": "Historical lottery statistics and visual playslip guide across 180+ countries.",
+    "en": "Historical lottery statistics and visual playslip guide.",
     "es": "Estadísticas históricas de lotería y guía visual de boletos en más de 180 países.",
     "fr": "Statistiques historiques de loterie et guide visuel de grilles dans plus de 180 pays.",
     "de": "Historische Lottostatistiken und visuelle Tippschein-Hilfe für über 180 Länder.",
@@ -22,7 +22,7 @@
     "zh": "支持180多个国家的历史彩票统计与可视化选号单填写助手。"
   },
   "description": {
-    "en": "LottoStat is an international lottery companion supporting 180+ countries and multiple lottery formats.\n\nExplore 3–5 years of historical most and least frequent numbers, photograph a blank playslip, choose your own numbers, and get a clearly marked visual guide that makes filling out paper forms effortless and accurate.\n\nNote: LottoStat uses historical statistics only—it does not predict or guarantee winning numbers.",
+    "en": "LottoStat is an international lottery companion supporting multiple lottery formats.\n\nExplore the most and least frequent historical numbers in the last 3–5 years. Use the \"What-if\" feature to test these statistics, generate a random selection, or choose your own numbers.\n\nNote: LottoStat uses historical statistics only—it does not predict or guarantee winning numbers.",
     "es": "LottoStat es un asistente internacional de lotería compatible con más de 180 países y múltiples formatos.\n\nExplora 3 a 5 años de números más y menos frecuentes, fotografía un boleto en blanco, elige tus propios números y obtén una guía visual marcada que facilita rellenar formularios en papel con precisión.\n\nNota: LottoStat utiliza únicamente estadísticas históricas y no predice ni garantiza números ganadores.",
     "fr": "LottoStat est un compagnon international de loterie prenant en charge plus de 180 pays et de nombreux formats.\n\nExplorez 3 à 5 ans de numéros les plus et les moins fréquents, photographiez une grille vierge, choisissez vos numéros et obtenez un guide visuel clairement marqué pour remplir vos bulletins papier facilement.\n\nRemarque : LottoStat repose uniquement sur des statistiques historiques et ne prédit pas les numéros gagnants.",
     "de": "LottoStat ist ein internationaler Lotto-Begleiter für über 180 Länder und zahlreiche Spielformate.\n\nErkunden Sie die häufigsten und seltensten Zahlen der letzten 3–5 Jahre, fotografieren Sie einen leeren Tippschein, wählen Sie Ihre Zahlen und erhalten Sie eine klar markierte visuelle Vorlage zum fehlerfreien Ausfüllen auf Papier.\n\nHinweis: LottoStat nutzt ausschließlich historische Statistiken und sagt keine Gewinnzahlen voraus.",
@@ -38,11 +38,7 @@
     "en": [
       {
         "problem": "Searching across messy websites just to check historical number frequency for your local or international lottery.",
-        "solution": "Brings 3–5 years of historical most and least frequent number statistics across 180+ countries and multiple lottery formats into one clean place."
-      },
-      {
-        "problem": "Misreading small boxes and making costly marking mistakes when filling out paper lottery playslips by hand.",
-        "solution": "Lets you photograph a blank playslip, choose your numbers, and view a clearly highlighted visual overlay showing the exact boxes to mark on paper."
+        "solution": "Brings 3–5 years of historical most and least frequent numbers statistics across multiple countries and multiple lottery formats into one clean place."
       }
     ],
     "es": [
@@ -148,9 +144,8 @@
   },
   "features": {
     "en": [
-      "180+ Countries & Multiple Formats: Supports major national and international lottery structures.",
+      "Many Countries & Multiple Formats: Supports major national and international lottery structures.",
       "3–5 Years of Historical Frequency: Explore both most frequent and least frequent drawn numbers.",
-      "Visual Playslip Form Helper: Snap a blank paper form and get a clearly marked visual guide for your chosen numbers.",
       "Transparent & Responsible: Strictly historical statistics only—never makes false winning predictions."
     ],
     "es": [
@@ -218,15 +213,11 @@
     "en": [
       {
         "title": "Choose Country & Lottery Format",
-        "details": "Select your country and lottery game from 180+ supported regions and formats."
+        "details": "Select your country and lottery game from supported regions and formats."
       },
       {
         "title": "Explore Historical Number Frequency",
         "details": "Review 3–5 years of historical most and least frequent numbers for clear reference."
-      },
-      {
-        "title": "Photograph a Blank Playslip & Get Your Visual Guide",
-        "details": "Snap a clear photo of your blank paper playslip, enter your chosen numbers, and follow the highlighted visual guide to mark your paper form accurately."
       }
     ],
     "es": [
